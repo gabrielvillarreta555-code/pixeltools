@@ -85,4 +85,23 @@ export const officialMedia = {
     kind: 'ia', owner: 'Vélix (imagen generada con IA, aportada por dirección)',
     provenance: { receivedAt: '2026-11-28', lot: 'VX-MEDIA-004', original: '339b8732-image.png', sha256: '5408db8f3df9fc3e74037eb0b634a3b21759ec112d505dd7edc01373b5a5f0c5', size: '1672x941' },
   },
+  // Lote VX-MEDIA-005: portadas de universo aportadas por dirección (28/11/2026).
+  'gta-vi': {
+    alt: 'Ilustración de estilo GTA VI: una pareja apoyada en un coche clásico rojo frente a un paseo marítimo con palmeras y neones al atardecer',
+    caption: AI_CAPTION,
+    kind: 'ia', owner: 'Vélix (imagen generada con IA, aportada por dirección)',
+    provenance: { receivedAt: '2026-11-28', lot: 'VX-MEDIA-005', original: 'e12734c3-image.png', sha256: 'ed46d05c331f7fcd8f7d5ad1f377de62587bd0720a9f57880b7cbb80de8179e1', size: '1672x941' },
+  },
+  'call-of-duty-mobile': {
+    alt: 'Imagen de Call of Duty: Mobile: operadores en traje de planeo descienden sobre un pueblo junto a un lago y montañas, con estelas de humo rojo',
+    caption: 'Imagen de Call of Duty: Mobile aportada por dirección. © Activision.',
+    kind: 'official', owner: 'Activision',
+    provenance: { receivedAt: '2026-11-28', lot: 'VX-MEDIA-005', original: 'dc377246-image.jpg', sha256: '2c879a88adfd93d55516ecef0ed62de24e68dc0d795cb1f7c66e2b784fb4afbe', size: '1918x1080' },
+  },
+  'clash-of-clans': {
+    alt: 'Arte de Clash of Clans: héroes y tropas de aspecto oscuro alrededor de una torre bajo una luna roja gigante',
+    caption: 'Arte de Clash of Clans aportado por dirección. © Supercell.',
+    kind: 'official', owner: 'Supercell', policy: SUPERCELL_POLICY, notice: SUPERCELL_NOTICE,
+    provenance: { receivedAt: '2026-11-28', lot: 'VX-MEDIA-005', original: '97abddfe-image.jpg', sha256: 'ff4d27c155c0368f822016896be9597fdc8b46bc27a3424b1f443a02e6043368', size: '5128x2950' },
+  },
 };

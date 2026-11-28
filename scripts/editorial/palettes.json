@@ -44,6 +44,16 @@
   "#abff1a",
   "#1a84ff"
  ],
+ "call-of-duty-mobile": [
+  "#1ae1ff",
+  "#1a5bff",
+  "#5e1aff"
+ ],
+ "clash-of-clans": [
+  "#ff3d1a",
+  "#ffc31a",
+  "#1affd2"
+ ],
  "clash-royale": [
   "#ff1af6",
   "#ff7b1a",
@@ -58,6 +68,11 @@
   "#751aff",
   "#ff261a",
   "#7dff1a"
+ ],
+ "gta-vi": [
+  "#f71aff",
+  "#ff1a57",
+  "#ff831a"
  ],
  "minecraft": [
   "#1acdff",

@@ -57,3 +57,15 @@ Dos ilustraciones generadas con IA, aportadas por dirección e integradas como p
 |---|---|---|
 | `ae95a274-image.png` | Universo Minecraft (`/juegos/minecraft/`) | Steve, Alex y un lobo frente al Warden en una cueva oscura con cristales |
 | `339b8732-image.png` | Universo Free Fire (`/juegos/free-fire/`) | Cuatro personajes enmascarados sobre la isla, con paracaidistas al atardecer |
+
+## Lote 5 · VX-MEDIA-005 (28/11/2026)
+
+Tres portadas de universo aportadas por dirección para la página principal (VX-HOME-001). Recorte central a 16:9, sin otros retoques. Huellas SHA-256 completas en `scripts/editorial/official-media.mjs`.
+
+| Archivo | Destino | Tipo |
+|---|---|---|
+| `e12734c3-image.png` | Universo GTA VI | Ilustración generada con IA |
+| `dc377246-image.jpg` | Universo Call of Duty: Mobile | Imagen del juego con su logotipo, © Activision. Se registra como aportada por dirección; el origen y el permiso de uso los conserva dirección |
+| `97abddfe-image.jpg` | Universo Clash of Clans | Arte de Clash of Clans, © Supercell. Se usa con el aviso de la Fan Content Policy de Supercell; el origen exacto lo conserva dirección |
+
+La portada de texto del artículo 11 se mantiene: la imagen del universo GTA VI no se reutiliza en artículos.
