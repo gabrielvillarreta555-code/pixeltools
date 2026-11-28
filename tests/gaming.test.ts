@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { parseArticle, loadArticles, markdown, labelTables, needsHumanReview } from '../scripts/editorial/content.mjs';
 import { themes, retired, siteConfig } from '../scripts/editorial/themes.mjs';
-import { jsonLd, articleBody, card } from '../scripts/editorial/template.mjs';
+import { jsonLd, articleBody, card, colorsFor, palettes } from '../scripts/editorial/template.mjs';
 import { officialMedia, AI_CAPTION } from '../scripts/editorial/official-media.mjs';
 import { existsSync } from 'node:fs';
 import { searchItems } from '../public/editorial/search.js';
@@ -167,5 +167,17 @@ describe('actualización y accesibilidad visual',()=>{
   runInNewContext(readFileSync('public/sw.js','utf8'),{self,caches:{keys:async()=>['velix-shell-old','velix-ai-old','pixeltools-legacy','another-app'],delete:async(name:string)=>removed.push(name)}});
   callbacks.install();callbacks.activate({waitUntil:(p:Promise<unknown>)=>finished=p});await finished!;
   expect(removed).toEqual(['velix-shell-old','velix-ai-old','pixeltools-legacy']);expect(events).toEqual(['skip','claim','unregister']);
+ });
+});
+describe('identidad editorial VX-DESIGN-003',()=>{
+ const vivid=(hex:string)=>{const [r,g,b]=hex.slice(1).match(/../g)!.map(v=>parseInt(v,16)/255);const max=Math.max(r,g,b),min=Math.min(r,g,b);return max-min>=0.6&&max>=0.6;};
+ it('cada imagen registrada tiene tres colores intensos extraídos de la propia imagen',()=>{
+  expect(Object.keys(palettes).sort()).toEqual(Object.keys(officialMedia).sort());
+  for(const [id,c] of Object.entries(palettes) as [string,string[]][]){expect(c,id).toHaveLength(3);for(const hex of c)expect(vivid(hex),`${id} ${hex}`).toBe(true);}
+ });
+ it('todos los artículos reciben tres colores intensos y la tarjeta y el artículo los aplican',async()=>{
+  const all=await loadArticles();
+  for(const a of all){const c=colorsFor(a);expect(c,a.id).toHaveLength(3);for(const hex of c)expect(vivid(hex),`${a.id} ${hex}`).toBe(true);
+   expect(card(a)).toContain(`--c1:${c[0]}`);const html=articleBody(a,all);expect(html).toContain('class="article-bar"');expect(html.match(/class="article-bar"/g)).toHaveLength(1);}
  });
 });
