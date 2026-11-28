@@ -5,7 +5,7 @@
   "games": ["Fortnite", "Free Fire", "Roblox", "Minecraft"],
   "slug": "ver-fps-juego-telefono",
   "title": "¿Cómo ver los FPS de un juego en el teléfono?",
-  "description": "El contador de Game Dashboard en los Pixel, las herramientas de los fabricantes y por qué en iPhone el monitor de Apple es solo para desarrolladores. Y qué mirar además de la cifra.",
+  "description": "El contador de Game Dashboard en los Pixel, las herramientas de cada fabricante y el monitor de Apple para desarrolladores. Qué mirar además de la cifra.",
   "answer": "En los Google Pixel con Android 12 o superior, Game Dashboard incluye un contador de FPS en tiempo real. En otros Android depende de la herramienta de juego de cada fabricante, si la incluye. En iPhone, el monitor de rendimiento de Apple (Metal Performance HUD) solo aparece en apps que el propio desarrollador compila e instala, no en juegos descargados de la App Store. Algunos juegos muestran sus propios FPS en sus ajustes.",
   "reviewedAt": "2026-11-28",
   "publishedAt": "2026-11-28",
@@ -36,7 +36,7 @@
       "supports": "Para alcanzar 60 FPS, cada fotograma debe generarse en menos de 16 ms; los fotogramas que tardan más producen tirones (jank). Leído directamente el 28/11/2026."
     }
   ],
-  "related": ["41-120-hz-30-fps", "33-modo-juego-android", "36-juego-pierde-fps"],
+  "related": ["41-120-hz-30-fps", "33-modo-juego-android", "36-juego-pierde-fps", "51-escalado-resolucion"],
   "featured": false
 }
 ---

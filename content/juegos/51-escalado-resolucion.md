@@ -5,7 +5,7 @@
   "games": ["Fortnite", "Roblox", "Minecraft", "Free Fire"],
   "slug": "escalado-resolucion-juegos-moviles",
   "title": "¿Qué es el escalado de resolución en los juegos móviles?",
-  "description": "Por qué un juego puede dibujar menos píxeles de los que tiene tu pantalla y luego ampliarlos. MetalFX de Apple, las intervenciones de Android y qué ganas y pierdes.",
+  "description": "Por qué un juego puede dibujar menos píxeles de los que tiene tu pantalla y ampliarlos: MetalFX de Apple y las intervenciones de Android.",
   "answer": "Es dibujar la imagen a una resolución menor que la de la pantalla y ampliarla después. Así la GPU trabaja menos, lo que puede dar más FPS, menos calor o más batería, a cambio de algo de nitidez. Apple ofrece a los juegos MetalFX, que amplía la imagen en menos tiempo del que costaría dibujarla a resolución completa. En Android, el fabricante puede aplicar a juegos que no se actualizan una reducción de resolución en los modos de rendimiento o batería.",
   "reviewedAt": "2026-11-28",
   "publishedAt": "2026-11-28",

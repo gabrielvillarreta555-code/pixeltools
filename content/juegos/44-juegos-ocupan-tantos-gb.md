@@ -5,7 +5,7 @@
   "games": ["Free Fire", "Fortnite", "Roblox", "Minecraft", "Clash Royale"],
   "slug": "juegos-ocupan-tantos-gb-descargas-adicionales",
   "title": "¿Por qué los juegos móviles ocupan tantos GB y descargan más al abrirlos?",
-  "description": "Texturas, sonidos y paquetes de recursos: cómo reparte Google Play las descargas de un juego, por qué el tamaño de la ficha no es el total y cuánto espacio reservar.",
+  "description": "Texturas, sonidos y paquetes de recursos: cómo reparte Google Play las descargas de un juego y por qué la ficha no muestra el tamaño total.",
   "answer": "Porque, además del código, incluyen muchos recursos: texturas, sonidos y otros archivos. Google Play permite a los estudios dividirlos en paquetes que se descargan al instalar, justo después o mientras juegas. Solo los primeros cuentan en el tamaño que muestra la ficha de la tienda; los demás llegan después y también ocupan espacio. Por eso un juego puede pedir más descarga al abrirlo por primera vez.",
   "reviewedAt": "2026-11-28",
   "publishedAt": "2026-11-28",

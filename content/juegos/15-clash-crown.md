@@ -26,9 +26,7 @@
       "supports": "Contexto especializado anterior sobre el nuevo formato."
     }
   ],
-  "related": [
-    "16-clash-merge"
-  ],
+  "related": ["16-clash-merge", "26-clash-orden-duelo", "18-clash-espejo"],
   "featured": true
 }
 ---

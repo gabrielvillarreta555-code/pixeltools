@@ -5,7 +5,7 @@
   "games": ["Juegos de Android e iOS con soporte para mando"],
   "slug": "mando-playstation-xbox-telefono",
   "title": "¿Puedo usar un mando de PlayStation o Xbox para jugar en el teléfono?",
-  "description": "Android y iOS admiten mandos populares, pero cada juego decide si los usa. Qué documentan Google y Apple, qué funciones avanzadas existen y cómo saber si tu juego es compatible.",
+  "description": "Android y iOS admiten mandos populares, pero cada juego decide si los usa. Qué documentan Google y Apple y cómo comprobar tu juego.",
   "answer": "Sí, si el juego lo admite. Android reconoce mandos desde hace años con una asignación estándar de botones, y Apple documenta compatibilidad con DualShock 4, DualSense y mandos de Xbox. Pero que el teléfono reconozca el mando no basta: el juego tiene que estar programado para usarlo. En Google Play, los juegos que lo admiten pueden aparecer señalados en su ficha.",
   "reviewedAt": "2026-11-28",
   "publishedAt": "2026-11-28",

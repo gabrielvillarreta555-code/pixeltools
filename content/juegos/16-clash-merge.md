@@ -26,9 +26,7 @@
       "supports": "Seguimiento especializado de cambios y distinción respecto a estadísticas no disponibles."
     }
   ],
-  "related": [
-    "15-clash-crown"
-  ],
+  "related": ["15-clash-crown", "19-clash-royaleapi", "17-clash-balance"],
   "featured": true
 }
 ---

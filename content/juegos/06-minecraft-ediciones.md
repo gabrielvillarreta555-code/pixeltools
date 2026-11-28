@@ -21,9 +21,7 @@
       "supports": "Plataformas de juego cruzado de cada edición; no usamos precios ni promociones."
     }
   ],
-  "related": [
-    "02-minecraft-coordenadas"
-  ],
+  "related": ["02-minecraft-coordenadas", "27-minecraft-copia", "46-juegos-android-en-pc"],
   "kind": "guia",
   "publishedAt": "2026-11-16",
   "cover": "minecraft",

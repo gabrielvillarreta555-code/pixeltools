@@ -31,9 +31,7 @@
       "supports": "Confirmación del lanzamiento en PS5."
     }
   ],
-  "related": [
-    "12-gta-album"
-  ],
+  "related": ["12-gta-album", "20-gta-ventas", "29-gta-jason-lucia"],
   "featured": true
 }
 ---

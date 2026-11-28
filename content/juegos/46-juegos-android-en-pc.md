@@ -5,7 +5,7 @@
   "games": ["Juegos de Google Play"],
   "slug": "juegos-android-en-pc-google-play-games",
   "title": "¿Puedo jugar juegos de Android en el PC de forma oficial?",
-  "description": "Google Play Games on PC lleva una selección de juegos de Android a Windows. Qué exige Google a esos juegos, qué rendimiento promete y qué no sabemos de los requisitos del PC.",
+  "description": "Google Play Games on PC lleva una selección de juegos de Android a Windows. Qué exige Google a esos juegos y qué rendimiento promete.",
   "answer": "Sí, con Google Play Games on PC, pero solo con los juegos que cada estudio adapta y publica para esa plataforma, no con cualquier app de Android. Google exige a esos juegos un mínimo de 30 FPS estables en un PC de gama baja de referencia y 60 FPS en uno de gama alta, y sin cierres en más de 20 minutos de partida. La disponibilidad depende del país, del equipo y de la cuenta.",
   "reviewedAt": "2026-11-28",
   "publishedAt": "2026-11-28",

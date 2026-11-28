@@ -5,7 +5,7 @@
   "games": ["Fortnite", "Free Fire", "Roblox", "Minecraft", "Clash Royale"],
   "slug": "google-play-dispositivo-no-compatible",
   "title": "¿Por qué Google Play dice que mi dispositivo no es compatible con un juego?",
-  "description": "Los filtros de Google Play explicados: versión de Android, arquitectura de 32 o 64 bits, OpenGL ES, sensores y país. Cómo saber cuál te afecta y por qué no conviene forzarlo.",
+  "description": "Los filtros de Google Play explicados: versión de Android, 32 o 64 bits, OpenGL ES, sensores y país. Cómo saber cuál te afecta.",
   "answer": "Porque Google Play filtra los juegos según lo que declara cada estudio: versión mínima de Android, funciones del dispositivo (sensores, versión de OpenGL ES), arquitectura del procesador y país. Si tu teléfono no cumple alguna condición, la tienda no te deja instalarlo. Un ejemplo es la arquitectura: un juego que solo incluye código de 64 bits no aparece como compatible en dispositivos que no la admiten.",
   "reviewedAt": "2026-11-28",
   "publishedAt": "2026-11-28",

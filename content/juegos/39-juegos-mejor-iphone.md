@@ -37,7 +37,7 @@
       "supports": "Metal da acceso a las capacidades de las GPU diseñadas por Apple en iPhone, iPad, Mac, Apple TV y Apple Vision Pro. Leído directamente el 27/11/2026."
     }
   ],
-  "related": ["33-modo-juego-android", "07-roblox-lag"],
+  "related": ["33-modo-juego-android", "07-roblox-lag", "42-como-funciona-gpu-telefono", "43-vulkan-opengl-es"],
   "featured": false
 }
 ---

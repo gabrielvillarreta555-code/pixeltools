@@ -36,7 +36,7 @@
       "supports": "Los SoC móviles varían sus frecuencias de CPU y usan distintos tipos de núcleo según la carga. Leído directamente el 28/11/2026."
     }
   ],
-  "related": ["35-ram-virtual-juegos", "36-juego-pierde-fps", "42-como-funciona-gpu-telefono"],
+  "related": ["35-ram-virtual-juegos", "36-juego-pierde-fps", "42-como-funciona-gpu-telefono", "44-juegos-ocupan-tantos-gb"],
   "featured": false
 }
 ---

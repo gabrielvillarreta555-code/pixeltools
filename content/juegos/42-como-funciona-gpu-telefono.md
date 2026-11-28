@@ -5,7 +5,7 @@
   "games": ["Fortnite", "Free Fire", "Roblox", "Minecraft"],
   "slug": "como-funciona-gpu-telefono",
   "title": "¿Cómo funciona la GPU de un teléfono?",
-  "description": "Por qué la gráfica de un móvil dibuja por mosaicos, qué ventaja tiene su memoria interna y por qué comparte la RAM con el procesador. Con datos de Apple y Android.",
+  "description": "Por qué la gráfica de un móvil dibuja por mosaicos, qué aporta su memoria interna y por qué comparte la RAM con el procesador.",
   "answer": "La GPU de un teléfono divide la imagen en pequeños mosaicos y dibuja cada uno usando una memoria rápida que está dentro de la propia GPU, en lugar de leer y escribir continuamente en la RAM. Apple llama a esta técnica renderizado diferido por mosaicos (TBDR) y explica que ahorra tiempo, energía y ancho de banda frente a las GPU tradicionales. Además, en Android la CPU y la GPU comparten la misma RAM, por lo que la memoria disponible afecta a ambas.",
   "reviewedAt": "2026-11-28",
   "publishedAt": "2026-11-28",
