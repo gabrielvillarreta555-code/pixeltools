@@ -145,3 +145,6 @@
 .vx-card.lead .cover-art span{display:none}
 .vx-card .kicker span,.article-head .kicker span{display:inline}
 .article-meta{display:block;text-align:left}
+/* Free Fire en móvil: la portada se muestra completa en 16:9 (sin recorte ni deformación) y el texto va debajo,
+   para conservar a los cuatro personajes. */
+@media(max-width:700px){.theme-free-fire .game-hero{display:block;min-height:0}.theme-free-fire .game-hero>img{position:relative;inset:auto;z-index:auto;width:100%;height:auto;aspect-ratio:16/9;object-position:center}.theme-free-fire .game-hero:after{content:none}.theme-free-fire .game-hero .wrap{padding-top:24px;padding-bottom:30px}}
