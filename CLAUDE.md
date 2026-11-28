@@ -8,7 +8,7 @@ No fusionar PR ni desplegar producción sin aprobación del CEO (incluido el PR 
 
 ## Estructura y URLs
 
-- Conservar el diseño actual y todas las URLs publicadas. Las herramientas de imagen siguen retiradas (410); la versión previa es recuperable con `vx-003-before-gaming` (`fa39de5`).
+- Diseño vigente: VX-DESIGN-003, identidad aprobada por el CEO el 28/11/2026 (`docs/vx-design-003/INFORME.md`): tarjetas panorámicas oscuras, artículo de lectura limpia con una sola barra de color y colores extraídos de cada portada (`npm run palettes` al añadir imágenes). Conservar todas las URLs publicadas. Las herramientas de imagen siguen retiradas (410); la versión previa es recuperable con `vx-003-before-gaming` (`fa39de5`).
 - No reutilizar `/herramientas` ni sus rutas retiradas.
 - Secciones transversales: `/rendimiento/` y `/tecnologia/` (`section` en el frontmatter). Una sección sin artículos no se publica ni aparece en el menú.
 - Comparadores interactivos y recomendadores automatizados: pospuestos. Sí se permiten artículos editoriales de comparación y de compra.
