@@ -72,4 +72,17 @@ export const officialMedia = {
     kind: 'ia', owner: 'Vélix (imagen generada con IA, aportada por dirección)',
     provenance: { receivedAt: '2026-11-28', lot: 'VX-MEDIA-002', original: 'df95b403-image.png', sha256: '104cdbaf526cb150c35a544e8a4f2f3812f963534b3ce86febb8b993c18ced41', size: '1671x941' },
   },
+  // Lote VX-MEDIA-004: portadas de universo aportadas por dirección (VX-MEDIA-002 admite personajes reconocibles).
+  minecraft: {
+    alt: 'Ilustración de estilo Minecraft: Steve con espada de diamante, Alex con arco y un lobo se enfrentan al Warden en una cueva oscura con cristales cian y amatista',
+    caption: AI_CAPTION,
+    kind: 'ia', owner: 'Vélix (imagen generada con IA, aportada por dirección)',
+    provenance: { receivedAt: '2026-11-28', lot: 'VX-MEDIA-004', original: 'ae95a274-image.png', sha256: '12c666c4294d1d624fdf3aa3226dcb1257678fb7ab4880c4003ab022eba78835', size: '1671x941' },
+  },
+  'free-fire': {
+    alt: 'Ilustración de estilo Free Fire: cuatro personajes con máscaras de payaso y de oni, sudaderas y gorra posan sobre la isla mientras otros jugadores caen en paracaídas al atardecer',
+    caption: AI_CAPTION,
+    kind: 'ia', owner: 'Vélix (imagen generada con IA, aportada por dirección)',
+    provenance: { receivedAt: '2026-11-28', lot: 'VX-MEDIA-004', original: '339b8732-image.png', sha256: '5408db8f3df9fc3e74037eb0b634a3b21759ec112d505dd7edc01373b5a5f0c5', size: '1672x941' },
+  },
 };

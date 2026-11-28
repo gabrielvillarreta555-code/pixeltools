@@ -22,8 +22,8 @@
   ],
   "kind": "guia",
   "publishedAt": "2026-11-16",
-  "cover": "free-fire",
-  "coverAlt": "Ilustración conceptual original del universo temático de free-fire",
+  "cover": "sin-portada",
+  "coverAlt": "Sin imagen: portada de texto",
   "section": "rendimiento",
   "featured": false
 }

@@ -48,3 +48,12 @@ Sustituciones aportadas por dirección para cuatro imágenes del lote 2. Huellas
 | `fd2b75ac-image.png` | 27 · Copia de un mundo | Carpeta de copias de Minecraft en el explorador de Windows, con disco externo |
 
 Las imágenes del lote 2 para estos artículos quedan sustituidas; sus observaciones dejan de aplicarse.
+
+## Lote 4 · VX-MEDIA-004 (28/11/2026)
+
+Dos ilustraciones generadas con IA, aportadas por dirección e integradas como portadas de universo. Corresponden a IMG-02 e IMG-03 de `docs/vx-media-002-politica/PROMPTS.md`, aunque su escena no es la descrita en esos prompts. Siguen la política VX-MEDIA-002, que admite personajes reconocibles. Huellas SHA-256 completas en `scripts/editorial/official-media.mjs`. Recorte central a 16:9, sin otros retoques, en WebP de 480, 960 y 1600 px.
+
+| Archivo | Destino | Contenido |
+|---|---|---|
+| `ae95a274-image.png` | Universo Minecraft (`/juegos/minecraft/`) | Steve, Alex y un lobo frente al Warden en una cueva oscura con cristales |
+| `339b8732-image.png` | Universo Free Fire (`/juegos/free-fire/`) | Cuatro personajes enmascarados sobre la isla, con paracaidistas al atardecer |

@@ -53,5 +53,15 @@
   "#1aa6ff",
   "#1a20ff",
   "#ff9f1a"
+ ],
+ "free-fire": [
+  "#751aff",
+  "#ff261a",
+  "#7dff1a"
+ ],
+ "minecraft": [
+  "#1acdff",
+  "#761aff",
+  "#ff631a"
  ]
 }

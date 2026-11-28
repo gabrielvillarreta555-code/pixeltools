@@ -24,8 +24,8 @@
   "related": ["02-minecraft-coordenadas", "27-minecraft-copia", "46-juegos-android-en-pc"],
   "kind": "guia",
   "publishedAt": "2026-11-16",
-  "cover": "minecraft",
-  "coverAlt": "Ilustración conceptual original del universo temático de minecraft",
+  "cover": "sin-portada",
+  "coverAlt": "Sin imagen: portada de texto",
   "featured": false
 }
 ---
