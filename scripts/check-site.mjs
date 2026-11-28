@@ -9,9 +9,12 @@ const drafts=process.env.INCLUDE_DRAFTS==='1';const robots=await readFile('dist/
 const articles=await loadArticles(undefined,{includeDrafts:drafts,production:prod});
 const file=p=>'dist'+(p==='/'?'/index.html':p.endsWith('/')?p+'index.html':p+'.html');
 const titles=new Set(),descriptions=new Set();
-// Rutas: portada, /juegos/, 6 universos, 4 listados, 4 páginas legales, secciones con contenido y artículos.
+// Rutas: portada, /juegos/, universos con artículos, 4 listados, 4 páginas legales, secciones con contenido y artículos.
 const liveHubs=['rendimiento','tecnologia'].filter(h=>articles.some(a=>a.section===h));
-assert.equal(routes.length,16+liveHubs.length+articles.length);
+// VX-HOME-001: un universo solo se publica si tiene artículos en este modo (en producción, sin los retenidos).
+const liveThemes=Object.keys(themes).filter(id=>articles.some(a=>a.game===id));
+assert.equal(routes.length,10+liveThemes.length+liveHubs.length+articles.length);
+for(const id of Object.keys(themes))assert.equal(routes.some(r=>r.path===`/juegos/${id}/`),liveThemes.includes(id),`universo ${id}`);
 // Los 30 artículos originales (01–30) siguen publicados en cualquier modo.
 for(const n of Array.from({length:30},(_,i)=>String(i+1).padStart(2,'0')))assert.ok(articles.some(a=>a.id.startsWith(n+'-')),`artículo original ${n} ausente`);
 if(prod){const held=(await loadArticles()).filter(needsHumanReview);for(const a of held){assert.ok(!routes.some(r=>r.path===a.path),`pendiente de revisión humana en producción: ${a.path}`);for(const r of routes)assert.ok(!(await readFile(file(r.path),'utf8')).includes(`href="${a.path}"`),`enlace a artículo retenido en ${r.path}`);}}
@@ -55,5 +58,5 @@ const media=await readdir('dist/media');assert.deepEqual(media.sort(),allowedMed
 for(const name of media)assert.ok((await stat('dist/media/'+name)).size<400000,`image budget ${name}`);
 const js=(await readdir('dist/assets')).filter(n=>n.endsWith('.js'));let bytes=0;for(const name of js)bytes+=gzipSync(await readFile('dist/assets/'+name)).length;
 bytes+=gzipSync(await readFile('dist/editorial/search.js')).length;assert.ok(bytes<10000);
-console.log(JSON.stringify({mode:prod?'production':'preview',routes:routes.length,articles:articles.length,themes:Object.keys(themes).length,responsiveImages:media.length,jsGzipBytes:bytes}));
+console.log(JSON.stringify({mode:prod?'production':'preview',routes:routes.length,articles:articles.length,themes:liveThemes.length,responsiveImages:media.length,jsGzipBytes:bytes}));
 console.log('HTML, SEO, enlaces, retiro, imágenes y presupuesto JS: OK');

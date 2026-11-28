@@ -148,3 +148,37 @@
 /* Free Fire en móvil: la portada se muestra completa en 16:9 (sin recorte ni deformación) y el texto va debajo,
    para conservar a los cuatro personajes. */
 @media(max-width:700px){.theme-free-fire .game-hero{display:block;min-height:0}.theme-free-fire .game-hero>img{position:relative;inset:auto;z-index:auto;width:100%;height:auto;aspect-ratio:16/9;object-position:center}.theme-free-fire .game-hero:after{content:none}.theme-free-fire .game-hero .wrap{padding-top:24px;padding-bottom:30px}}
+
+/* VX-HOME-001 · Portada: los universos primero. Tarjeta panorámica con el nombre sobre la imagen y una barra de color. */
+.home-universes h1{font-size:clamp(2.2rem,4.6vw,4rem);line-height:1.02;font-weight:800;letter-spacing:-.05em;color:#fff;margin:4px 0 26px}
+.universe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.universe-card{--c-glow:#ffffff18;--c-glow:color-mix(in oklch,var(--c1) 40%,transparent);position:relative;isolation:isolate;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#07070b;box-shadow:0 0 0 1px #ffffff14,0 22px 44px -26px var(--c-glow);transition:transform .2s ease,box-shadow .2s ease}
+.universe-card:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--c-glow),0 26px 54px -22px var(--c-glow)}
+.universe-card .card-media{aspect-ratio:16/9}
+.universe-card .card-media img{transition:transform .35s ease}
+.universe-card:hover .card-media img{transform:scale(1.04)}
+.universe-card .card-media::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#05050ad9 0%,#05050a66 38%,#05050a00 70%)}
+.universe-card-copy{position:absolute;left:0;right:0;bottom:4px;padding:16px 18px;display:flex;flex-direction:column;gap:4px;z-index:1}
+.universe-card-copy strong{color:#fff;font-size:clamp(1.35rem,2.3vw,2.1rem);line-height:1.05;font-weight:800;letter-spacing:-.04em;text-shadow:0 2px 18px #000a}
+.universe-card-copy span{color:#e4e4ee;font-size:.62rem;font-weight:700;letter-spacing:.12em}
+.universe-card .card-bar{position:absolute;left:0;right:0;bottom:0;z-index:1}
+.universe-card .cover-art::after{display:none}
+.home-universes{padding-bottom:12px}
+@media(max-width:700px){
+ .home-universes h1{font-size:2.1rem;margin-bottom:18px}
+ .universe-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .universe-grid>.universe-card:last-child:nth-child(odd){grid-column:1/-1}
+ .universe-card .card-media{aspect-ratio:4/3}
+ .universe-grid>.universe-card:last-child:nth-child(odd) .card-media{aspect-ratio:16/8}
+ .universe-card-copy{padding:12px}
+ .universe-card-copy strong{font-size:1.15rem}
+ .universe-card-copy span{display:none}
+}
+@media(prefers-reduced-motion:reduce){.universe-card,.universe-card:hover,.universe-card:hover .card-media img{transform:none}}
+/* Ambientación de los universos nuevos. */
+.heading-tactical .game-hero h1{text-transform:uppercase;letter-spacing:.01em;font-weight:800}
+.texture-radar{background-image:radial-gradient(circle at 85% 20%,#ff8a3d14,transparent 45%),repeating-radial-gradient(circle at 85% 20%,#ffffff05 0 1px,transparent 1px 48px)}
+.heading-stadium .game-hero h1{text-transform:uppercase;font-style:italic;letter-spacing:-.03em;font-weight:800}
+.texture-pitch{background-image:repeating-linear-gradient(90deg,#3dff8a06 0 80px,transparent 80px 160px)}
+.heading-medieval .game-hero h1{font-family:Georgia,serif;font-weight:700;letter-spacing:-.03em;text-shadow:4px 4px 0 #00000080}
+.texture-stone{background-image:radial-gradient(ellipse at 15% 0%,#ffb21a12,transparent 55%),linear-gradient(#ffffff04 1px,transparent 1px);background-size:auto,100% 40px}

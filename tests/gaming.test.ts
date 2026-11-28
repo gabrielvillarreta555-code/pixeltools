@@ -10,19 +10,19 @@ import { searchItems } from '../public/editorial/search.js';
 import { onRequest } from '../functions/_middleware';
 const source=readFileSync('content/juegos/01-roblox-280.md','utf8');
 describe('publicación editorial',()=>{
- it('conserva las diez URLs originales y distribuye las lecturas destacadas entre los seis juegos',async()=>{
-  const all=await loadArticles(); expect(all).toHaveLength(50);
+ it('conserva las diez URLs originales y distribuye las lecturas destacadas entre los nueve juegos',async()=>{
+  const all=await loadArticles(); expect(all).toHaveLength(65);
   for(const file of execFileSync('git',['ls-tree','-r','--name-only','fa39de5','content/juegos'],{encoding:'utf8'}).trim().split('\n')){
    const old=JSON.parse(execFileSync('git',['show',`fa39de5:${file}`],{encoding:'utf8'}).split('---')[1]);
    expect(all.some(a=>a.path===`/juegos/${old.game}/${old.slug}`)).toBe(true);
   }
-  for(const [game, count] of Object.entries({'gta-vi': 4, 'free-fire': 3, 'clash-royale': 6, minecraft: 1, fortnite: 2, roblox: 2})) {
+  for(const [game, count] of Object.entries({'gta-vi': 4, 'free-fire': 3, 'clash-royale': 6, minecraft: 1, fortnite: 2, roblox: 2, 'call-of-duty-mobile': 4, 'ea-sports-fc-mobile': 4, 'clash-of-clans': 4})) {
    expect(all.filter(a=>a.featured&&a.game===game)).toHaveLength(count);
   }
  });
  it('valida seis temas completos con portada y ambientación distintas',()=>{
-  expect(Object.keys(themes)).toHaveLength(6);
-  for(const key of ['hero','texture','card','heading','background'])expect(new Set(Object.values(themes).map(t=>t[key])).size).toBe(6);
+  expect(Object.keys(themes)).toHaveLength(9);
+  for(const key of ['hero','texture','card','heading','background'])expect(new Set(Object.values(themes).map(t=>t[key])).size).toBe(9);
  });
  it.each([['"roblox"','"../private"'],['"published"','"scheduled"'],['"2026-11-16"','"2099-11-16"'],['"2026-11-16"','"2026-02-30"'],['"guia"','"fake"'],['https://en.help.roblox.com','javascript:alert(1)//']])('rechaza metadatos inválidos %s',(a,b)=>expect(()=>parseArticle(source.replace(a,b))).toThrow());
  it('impide H1 duplicado y ejecutables en cuerpo o JSON-LD',()=>{
