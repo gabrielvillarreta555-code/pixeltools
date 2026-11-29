@@ -61,6 +61,10 @@ Una ciudad industrial en el centro del estado, junto al **lago Leonida**, con un
 
 Un parque nacional que completa el mapa. Rockstar no ha detallado más en las fuentes que hemos podido consultar.
 
+## Una nota sobre el mapa
+
+Estas seis regiones son las que se han promocionado. No hay que entenderlas necesariamente como una división completa del territorio: el juego puede tener otras zonas.
+
 ## Por qué importa el mapa
 
 En un mundo abierto, cada región cambia el tono de lo que haces: no se vive igual una persecución por Vice City que por los canales de Grassrivers. Y la historia de Jason y Lucia recorre todo el estado, como contamos en [qué aporta la historia de Jason y Lucia](/juegos/gta-vi/gta-vi-jason-lucia-dos-protagonistas).

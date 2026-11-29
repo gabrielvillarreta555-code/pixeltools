@@ -57,7 +57,7 @@ Las fuentes especializadas no coinciden en la frecuencia ni en el número de nú
 
 ## ¿Cuál es más potente?
 
-Depende de la prueba. Algunas comparativas dan al Dimensity una ligera ventaja en gráficos, dentro del margen de error; otras pruebas favorecen al Snapdragon. Es decir: **están muy cerca**. Y una puntuación de benchmark, por sí sola, no te dice cómo irá tu juego.
+Depende de la prueba. Algunas comparativas dan al Dimensity una ligera ventaja en gráficos, dentro del margen de error; otras pruebas favorecen al Snapdragon. Es decir: **están muy cerca** y no hay un ganador universal. Además, una prueba corta mide el **rendimiento máximo**; en una partida larga cuenta el **rendimiento sostenido**, que depende del calor y de cada teléfono. Y una puntuación de benchmark, por sí sola, no te dice cómo irá tu juego.
 
 ## Lo que decide de verdad
 

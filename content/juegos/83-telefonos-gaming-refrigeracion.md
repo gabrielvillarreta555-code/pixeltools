@@ -54,7 +54,7 @@ El calor es el gran enemigo del rendimiento: cuando el teléfono se calienta, ba
 
 ## La refrigeración líquida
 
-Muchos teléfonos gaming incluyen sistemas de **refrigeración líquida** que reparten el calor por el interior. RedMagic anuncia para su próximo 12 Pro una refrigeración de **doble circuito**.
+Muchos teléfonos gaming incluyen sistemas de **refrigeración líquida** que reparten el calor por el interior. RedMagic anuncia para su próximo 12 Pro una refrigeración de **doble circuito**. Ese modelo estaba en fase previa al lanzamiento en la fuente consultada; comprueba su disponibilidad en tu país.
 
 ## La batería
 

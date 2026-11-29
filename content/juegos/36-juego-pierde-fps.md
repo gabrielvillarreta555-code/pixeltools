@@ -6,7 +6,7 @@
   "slug": "juego-pierde-fps-despues-de-minutos",
   "title": "¿Por qué un juego pierde FPS después de varios minutos?",
   "description": "El límite térmico explica por qué una partida empieza fluida y se vuelve lenta. Qué dice Android, qué recomienda Garena y qué puedes cambiar hoy.",
-  "answer": "Casi siempre por calor. El teléfono solo puede mantener su máxima potencia durante un tiempo; cuando se acerca a su límite de temperatura, baja las frecuencias del procesador y de la gráfica para protegerse, y el juego pierde FPS. Bajar gráficos o el límite de FPS, no jugar mientras carga y evitar fuentes de calor suele dar una partida más estable.",
+  "answer": "Muy a menudo, por calor. El teléfono solo puede mantener su máxima potencia durante un tiempo; cuando se acerca a su límite de temperatura, baja las frecuencias del procesador y de la gráfica para protegerse, y el juego pierde FPS. Bajar gráficos o el límite de FPS, no jugar mientras carga y evitar fuentes de calor suele dar una partida más estable.",
   "reviewedAt": "2026-11-27",
   "publishedAt": "2026-11-27",
   "status": "published",

@@ -6,9 +6,13 @@
   "kind": "actualizacion",
   "title": "FC Mobile estrena el rango 6: qué cambia con los Elite Rank Up Points",
   "description": "Los jugadores de rango 5 ya pueden subir a rango 6 con una nueva moneda. Lo que gana tu jugador y lo que pierdes al hacerlo.",
-  "answer": "Desde el 19 de noviembre de 2026, EA Sports FC Mobile permite subir a rango 6 a los jugadores que ya están en rango 5, usando Elite Rank Up Points. El rango 6 desbloquea puntos de habilidad adicionales, pero el jugador pasa a ser intransferible para siempre: ya no podrás venderlo en el mercado. El juego muestra una confirmación antes de cada mejora.",
-  "scope": "Basado en el anuncio oficial de EA del 19/11/2026. EA no publica en ese anuncio el coste en Elite Rank Up Points; las cifras de guías no oficiales no coinciden, así que no las damos.",
-  "related": ["61-fcm-subir-rango-6-guia", "59-fcm-a-quien-subir", "60-fcm-playstyles"],
+  "answer": "Desde el 19 de noviembre de 2026, EA Sports FC Mobile permite subir a rango 6 a los jugadores que ya están en rango 5, usando Elite Rank Up Points. El rango 6 suma +1 de GRL, un punto de habilidad adicional y un borde animado exclusivo, pero el jugador pasa a ser intransferible para siempre. El juego pide una confirmación antes de cada mejora. Los puntos se consiguen en los eventos principales y con opciones de pago.",
+  "scope": "Basado en el anuncio oficial de EA del 19/11/2026. EA no publica en ese anuncio el coste exacto en Elite Rank Up Points; las cifras de guías no oficiales no coinciden, así que no las damos.",
+  "related": [
+    "61-fcm-subir-rango-6-guia",
+    "59-fcm-a-quien-subir",
+    "60-fcm-playstyles"
+  ],
   "status": "published",
   "publishedAt": "2026-11-28",
   "reviewedAt": "2026-11-28",
@@ -18,7 +22,11 @@
   "coverAlt": "Sin imagen: portada de texto",
   "featured": true,
   "sources": [
-    {"label": "EA: Elite Rank Up Points & Handbook Arrive in EA SPORTS FC Mobile", "url": "https://www.ea.com/games/ea-sports-fc/fc-mobile/news/fcm27-elite-rank-up-point-handbook", "supports": "19/11/2026: los jugadores de rango 5 pueden pasar a rango 6 con Elite Rank Up Points y desbloquear puntos de habilidad adicionales; al llegar a rango 6 el jugador queda intransferible de forma permanente; aparece una confirmación antes de cada mejora; el Handbook llegará con recomendaciones y accesos rápidos. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."}
+    {
+      "label": "EA: Elite Rank Up Points & Handbook Arrive in EA SPORTS FC Mobile",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-mobile/news/fcm27-elite-rank-up-point-handbook",
+      "supports": "Comunicado oficial de EA del 19/11/2026: los jugadores de rango 5 pueden pasar a rango 6 con Elite Rank Up Points; el rango 6 da +1 de GRL, un punto de habilidad adicional y un borde animado exclusivo; el jugador queda intransferible de forma permanente; aparece una confirmación obligatoria antes de la mejora; los Elite Rank Up Points se obtienen en los eventos principales y con opciones adicionales de pago; el Handbook llegará más adelante. Consulta asistida (búsqueda web del 28/11/2026). Afirmaciones contrastadas por dirección con la fuente oficial en VX-VERIFY-001 (29/11/2026); pendiente de la confirmación humana de la cita."
+    }
   ]
 }
 ---
@@ -27,11 +35,15 @@ EA Sports FC Mobile ha añadido un escalón más a la progresión de tus jugador
 
 ## Qué gana tu jugador
 
-Subir a rango 6 desbloquea **puntos de habilidad adicionales**, que puedes repartir para mejorar al jugador. Es una forma de seguir haciendo crecer a tus favoritos cuando ya habían llegado al techo anterior.
+Subir a rango 6 suma **+1 de GRL**, **un punto de habilidad adicional** y un **borde animado exclusivo** para la carta del jugador. Es una forma de seguir haciendo crecer a tus favoritos cuando ya habían llegado al techo anterior.
 
 ## Lo que pierdes
 
 Hay un precio que no se paga en puntos: **un jugador en rango 6 queda intransferible para siempre**. No podrás venderlo en el mercado ni cambiarlo después. Por eso el juego te pide confirmar antes de cada mejora. Antes de aceptar, piensa si ese jugador va a seguir en tu once durante mucho tiempo; te damos criterios en [a qué jugadores conviene subir a rango 6](/juegos/ea-sports-fc-mobile/a-que-jugadores-subir-rango-6).
+
+## De dónde salen los puntos
+
+EA indica que los Elite Rank Up Points se consiguen en los **eventos principales** y con **opciones adicionales de pago**.
 
 ## Y llega el Handbook
 
