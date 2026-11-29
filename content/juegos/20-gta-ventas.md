@@ -5,7 +5,7 @@
   "slug": "ventas-gta-6-primer-dia",
   "kind": "noticia",
   "title": "GTA VI registra 3.790 millones de dólares en ventas el primer día, según Take-Two",
-  "description": "Take-Two estima 3.790 millones de dólares en ventas minoristas mundiales de GTA VI. Qué mide el dato y cómo leer las 32,5 millones de unidades previas al estreno.",
+  "description": "Take-Two estima 3.790 millones de dólares en ventas de GTA VI. Qué mide el dato y cómo leer las 32,5 millones de unidades previas al estreno.",
   "answer": "Take-Two comunicó el 20 de noviembre que GTA VI alcanzó unos 3.790 millones de dólares en ventas minoristas mundiales hasta el cierre del día de lanzamiento, el 19 de noviembre.",
   "scope": "El importe es una estimación mundial de la compañía. Las cifras de ventas y preventa tienen unidades y cortes distintos.",
   "related": [

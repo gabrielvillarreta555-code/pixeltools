@@ -26,9 +26,7 @@
       "supports": "Contraste periodístico del lanzamiento musical."
     }
   ],
-  "related": [
-    "11-gta-lanzamiento"
-  ],
+  "related": ["11-gta-lanzamiento", "20-gta-ventas", "29-gta-jason-lucia"],
   "featured": true
 }
 ---

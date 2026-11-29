@@ -21,13 +21,11 @@
       "supports": "Documenta que las coordenadas se pueden activar sin habilitar trucos; no es una referencia de la versión actual."
     }
   ],
-  "related": [
-    "06-minecraft-ediciones"
-  ],
+  "related": ["06-minecraft-ediciones", "27-minecraft-copia", "21-minecraft-deep-freeze"],
   "kind": "guia",
   "publishedAt": "2026-11-16",
-  "cover": "minecraft",
-  "coverAlt": "Ilustración conceptual original del universo temático de minecraft",
+  "cover": "sin-portada",
+  "coverAlt": "Sin imagen: portada de texto",
   "featured": false
 }
 ---

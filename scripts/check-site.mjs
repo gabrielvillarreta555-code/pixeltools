@@ -1,15 +1,27 @@
 import assert from 'node:assert/strict';
 import { readFile,access,readdir,stat } from 'node:fs/promises';
 import { gzipSync } from 'node:zlib';
-import { loadArticles,escapeHtml } from './editorial/content.mjs';
-import { officialMedia } from './editorial/official-media.mjs';
+import { loadArticles,escapeHtml,needsHumanReview } from './editorial/content.mjs';
+import { officialMedia as registeredMedia, pendingRights } from './editorial/official-media.mjs';
 import { themes,retired } from './editorial/themes.mjs';
 const routes=JSON.parse(await readFile('dist/editorial/routes.json','utf8'));
-const articles=await loadArticles(),robots=await readFile('dist/robots.txt','utf8'),prod=robots.includes('Allow: /');
+const drafts=process.env.INCLUDE_DRAFTS==='1';const robots=await readFile('dist/robots.txt','utf8'),prod=robots.includes('Allow: /');
+const articles=await loadArticles(undefined,{includeDrafts:drafts,production:prod});
 const file=p=>'dist'+(p==='/'?'/index.html':p.endsWith('/')?p+'index.html':p+'.html');
 const titles=new Set(),descriptions=new Set();
-assert.equal(routes.length,46);assert.equal(articles.length,30);
+// Rutas: portada, /juegos/, universos con artículos, 4 listados, 4 páginas legales, secciones con contenido y artículos.
+const liveHubs=['rendimiento','tecnologia'].filter(h=>articles.some(a=>a.section===h));
+// VX-HOME-001: un universo solo se publica si tiene artículos en este modo (en producción, sin los retenidos).
+const liveThemes=Object.keys(themes).filter(id=>articles.some(a=>a.game===id));
+assert.equal(routes.length,10+liveThemes.length+liveHubs.length+articles.length);
+for(const id of Object.keys(themes))assert.equal(routes.some(r=>r.path===`/juegos/${id}/`),liveThemes.includes(id),`universo ${id}`);
+// Los 30 artículos originales (01–30) siguen publicados en cualquier modo.
+for(const n of Array.from({length:30},(_,i)=>String(i+1).padStart(2,'0')))assert.ok(articles.some(a=>a.id.startsWith(n+'-')),`artículo original ${n} ausente`);
+if(prod){const held=(await loadArticles()).filter(needsHumanReview);for(const a of held){assert.ok(!routes.some(r=>r.path===a.path),`pendiente de revisión humana en producción: ${a.path}`);for(const r of routes)assert.ok(!(await readFile(file(r.path),'utf8')).includes(`href="${a.path}"`),`enlace a artículo retenido en ${r.path}`);}}
+if(prod)assert.ok(!drafts&&!articles.some(a=>a.status!=='published'),'borradores en producción');
 assert.equal(new Set(articles.map(a=>a.body)).size,articles.length);
+// En producción no se sirven las imágenes con permiso de uso pendiente.
+const officialMedia = prod ? Object.fromEntries(Object.entries(registeredMedia).filter(([id]) => !pendingRights.includes(id))) : registeredMedia;
 const allowedMedia = Object.keys(officialMedia).flatMap(cover => [480,960,1600].map(size => `${cover}-${size}.webp`));
 for(const route of routes){
  const html=await readFile(file(route.path),'utf8');
@@ -28,7 +40,9 @@ for(const route of routes){
  if(a){assert.ok(html.includes(escapeHtml(a.answer))&&html.includes(a.html));const ld=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);assert.ok(['Article','NewsArticle'].includes(ld['@graph'][0]['@type']));assert.equal(ld['@graph'][0].headline,a.title);const expectedImage = '/media/'+a.cover+'-1600.webp';
  if(Object.hasOwn(officialMedia,a.cover)) {
   assert.ok(ld['@graph'][0].image[0].endsWith(expectedImage));
-  assert.match(html,/This material is unofficial and is not endorsed by Supercell/);
+  if(officialMedia[a.cover].owner==='Supercell')assert.match(html,/This material is unofficial and is not endorsed by Supercell/);
+  else assert.doesNotMatch(html,/This material is unofficial and is not endorsed by Supercell/);
+  if(officialMedia[a.cover].kind==='ia')assert.ok(html.includes('generada con IA'),`${route.path}: falta la identificación de imagen IA`);
  } else {
   assert.equal(ld['@graph'][0].image, undefined);
   assert.doesNotMatch(html, /property="og:image"/);
@@ -37,10 +51,14 @@ for(const route of routes){
 if(prod){const xml=await readFile('dist/sitemap.xml','utf8');assert.deepEqual([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]).sort(),routes.map(r=>'https://velixblue.com'+r.path).sort());assert.ok(!(await readFile('dist/_headers','utf8')).includes('X-Robots-Tag'));}else{await assert.rejects(access('dist/sitemap.xml'));assert.match(await readFile('dist/_headers','utf8'),/X-Robots-Tag: noindex/);}
 for(const path of retired)assert.match(await readFile(file(path),'utf8'),/name="robots" content="noindex/);
 for(const dir of ['models','ort','ocr'])await assert.rejects(access('dist/'+dir));
+// VX-STR-001: una sección solo existe si tiene artículos; nunca se reabre /herramientas.
+const hubRoutes=routes.filter(r=>['/rendimiento/','/tecnologia/'].includes(r.path)).map(r=>r.path);
+for(const hub of ['rendimiento','tecnologia']){const items=articles.filter(a=>a.section===hub);if(items.length){assert.ok(hubRoutes.includes(`/${hub}/`));const html=await readFile(file(`/${hub}/`),'utf8');for(const a of items)assert.ok(html.includes(`href="${a.path}"`),`${hub}: ${a.path}`);assert.match(await readFile('dist/index.html','utf8'),new RegExp(`href="/${hub}/"`));}else{await assert.rejects(access(file(`/${hub}/`)));assert.doesNotMatch(await readFile('dist/index.html','utf8'),new RegExp(`href="/${hub}/"`));}}
+assert.ok(!routes.some(r=>r.path.startsWith('/herramientas')));
 const sw=await readFile('dist/sw.js','utf8');assert.ok(sw.includes('registration.unregister()'));assert.ok(!sw.includes('fetch('));
 const media=await readdir('dist/media');assert.deepEqual(media.sort(),allowedMedia.sort());
 for(const name of media)assert.ok((await stat('dist/media/'+name)).size<400000,`image budget ${name}`);
 const js=(await readdir('dist/assets')).filter(n=>n.endsWith('.js'));let bytes=0;for(const name of js)bytes+=gzipSync(await readFile('dist/assets/'+name)).length;
 bytes+=gzipSync(await readFile('dist/editorial/search.js')).length;assert.ok(bytes<10000);
-console.log(JSON.stringify({mode:prod?'production':'preview',routes:routes.length,articles:articles.length,themes:Object.keys(themes).length,responsiveImages:media.length,jsGzipBytes:bytes}));
+console.log(JSON.stringify({mode:prod?'production':'preview',routes:routes.length,articles:articles.length,themes:liveThemes.length,responsiveImages:media.length,jsGzipBytes:bytes}));
 console.log('HTML, SEO, enlaces, retiro, imágenes y presupuesto JS: OK');
