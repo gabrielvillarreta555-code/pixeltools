@@ -28,6 +28,11 @@
   "featured": false,
   "sources": [
     {
+      "label": "Apple Soporte: usar el modo juego en el iPhone",
+      "url": "https://support.apple.com/es-la/105118",
+      "supports": "Fuente oficial prioritaria propuesta en VX-VERIFY-001. Consulta asistida: no accesible desde nuestro entorno y la última comprobación de dirección devolvió HTTP 429; pendiente de leer y confirmar activación automática, prioridad de recursos y reducción de latencia."
+    },
+    {
       "label": "Apple App Store: Up Your Game With Game Mode",
       "url": "https://apps.apple.com/ca/story/id1760172878",
       "supports": "El modo juego mejora la respuesta de los mandos inalámbricos y de los AirPods reduciendo la latencia. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."

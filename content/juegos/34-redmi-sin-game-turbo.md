@@ -6,7 +6,7 @@
   "slug": "redmi-sin-modo-juego-game-turbo",
   "title": "¿Por qué mi Redmi no tiene Game Turbo (modo juego)?",
   "description": "Xiaomi confirma que algunos Redmi, como el REDMI 12 y el 12C, no admiten Game Turbo. Cómo comprobar tu modelo y dónde está la función si es compatible.",
-  "answer": "Puede que tu modelo no lo admita: Xiaomi indica oficialmente que el REDMI 12 y el REDMI 12C no son compatibles con Game Turbo. En los modelos compatibles, la función no está en Ajustes sino en la app Seguridad. Busca la página de soporte de tu modelo exacto en mi.com antes de dar por hecho que hay un fallo.",
+  "answer": "Puede que tu modelo no lo admita: Xiaomi indica oficialmente que el REDMI 12 y el REDMI 12C no son compatibles con Game Turbo. En los modelos en los que Xiaomi documenta la ruta, como el Xiaomi 14T Pro, se abre desde la app Seguridad; comprueba la de tu modelo. Busca la página de soporte de tu modelo exacto en mi.com antes de dar por hecho que hay un fallo.",
   "reviewedAt": "2026-11-27",
   "publishedAt": "2026-11-27",
   "status": "published",

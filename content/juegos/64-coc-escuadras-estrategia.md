@@ -7,8 +7,12 @@
   "title": "Escuadras en Clash of Clans: cuándo te conviene usarlas",
   "description": "Las escuadras despliegan un grupo fijo de tropas con un toque y ocupan menos espacio. Cuándo aprovecharlas y cuándo es mejor tu ejército de siempre.",
   "answer": "Las escuadras son grupos fijos de tropas que se despliegan de un solo toque y ocupan menos espacio en el campamento que las mismas tropas por separado. Se desbloquean desde el Ayuntamiento 8 con el Cuartel de Escuadras. Úsalas cuando ese grupo encaja con tu plan de ataque y el espacio ahorrado te permite llevar algo más; evítalas si necesitas repartir esas tropas por varios puntos.",
-  "scope": "Reglas según las notas oficiales de Supercell y guías especializadas. Las recomendaciones son criterio editorial de Vélix, sin porcentajes de victoria.",
-  "related": ["62-coc-ayuntamiento-19", "65-coc-nuevas-defensas", "66-coc-bonificacion-estrellas"],
+  "scope": "Reglas según las notas oficiales de Supercell. Las recomendaciones son criterio editorial de Vélix, sin porcentajes de victoria.",
+  "related": [
+    "62-coc-ayuntamiento-19",
+    "65-coc-nuevas-defensas",
+    "66-coc-bonificacion-estrellas"
+  ],
   "status": "published",
   "publishedAt": "2026-11-28",
   "reviewedAt": "2026-11-28",
@@ -17,8 +21,11 @@
   "coverAlt": "Sin imagen: portada de texto",
   "featured": true,
   "sources": [
-    {"label": "Supercell: The Clash of Titans Update Is Rolling Out", "url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/", "supports": "Las escuadras son grupos fijos de tropas que se despliegan juntos de un toque; no se pueden cambiar sus tropas; disponibles desde el Ayuntamiento 8 al construir y mejorar el Cuartel de Escuadras. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."},
-    {"label": "Sportskeeda: qué son las escuadras de Clash of Clans", "url": "https://www.sportskeeda.com/mobile-games/what-squads-clash-clans-coc-november-2026-update-how-unlock-work", "supports": "Las escuadras ocupan menos espacio que entrenar las mismas tropas por separado; por debajo del Ayuntamiento 19 permanecen en nivel 1 y sus tropas usan los niveles del laboratorio. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."}
+    {
+      "label": "Supercell: The Clash of Titans Update Is Rolling Out",
+      "url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+      "supports": "Las escuadras son grupos fijos de tropas que se despliegan juntos; no se pueden cambiar sus tropas; están disponibles desde el Ayuntamiento 8 con el Cuartel de Escuadras; ahorran espacio de campamento; las mejoras de nivel de las escuadras son exclusivas del Ayuntamiento 19. Consulta asistida (búsqueda web del 28/11/2026). Afirmaciones contrastadas por dirección con la fuente oficial en VX-VERIFY-001 (29/11/2026); pendiente de la confirmación humana de la cita."
+    }
   ]
 }
 ---
@@ -39,4 +46,4 @@ Antes de cambiar tu ejército, dibuja tu ataque: dónde entra el grupo principal
 
 ## Por qué el Ayuntamiento importa
 
-Por debajo del Ayuntamiento 19, las escuadras se quedan en nivel 1, aunque sus tropas usan los niveles de tu laboratorio. Las mejoras de las escuadras llegan con el Ayuntamiento 19, que resumimos en [todo lo que trae Clash of Titans](/juegos/clash-of-clans/ayuntamiento-19-clash-of-titans).
+Las **mejoras de nivel de las escuadras** solo están disponibles en el Ayuntamiento 19, que resumimos en [todo lo que trae Clash of Titans](/juegos/clash-of-clans/ayuntamiento-19-clash-of-titans).
