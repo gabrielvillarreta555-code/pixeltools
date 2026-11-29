@@ -39,7 +39,9 @@ export function card(a, {lead=false,compact=false}={}) {
 }
 // Tarjeta de universo VX-HOME-001: portada panorámica, nombre grande y barra con los colores de la imagen.
 export const universeColors = t => (Object.hasOwn(palettes, t.hero) && palettes[t.hero]) || t.vivid;
-export const gameTile = (id,t,eager=false) => `<a class="universe-card${Object.hasOwn(officialMedia,t.hero)?'':' text-cover'}" id="${id}" href="/juegos/${id}/" style="${colorVars(universeColors(t))}"><div class="card-media">${image(t.hero,eager,'(max-width:700px) 50vw, 33vw')||'<div class="cover-art" aria-hidden="true"></div>'}</div><div class="universe-card-copy"><strong>${e(t.name)}</strong><span>${e(t.eyebrow)}</span></div><div class="card-bar" aria-hidden="true"></div></a>`;
+export const gameTile = (id,t,eager=false) => `<a class="universe-card${Object.hasOwn(officialMedia,t.hero)?'':' text-cover'}" id="${id}" href="/juegos/${id}/" style="${colorVars(universeColors(t))}"><div class="card-media">${image(t.hero,eager,'(max-width:700px) 50vw, 33vw')||'<div class="cover-art" aria-hidden="true"></div>'}</div><strong>${e(t.name)}</strong><div class="card-bar" aria-hidden="true"></div></a>`;
+// Fila de noticia de la portada (referencia VX-HOME-001): miniatura panorámica a la izquierda, juego y título a la derecha.
+export const newsRow = a => `<article class="news-row" style="${colorVars(colorsFor(a))}"><a href="${e(a.path)}"><div class="card-media">${cover(a,{sizes:'(max-width:700px) 40vw, 320px'})}</div><div><div class="kicker">${e(place(a).name)}</div><h3>${e(a.title)}</h3><time datetime="${a.publishedAt}">${date(a.publishedAt)}</time></div></a></article>`;
 export const sectionHeader = (title,link,label='Ver todo')=>`<div class="section-heading"><h2>${title}</h2>${link?`<a href="${link}">${label} <span aria-hidden="true">→</span></a>`:''}</div>`;
 // Página de artículo VX-DESIGN-003: portada, categoría y juego, título, una barra de color y lectura limpia.
 // Fuentes, alcance y declaración de pruebas se mantienen completos, de forma discreta al final.
