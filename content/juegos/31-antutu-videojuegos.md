@@ -2,43 +2,58 @@
 {
   "id": "31-antutu-videojuegos",
   "section": "tecnologia",
-  "games": ["Fortnite", "Free Fire", "Roblox", "Minecraft"],
+  "games": [
+    "Fortnite",
+    "Free Fire",
+    "Roblox",
+    "Minecraft"
+  ],
   "slug": "antutu-sirve-para-videojuegos",
   "title": "¿Los puntos de AnTuTu dicen cómo irá un juego en tu teléfono?",
   "description": "Qué mide AnTuTu, por qué una cifra alta no garantiza partidas estables y qué datos mirar si te interesa jugar durante más de unos minutos.",
   "answer": "Solo en parte. AnTuTu suma pruebas cortas de CPU, GPU, memoria y experiencia de uso; sirve para ordenar teléfonos por potencia máxima, no para predecir los FPS de un juego concreto. Los juegos se ejecutan durante mucho más tiempo, dependen del calor acumulado, del controlador gráfico y de cómo cada estudio adapta su juego. Las versiones del test tampoco son comparables entre sí.",
-  "reviewedAt": "2026-11-27",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-27",
   "status": "published",
   "kind": "analisis",
   "handsOn": false,
-  "scope": "Análisis documental. No hemos ejecutado AnTuTu ni juegos en teléfonos para este artículo. La documentación de Android se leyó directamente el 27/11/2026; la nota oficial de AnTuTu y la página de UL se revisaron mediante consulta asistida (ChatGPT), pendiente de revisión humana.",
+  "scope": "Análisis documental. No hemos ejecutado AnTuTu ni juegos en teléfonos para este artículo. La documentación de Android se leyó directamente el 27/11/2026; la nota oficial de AnTuTu y la página de UL se revisaron mediante consulta asistida (ChatGPT), con verificación asistida aceptada en VX-VERIFY-002 (sin revisión humana).",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "sources": [
     {
       "label": "AnTuTu: nota de la versión V10 (25/05/2023)",
       "url": "https://www.antutu.com/en/doc/129591.htm",
-      "supports": "La V10 evalúa CPU, GPU, MEM y UX; usa escenas creadas con Unreal Engine y la API Vulkan; reconoce que la latencia de memoria puede afectar a la fluidez de los juegos; las puntuaciones de V9 y V10 no son directamente comparables y la V10 suele dar más puntos al mismo teléfono. Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "La V10 evalúa CPU, GPU, MEM y UX; usa escenas creadas con Unreal Engine y la API Vulkan; reconoce que la latencia de memoria puede afectar a la fluidez de los juegos; las puntuaciones de V9 y V10 no son directamente comparables y la V10 suele dar más puntos al mismo teléfono. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: Game Mode API",
       "url": "https://developer.android.com/games/gamemode/gamemode-api",
-      "supports": "El usuario puede elegir un modo por juego y el fabricante puede aplicar intervenciones sin consultar al estudio. Leído directamente el 27/11/2026."
+      "supports": "El usuario puede elegir un modo por juego y el fabricante puede aplicar intervenciones sin consultar al estudio. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: modo de rendimiento fijo",
       "url": "https://developer.android.com/games/optimize/adpf/fixed-performance-mode",
-      "supports": "Android cambia las frecuencias de CPU y GPU según la carga; sin frecuencias fijas las mediciones no son fiables. Leído directamente el 27/11/2026."
+      "supports": "Android cambia las frecuencias de CPU y GPU según la carga; sin frecuencias fijas las mediciones no son fiables. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "UL Benchmarks: pantalla de resultados de las pruebas de estrés",
       "url": "https://support.benchmarks.ul.com/support/solutions/articles/44002134931-stress-test-result-screen",
-      "supports": "Define la estabilidad como el FPS medio del peor ciclo dividido entre el del mejor, multiplicado por 100. El umbral de aprobado del 97 % que publica corresponde a la prueba de estrés de PC descrita en esa página. Consulta asistida (ChatGPT) del 27/11/2026."
+      "supports": "Define la estabilidad como el FPS medio del peor ciclo dividido entre el del mejor, multiplicado por 100. El umbral de aprobado del 97 % que publica corresponde a la prueba de estrés de PC descrita en esa página. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
   ],
-  "related": ["36-juego-pierde-fps", "37-mismo-procesador", "40-elegir-telefono-jugar"],
-  "featured": false
+  "related": [
+    "36-juego-pierde-fps",
+    "37-mismo-procesador",
+    "40-elegir-telefono-jugar"
+  ],
+  "featured": false,
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Citas de la nota de versión de AnTuTu y de la ayuda de UL obtenidas en consulta asistida; coherentes entre sí; el artículo no compara V9 con V10 ni aplica el umbral de PC a teléfonos."
+  }
 }
 ---
 

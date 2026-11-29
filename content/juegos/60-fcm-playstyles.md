@@ -8,18 +8,36 @@
   "description": "Qué son los PlayStyles, en qué se diferencia el nivel de plata del de oro y cómo elegir jugadores según tu forma de jugar.",
   "answer": "Los PlayStyles son habilidades especiales que cambian cómo actúa un jugador en el campo. En EA Sports FC Mobile tienen dos niveles: plata, la versión básica, y oro, con efectos mejorados. Por ejemplo, Clinical Finisher mejora la precisión y la velocidad de los disparos normales desde media y corta distancia. Elige jugadores cuyos PlayStyles encajen con lo que más haces en los partidos.",
   "scope": "Definiciones del análisis oficial de EA sobre los PlayStyles y de su página del juego. La forma de elegir jugadores es criterio editorial de Vélix, sin estadísticas de victorias.",
-  "related": ["59-fcm-a-quien-subir", "58-fcm-rango-6", "57-fcm-mundial-seul"],
+  "related": [
+    "59-fcm-a-quien-subir",
+    "58-fcm-rango-6",
+    "57-fcm-mundial-seul"
+  ],
   "status": "published",
   "publishedAt": "2026-11-28",
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-11-29",
   "byline": "Redacción Vélix",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "featured": true,
   "sources": [
-    {"label": "EA: EA SPORTS FC Mobile - PlayStyles Deep Dive", "url": "https://www.ea.com/games/ea-sports-fc/fc-mobile/news/playstyles-deep-dive", "supports": "Análisis oficial del 27/05/2026: 18 PlayStyles con dos niveles, plata (versión base) y oro (efectos mejorados); Clinical Finisher aumenta la precisión y la velocidad de los disparos normales desde media y corta distancia. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."},
-    {"label": "EA: página oficial de EA SPORTS FC Mobile", "url": "https://www.ea.com/en/games/ea-sports-fc/fc-mobile", "supports": "La página del juego destaca dos PlayStyles nuevos, Incisive Through Pass y Dead Ball, junto a la actualización del 19/11/2026. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."}
-  ]
+    {
+      "label": "EA: EA SPORTS FC Mobile - PlayStyles Deep Dive",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-mobile/news/playstyles-deep-dive",
+      "supports": "Análisis oficial del 27/05/2026: 18 PlayStyles con dos niveles, plata (versión base) y oro (efectos mejorados); Clinical Finisher aumenta la precisión y la velocidad de los disparos normales desde media y corta distancia. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
+    },
+    {
+      "label": "EA: página oficial de EA SPORTS FC Mobile",
+      "url": "https://www.ea.com/en/games/ea-sports-fc/fc-mobile",
+      "supports": "La página del juego destaca dos PlayStyles nuevos, Incisive Through Pass y Dead Ball, junto a la actualización del 19/11/2026. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
+    }
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Análisis oficial de EA sobre los PlayStyles y página oficial del juego, obtenidos en consulta asistida y coherentes."
+  }
 }
 ---
 

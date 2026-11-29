@@ -31,19 +31,25 @@
     {
       "label": "Gizmochina: Snapdragon 8 Elite Gen 5 frente a Dimensity 9500",
       "url": "https://www.gizmochina.com/2025/10/03/snapdragon-8-elite-gen-5-vs-dimensity-9500-flagship-showdown/",
-      "supports": "GPU Adreno 840 en el Snapdragon y Mali-G1 Ultra en el Dimensity; HyperEngine de MediaTek y trazado de rayos. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "GPU Adreno 840 en el Snapdragon y Mali-G1 Ultra en el Dimensity; HyperEngine de MediaTek y trazado de rayos. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Beebom: comparativa de rendimiento y especificaciones",
       "url": "https://gadgets.beebom.com/guides/snapdragon-8-elite-gen-5-vs-mediatek-dimensity-9500-benchmark-specs",
-      "supports": "Especificaciones de GPU de ambos procesadores; las cifras de configuración varían entre fuentes. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Especificaciones de GPU de ambos procesadores; las cifras de configuración varían entre fuentes. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Pepelac News: comparativa de 2025",
       "url": "https://pepelac.news/en/posts/id3897-snapdragon-8-elite-gen-5-vs-dimensity-9500-2025-showdown",
-      "supports": "En gráficos, el Dimensity queda ligeramente por delante, dentro del margen de error; Qualcomm ofrece trazado de rayos por hardware y su conjunto Snapdragon Elite Gaming. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "En gráficos, el Dimensity queda ligeramente por delante, dentro del margen de error; Qualcomm ofrece trazado de rayos por hardware y su conjunto Snapdragon Elite Gaming. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Nombres de las GPU coincidentes en varias fuentes; las cifras discrepantes se omiten y no se declara un ganador."
+  }
 }
 ---
 

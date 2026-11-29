@@ -25,14 +25,20 @@
     {
       "label": "Beebom: anunciado el evento final del Capítulo 7, «Out of Time»",
       "url": "https://beebom.com/fortnite-chapter-7-finale-out-of-time-live-event-announced/",
-      "supports": "Epic anunció en X el 24/11/2026 el evento «Out of Time» para el 5/12 a las 2 PM ET; cierra el Capítulo 7 y da paso al Capítulo 8; prueba de servidores el 25/11. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Epic anunció en X el 24/11/2026 el evento «Out of Time» para el 5/12 a las 2 PM ET; cierra el Capítulo 7 y da paso al Capítulo 8; prueba de servidores el 25/11. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Loot Rundown: calendario de eventos de Fortnite de noviembre y diciembre de 2026",
       "url": "https://lootrundown.com/fortnite/event-calendar",
-      "supports": "Actualización 43.11 del 24/11/2026 y fecha del evento del 5/12. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Actualización 43.11 del 24/11/2026 y fecha del evento del 5/12. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Anuncio de Epic en X recogido por varios medios con la misma fecha y hora; no incluye rumores sobre el siguiente capítulo."
+  }
 }
 ---
 

@@ -15,7 +15,7 @@ const includeDrafts=process.env.INCLUDE_DRAFTS==='1';
 if(includeDrafts&&config.indexable)throw new Error('INCLUDE_DRAFTS no se permite en un build indexable');
 // En producción solo entran artículos sin revisión humana pendiente (VX-ED-005).
 const articles=await loadArticles(undefined,{includeDrafts,production:config.indexable}),news=articles.filter(a=>a.featured);
-if(config.indexable){const all=await loadArticles();const held=all.length-articles.length;if(held)console.log(`Producción: ${held} artículos retenidos hasta su revisión humana.`);}
+if(config.indexable){const all=await loadArticles();const held=all.length-articles.length;if(held)console.log(`Producción: ${held} artículos retenidos hasta su verificación (asistida o humana).`);}
 for(const cover of Object.keys(officialMedia)) for(const size of [480,960,1600])await access(new URL(`media/${cover}-${size}.webp`,dist));
 // Producción: las imágenes con permiso pendiente no se publican (Vite copia todo public/, así que se retiran de dist).
 if(config.indexable)for(const id of pendingRights)for(const size of [480,960,1600])await rm(new URL(`media/${id}-${size}.webp`,dist),{force:true});

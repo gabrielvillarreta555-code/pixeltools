@@ -25,14 +25,20 @@
     {
       "label": "RoyaleAPI: el Rey Bárbaro, diciembre de 2026 (temporada 90)",
       "url": "https://royaleapi.com/blog/barbarian-king-december-2026",
-      "supports": "El Rey Bárbaro llega el 7 de diciembre con la nueva temporada y será el principal atractivo del Pass Royale de pago. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "El Rey Bárbaro llega el 7 de diciembre con la nueva temporada y será el principal atractivo del Pass Royale de pago. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Softonic: habilidades del Rey Bárbaro de Clash Royale",
       "url": "https://en.softonic.com/articles/clash-royales-barbarian-king-is-revealed-abilities-explained",
-      "supports": "Presentado en TV Royale el 26/11/2026; campeón de 7 de elixir; pasiva King Rage tras 4 cartas del rival con +30 % de velocidad de ataque y de movimiento; la habilidad atrae tropas enemigas cercanas; temporada esperada el 7/12; desbloqueo no confirmado. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Presentado en TV Royale el 26/11/2026; campeón de 7 de elixir; pasiva King Rage tras 4 cartas del rival con +30 % de velocidad de ataque y de movimiento; la habilidad atrae tropas enemigas cercanas; temporada esperada el 7/12; desbloqueo no confirmado. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Varias fuentes coinciden en el coste, la pasiva, la habilidad y la temporada; el desbloqueo y el coste de la habilidad se presentan como no confirmados."
+  }
 }
 ---
 

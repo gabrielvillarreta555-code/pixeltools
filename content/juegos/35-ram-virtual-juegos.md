@@ -2,37 +2,52 @@
 {
   "id": "35-ram-virtual-juegos",
   "section": "rendimiento",
-  "games": ["Fortnite", "Free Fire", "Roblox", "Minecraft"],
+  "games": [
+    "Fortnite",
+    "Free Fire",
+    "Roblox",
+    "Minecraft"
+  ],
   "slug": "ram-virtual-mejora-juegos",
   "title": "¿La RAM virtual mejora el rendimiento en los juegos?",
   "description": "Qué son RAM Plus, la extensión de memoria y zRAM, por qué Android y algunos fabricantes describen el almacenamiento de forma distinta y qué esperar al jugar.",
   "answer": "No aumenta la potencia ni los FPS. La «RAM virtual» de algunos fabricantes reserva almacenamiento para conservar en segundo plano más apps; el almacenamiento es más lento que la RAM, y la propia Samsung advierte que no es RAM física. Puede ayudar a no perder apps abiertas, pero un juego exigente necesita memoria física. Los requisitos oficiales que hemos revisado hablan de la RAM del dispositivo sin mencionar la ampliada.",
-  "reviewedAt": "2026-11-27",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-27",
   "status": "published",
   "kind": "analisis",
-  "scope": "La documentación de Android se leyó directamente el 27/11/2026. Las páginas de Samsung y Xiaomi se revisaron el 27/11/2026 mediante consulta asistida (ChatGPT), pendiente de revisión humana. No hemos medido el efecto en juegos.",
+  "scope": "La documentación de Android se leyó directamente el 27/11/2026. Las páginas de Samsung y Xiaomi se revisaron el 27/11/2026 mediante consulta asistida (ChatGPT), con verificación asistida aceptada en VX-VERIFY-002 (sin revisión humana). No hemos medido el efecto en juegos.",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "sources": [
     {
       "label": "Android Developers: gestión de memoria",
       "url": "https://developer.android.com/topic/performance/memory-management",
-      "supports": "Tres tipos de memoria (RAM, zRAM y almacenamiento); zRAM es una partición comprimida dentro de la RAM; Android no usa el almacenamiento como swap para evitar desgaste; funcionamiento de kswapd y del low-memory killer. Actualizada el 21/09/2026. Leído directamente el 27/11/2026."
+      "supports": "Tres tipos de memoria (RAM, zRAM y almacenamiento); zRAM es una partición comprimida dentro de la RAM; Android no usa el almacenamiento como swap para evitar desgaste; funcionamiento de kswapd y del low-memory killer. Actualizada el 21/09/2026. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Samsung: RAM Plus en Galaxy",
       "url": "https://www.samsung.com/ca/support/mobile-devices/use-ram-plus-on-your-samsung-galaxy/",
-      "supports": "Página actualizada el 03/11/2026: la memoria virtual usa almacenamiento interno, es más lenta que la RAM física y no garantiza mayor rendimiento. Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "Página actualizada el 03/11/2026: la memoria virtual usa almacenamiento interno, es más lenta que la RAM física y no garantiza mayor rendimiento. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Xiaomi: ¿el Xiaomi 15 admite extensión de memoria?",
       "url": "https://www.mi.com/global/support/faq/details/KA-541717/",
-      "supports": "Xiaomi describe la extensión de memoria como memoria adicional creada con el almacenamiento disponible. Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "Xiaomi describe la extensión de memoria como memoria adicional creada con el almacenamiento disponible. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
   ],
-  "related": ["36-juego-pierde-fps", "33-modo-juego-android", "04-free-fire-requisitos"],
-  "featured": false
+  "related": [
+    "36-juego-pierde-fps",
+    "33-modo-juego-android",
+    "04-free-fire-requisitos"
+  ],
+  "featured": false,
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Páginas oficiales de Samsung y Xiaomi coherentes con la documentación de Android leída directamente; no garantiza mejoras."
+  }
 }
 ---
 

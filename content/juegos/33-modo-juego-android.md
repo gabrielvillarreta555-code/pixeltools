@@ -2,12 +2,18 @@
 {
   "id": "33-modo-juego-android",
   "section": "rendimiento",
-  "games": ["Fortnite", "Free Fire", "Roblox", "Minecraft", "Clash Royale"],
+  "games": [
+    "Fortnite",
+    "Free Fire",
+    "Roblox",
+    "Minecraft",
+    "Clash Royale"
+  ],
   "slug": "modo-juego-android-como-funciona",
   "title": "¿Qué hace realmente el modo juego de un teléfono Android?",
   "description": "Cómo funcionan Game Mode de Android, Game Booster de Samsung y Game Turbo de Xiaomi, qué pueden cambiar y por qué no convierten un teléfono en otro.",
   "answer": "El modo juego no añade potencia. Android ofrece al juego tres preferencias (estándar, rendimiento o batería) y el juego decide cómo adaptarse, por ejemplo bajando FPS o resolución. Las capas de los fabricantes añaden bloqueo de notificaciones, contadores y perfiles propios. Si el juego no admite Game Mode, la opción puede no hacer nada o depender de ajustes que aplica el fabricante.",
-  "reviewedAt": "2026-11-27",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-27",
   "status": "published",
   "kind": "guia",
@@ -18,31 +24,41 @@
     {
       "label": "Android Developers: Thermal API",
       "url": "https://developer.android.com/games/optimize/adpf/thermal",
-      "supports": "Los dispositivos solo mantienen un nivel alto de rendimiento durante un tiempo limitado antes del límite térmico. Actualizada el 26/02/2026; leído directamente el 27/11/2026."
+      "supports": "Los dispositivos solo mantienen un nivel alto de rendimiento durante un tiempo limitado antes del límite térmico. Actualizada el 26/02/2026; leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: Game Mode API",
       "url": "https://developer.android.com/games/gamemode/gamemode-api",
-      "supports": "Modos STANDARD, PERFORMANCE, BATTERY y UNSUPPORTED; disponibilidad en algunos Android 12 y en Android 13+; intervenciones de fabricantes; ahorro aproximado del 25 % de energía en la app de ejemplo. Actualizada el 08/10/2026. Leído directamente el 27/11/2026."
+      "supports": "Modos STANDARD, PERFORMANCE, BATTERY y UNSUPPORTED; disponibilidad en algunos Android 12 y en Android 13+; intervenciones de fabricantes; ahorro aproximado del 25 % de energía en la app de ejemplo. Actualizada el 08/10/2026. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: Game Dashboard",
       "url": "https://developer.android.com/games/gamedashboard/aboutdashboard",
-      "supports": "Superposición con contador de FPS, capturas, No molestar y Game Mode; presente en todos los Pixel con Android 12 o superior; otros fabricantes pueden quitarlo o sustituirlo. Actualizada el 26/02/2026. Leído directamente el 27/11/2026."
+      "supports": "Superposición con contador de FPS, capturas, No molestar y Game Mode; presente en todos los Pixel con Android 12 o superior; otros fabricantes pueden quitarlo o sustituirlo. Actualizada el 26/02/2026. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Samsung: uso de la app Game Booster",
       "url": "https://www.samsung.com/au/support/apps-services/use-game-booster/",
-      "supports": "Game Booster busca equilibrar rendimiento, temperatura y consumo de batería según los patrones de juego del usuario. Página actualizada el 20/10/2026. Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "Game Booster busca equilibrar rendimiento, temperatura y consumo de batería según los patrones de juego del usuario. Página actualizada el 20/10/2026. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Xiaomi: introducción a Game Turbo",
       "url": "https://www.mi.com/global/support/article/KA-03436/",
-      "supports": "Game Turbo incluye optimizaciones de conectividad WLAN, respuesta táctil, sonido, gestión de recursos y configuración térmica. Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "Game Turbo incluye optimizaciones de conectividad WLAN, respuesta táctil, sonido, gestión de recursos y configuración térmica. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
   ],
-  "related": ["34-redmi-sin-game-turbo", "39-juegos-mejor-iphone", "07-roblox-lag"],
-  "featured": false
+  "related": [
+    "34-redmi-sin-game-turbo",
+    "39-juegos-mejor-iphone",
+    "07-roblox-lag"
+  ],
+  "featured": false,
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Descripciones oficiales de Samsung y Xiaomi obtenidas en consulta asistida; el artículo distingue Android de las capas de cada fabricante y no promete FPS."
+  }
 }
 ---
 

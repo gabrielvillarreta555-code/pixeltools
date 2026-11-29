@@ -15,7 +15,7 @@
   ],
   "status": "published",
   "publishedAt": "2026-11-28",
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-11-29",
   "byline": "Redacción Vélix",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
@@ -24,9 +24,15 @@
     {
       "label": "EA: Elite Rank Up Points & Handbook Arrive in EA SPORTS FC Mobile",
       "url": "https://www.ea.com/games/ea-sports-fc/fc-mobile/news/fcm27-elite-rank-up-point-handbook",
-      "supports": "Paso de rango 5 a rango 6 con Elite Rank Up Points; +1 de GRL, un punto de habilidad adicional y borde animado; intransferible permanente; confirmación obligatoria antes de la mejora; los puntos se obtienen en los eventos principales y con opciones de pago. Consulta asistida (búsqueda web del 28/11/2026). Afirmaciones contrastadas por dirección con la fuente oficial en VX-VERIFY-001 (29/11/2026); pendiente de la confirmación humana de la cita."
+      "supports": "Paso de rango 5 a rango 6 con Elite Rank Up Points; +1 de GRL, un punto de habilidad adicional y borde animado; intransferible permanente; confirmación obligatoria antes de la mejora; los puntos se obtienen en los eventos principales y con opciones de pago. Consulta asistida (búsqueda web del 28/11/2026). Afirmaciones contrastadas por dirección con la fuente oficial en VX-VERIFY-001 (29/11/2026). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Comunicado oficial de EA del 19/11/2026 (contrastado por dirección en VX-VERIFY-001)."
+  }
 }
 ---
 

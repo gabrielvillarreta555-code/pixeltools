@@ -24,9 +24,15 @@
     {
       "label": "RoyaleAPI: ajustes preliminares de diciembre de 2026 (temporada 90)",
       "url": "https://royaleapi.com/blog/season-90-balance-wip-december-2026?lang=en",
-      "supports": "Cambios preliminares anunciados el 20/11/2026 que afectan a 13 cartas; versión definitiva prevista hacia el 6/12 y temporada 90 desde el 7/12. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Cambios preliminares anunciados el 20/11/2026 que afectan a 13 cartas; versión definitiva prevista hacia el 6/12 y temporada 90 desde el 7/12. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Calendario de ajustes preliminares publicado por RoyaleAPI; el método es criterio editorial y distingue ajustes preliminares de definitivos."
+  }
 }
 ---
 

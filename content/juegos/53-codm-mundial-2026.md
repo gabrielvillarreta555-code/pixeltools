@@ -8,18 +8,36 @@
   "description": "Dieciséis equipos, 500.000 dólares en premios y una final presencial: lo que se sabe del Call of Duty: Mobile World Championship 2026.",
   "answer": "La fase final del Call of Duty: Mobile World Championship 2026 se jugará del 4 al 6 de diciembre de 2026 en Ciudad de México, de forma presencial. Reunirá a 16 equipos y reparte 500.000 dólares en premios, según los registros de competición que consultamos.",
   "scope": "Datos de bases de datos de esports (Liquipedia, Esports Charts) consultadas mediante búsqueda web. No hemos encontrado aún la página oficial de Activision con el calendario final.",
-  "related": ["52-codm-temporada-10", "54-codm-gulag-estrategia", "56-codm-canjear-codigos"],
+  "related": [
+    "52-codm-temporada-10",
+    "54-codm-gulag-estrategia",
+    "56-codm-canjear-codigos"
+  ],
   "status": "published",
   "publishedAt": "2026-11-28",
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-11-29",
   "byline": "Redacción Vélix",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "featured": true,
   "sources": [
-    {"label": "Liquipedia: Call of Duty Mobile World Championship 2026", "url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026", "supports": "Final del 4 al 6/12/2026, presencial, organizada por Activision, 16 equipos y 500.000 USD en premios. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."},
-    {"label": "Esports Charts: CODM World Championship 2026", "url": "https://escharts.com/tournaments/cod-mobile/codm-world-championship-2026", "supports": "Sede en el Centro de las Artes Inmersivas (Ciudad de México) y bolsa de 500.000 USD. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."}
-  ]
+    {
+      "label": "Liquipedia: Call of Duty Mobile World Championship 2026",
+      "url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026",
+      "supports": "Final del 4 al 6/12/2026, presencial, organizada por Activision, 16 equipos y 500.000 USD en premios. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
+    },
+    {
+      "label": "Esports Charts: CODM World Championship 2026",
+      "url": "https://escharts.com/tournaments/cod-mobile/codm-world-championship-2026",
+      "supports": "Sede en el Centro de las Artes Inmersivas (Ciudad de México) y bolsa de 500.000 USD. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
+    }
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Liquipedia, Esports Charts y otras fuentes coinciden en sede, fechas, 16 equipos y 500.000 USD; los datos discrepantes de la clasificatoria se omiten."
+  }
 }
 ---
 

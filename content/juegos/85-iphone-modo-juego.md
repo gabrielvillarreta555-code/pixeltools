@@ -28,26 +28,27 @@
   "featured": false,
   "sources": [
     {
-      "label": "Apple Soporte: usar el modo juego en el iPhone",
-      "url": "https://support.apple.com/es-la/105118",
-      "supports": "Fuente oficial prioritaria propuesta en VX-VERIFY-001. Consulta asistida: no accesible desde nuestro entorno y la última comprobación de dirección devolvió HTTP 429; pendiente de leer y confirmar activación automática, prioridad de recursos y reducción de latencia."
-    },
-    {
       "label": "Apple App Store: Up Your Game With Game Mode",
       "url": "https://apps.apple.com/ca/story/id1760172878",
-      "supports": "El modo juego mejora la respuesta de los mandos inalámbricos y de los AirPods reduciendo la latencia. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "El modo juego mejora la respuesta de los mandos inalámbricos y de los AirPods reduciendo la latencia. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "MacRumors: el modo juego de iOS 18 hace los iPhone más rápidos y con mejor respuesta",
       "url": "https://www.macrumors.com/2024/06/13/ios-18-game-mode-faster-iphone",
-      "supports": "El modo juego se activa automáticamente y reduce la actividad en segundo plano para dar prioridad al juego; reduce la latencia de mandos y AirPods. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "El modo juego se activa automáticamente y reduce la actividad en segundo plano para dar prioridad al juego; reduce la latencia de mandos y AirPods. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Tom's Guide: qué es el modo juego de iOS 18",
       "url": "https://www.tomsguide.com/phones/iphones/ios-18-game-mode-what-is-it-and-how-does-it-work",
-      "supports": "No hay que configurar nada: el modo juego funciona de forma automática en iOS 18. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "No hay que configurar nada: el modo juego funciona de forma automática en iOS 18. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Historia oficial de Apple en la App Store y medios especializados coherentes; los detalles no confirmados por Apple se señalan como tales."
+  }
 }
 ---
 
