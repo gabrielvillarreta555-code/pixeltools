@@ -118,6 +118,11 @@ describe('protección contra publicación accidental VX-ED-005',()=>{
   const a={humanReview:'done',sources:[{supports:'Consulta asistida (ChatGPT)'}]};const b={sources:[{supports:'Consulta asistida (ChatGPT)'}]};const c={sources:[{supports:'Leído directamente'}]};
   expect(needsHumanReview(a)).toBe(false);expect(needsHumanReview(b)).toBe(true);expect(needsHumanReview(c)).toBe(false);
  });
+ it('VX-VERIFY-002: una verificación asistida documentada libera el artículo y se distingue de la humana',async()=>{
+  const asistida={assistedReview:{status:'done'},sources:[{supports:'Consulta asistida (búsqueda web)'}]};
+  expect(needsHumanReview(asistida)).toBe(false);
+  for(const a of (await loadArticles()).filter(a=>a.assistedReview)){expect(a.assistedReview.status).toBe('done');expect(a.assistedReview.evidence.length).toBeGreaterThan(20);expect(a.humanReview).not.toBe('done');expect(articleBody(a,[a].concat([]))).toContain('Verificación asistida');}
+ });
  it('no admite borradores en un build de producción',async()=>{await expect(loadArticles(undefined,{production:true,includeDrafts:true})).rejects.toThrow();});
  it('cada fuente de los artículos nuevos publicados declara cómo se consultó',async()=>{
   for(const a of (await loadArticles()).filter(a=>Number(a.id.slice(0,2))>30))for(const s of a.sources)expect(s.supports,`${a.id}: ${s.url}`).toMatch(/leído directamente|consulta asistida/i);

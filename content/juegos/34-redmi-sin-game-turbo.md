@@ -2,12 +2,17 @@
 {
   "id": "34-redmi-sin-game-turbo",
   "section": "rendimiento",
-  "games": ["Free Fire", "Roblox", "Minecraft", "Fortnite"],
+  "games": [
+    "Free Fire",
+    "Roblox",
+    "Minecraft",
+    "Fortnite"
+  ],
   "slug": "redmi-sin-modo-juego-game-turbo",
   "title": "¿Por qué mi Redmi no tiene Game Turbo (modo juego)?",
   "description": "Xiaomi confirma que algunos Redmi, como el REDMI 12 y el 12C, no admiten Game Turbo. Cómo comprobar tu modelo y dónde está la función si es compatible.",
   "answer": "Puede que tu modelo no lo admita: Xiaomi indica oficialmente que el REDMI 12 y el REDMI 12C no son compatibles con Game Turbo. En los modelos en los que Xiaomi documenta la ruta, como el Xiaomi 14T Pro, se abre desde la app Seguridad; comprueba la de tu modelo. Busca la página de soporte de tu modelo exacto en mi.com antes de dar por hecho que hay un fallo.",
-  "reviewedAt": "2026-11-27",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-27",
   "status": "published",
   "kind": "guia",
@@ -18,51 +23,61 @@
     {
       "label": "Xiaomi: el REDMI 12 y Game Turbo",
       "url": "https://www.mi.com/global/support/article/KA-710923/",
-      "supports": "«The REDMI 12 doesn't support Game Turbo.» Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "«The REDMI 12 doesn't support Game Turbo.» Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Xiaomi: el REDMI 12C y Game Turbo",
       "url": "https://www.mi.com/global/support/article/KA-710924/",
-      "supports": "«The REDMI 12C doesn't support Game Turbo.» Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "«The REDMI 12C doesn't support Game Turbo.» Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Xiaomi: Redmi Note 14 y Game Turbo",
       "url": "https://www.mi.com/global/support/faq/details/KA-529999/",
-      "supports": "El Redmi Note 14 figura como compatible con Game Turbo. Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "El Redmi Note 14 figura como compatible con Game Turbo. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Xiaomi: cómo usar Game Turbo en REDMI Pad SE 8.7",
       "url": "https://www.mi.com/global/support/faq/details/KA-492711/",
-      "supports": "Xiaomi documenta Game Turbo en la REDMI Pad SE 8.7. Consulta asistida (ChatGPT) del 27/11/2026."
+      "supports": "Xiaomi documenta Game Turbo en la REDMI Pad SE 8.7. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Xiaomi: cómo activar Game Turbo en el Xiaomi 14T Pro",
       "url": "https://www.mi.com/global/support/faq/details/KA-515623/",
-      "supports": "Ruta oficial: app Seguridad → Game Turbo → icono de ajustes. Consulta asistida (ChatGPT) del 27/11/2026."
+      "supports": "Ruta oficial: app Seguridad → Game Turbo → icono de ajustes. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Xiaomi: introducción a Game Turbo",
       "url": "https://www.mi.com/global/support/article/KA-03436/",
-      "supports": "Game Turbo incluye optimizaciones de conectividad WLAN, respuesta táctil, sonido, gestión de recursos y configuración térmica. Consulta asistida (ChatGPT) del 27/11/2026."
+      "supports": "Game Turbo incluye optimizaciones de conectividad WLAN, respuesta táctil, sonido, gestión de recursos y configuración térmica. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Xiaomitime: Game Turbo dentro de la app Seguridad en HyperOS",
       "url": "https://ximitime.com/hyperos-2-game-turbo-april-update-is-out-40197/",
-      "supports": "Medio no oficial, 22/04/2025: en HyperOS, Game Turbo se actualiza junto con la app Seguridad. Consulta asistida (ChatGPT) del 27/11/2026."
+      "supports": "Medio no oficial, 22/04/2025: en HyperOS, Game Turbo se actualiza junto con la app Seguridad. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: Thermal API",
       "url": "https://developer.android.com/games/optimize/adpf/thermal",
-      "supports": "Para evitar el límite térmico, un juego puede reducir FPS o calidad hasta un nivel sostenible. Leído directamente el 27/11/2026."
+      "supports": "Para evitar el límite térmico, un juego puede reducir FPS o calidad hasta un nivel sostenible. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: Game Dashboard",
       "url": "https://developer.android.com/games/gamedashboard/aboutdashboard",
-      "supports": "Fuera de los Pixel, el fabricante puede quitar o sustituir el panel de juego de Android. Leído directamente el 27/11/2026."
+      "supports": "Fuera de los Pixel, el fabricante puede quitar o sustituir el panel de juego de Android. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
   ],
-  "related": ["33-modo-juego-android", "05-free-fire-fallos", "07-roblox-lag"],
-  "featured": false
+  "related": [
+    "33-modo-juego-android",
+    "05-free-fire-fallos",
+    "07-roblox-lag"
+  ],
+  "featured": false,
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Frases textuales de las páginas de soporte de Xiaomi por modelo; la ruta se presenta como ejemplo documentado, no como regla general."
+  }
 }
 ---
 

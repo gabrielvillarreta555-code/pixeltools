@@ -2,43 +2,57 @@
 {
   "id": "37-mismo-procesador",
   "section": "tecnologia",
-  "games": ["Fortnite", "Free Fire", "Roblox"],
+  "games": [
+    "Fortnite",
+    "Free Fire",
+    "Roblox"
+  ],
   "slug": "mismo-procesador-distinto-rendimiento",
   "title": "¿Por qué el mismo procesador rinde distinto en cada teléfono?",
   "description": "Refrigeración, límites del fabricante, pantalla y software: lo que muestran las pruebas independientes con chips idénticos y cómo leerlas antes de comprar.",
   "answer": "Porque el procesador es solo una pieza. Cada fabricante decide cuánto calor puede acumular el teléfono, cuánta energía deja consumir al chip, qué resolución y tasa de refresco usa la pantalla y cómo trata a cada app. Las pruebas de estrés independientes muestran que el mismo chip puede mantener niveles distintos según el modelo. Para jugar importa el rendimiento sostenido, no el pico.",
-  "reviewedAt": "2026-11-27",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-27",
   "status": "published",
   "kind": "comparativa",
   "handsOn": false,
-  "scope": "Comparativa documental. La documentación de Android se leyó directamente el 27/11/2026; la medición de Notebookcheck se revisó mediante consulta asistida (ChatGPT), pendiente de revisión humana. Los resultados de benchmark no equivalen a FPS de juegos.",
+  "scope": "Comparativa documental. La documentación de Android se leyó directamente el 27/11/2026; la medición de Notebookcheck se revisó mediante consulta asistida (ChatGPT), con verificación asistida aceptada en VX-VERIFY-002 (sin revisión humana). Los resultados de benchmark no equivalen a FPS de juegos.",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "sources": [
     {
       "label": "Android Developers: ADPF",
       "url": "https://developer.android.com/games/optimize/adpf",
-      "supports": "Estado térmico, frecuencias variables y tipos de núcleo hacen el rendimiento móvil más dinámico que en consolas o PC. Leído directamente el 27/11/2026."
+      "supports": "Estado térmico, frecuencias variables y tipos de núcleo hacen el rendimiento móvil más dinámico que en consolas o PC. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: Game Mode API",
       "url": "https://developer.android.com/games/gamemode/gamemode-api",
-      "supports": "Los fabricantes pueden aplicar intervenciones de Game Mode a los juegos sin consultar al estudio. Leído directamente el 27/11/2026."
+      "supports": "Los fabricantes pueden aplicar intervenciones de Game Mode a los juegos sin consultar al estudio. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: Thermal API",
       "url": "https://developer.android.com/games/optimize/adpf/thermal",
-      "supports": "El rendimiento sostenible depende del diseño térmico del dispositivo. Leído directamente el 27/11/2026."
+      "supports": "El rendimiento sostenible depende del diseño térmico del dispositivo. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Notebookcheck (con pruebas de TechTablets): Snapdragon 8 Gen 1 en Xiaomi 12 Pro y OnePlus 10 Pro",
       "url": "https://www.notebookcheck.net/Xiaomi-12-Pro-OnePlus-10-Pro-and-their-Snapdragon-8-Gen-1-SoCs-fail-to-impress-in-performance-tests.596914.0.html",
-      "supports": "Publicado el 02/02/2022 con pruebas de TechTablets: con el mismo Snapdragon 8 Gen 1, el Xiaomi 12 Pro cerró la prueba de estrés hacia los 17 minutos y el OnePlus 10 Pro redujo su rendimiento alrededor de un 37 %. Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "Publicado el 02/02/2022 con pruebas de TechTablets: con el mismo Snapdragon 8 Gen 1, el Xiaomi 12 Pro cerró la prueba de estrés hacia los 17 minutos y el OnePlus 10 Pro redujo su rendimiento alrededor de un 37 %. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
   ],
-  "related": ["36-juego-pierde-fps", "39-juegos-mejor-iphone", "35-ram-virtual-juegos"],
-  "featured": false
+  "related": [
+    "36-juego-pierde-fps",
+    "39-juegos-mejor-iphone",
+    "35-ram-virtual-juegos"
+  ],
+  "featured": false,
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Notebookcheck (pruebas de TechTablets) presentado como benchmark de dos modelos, sin generalizar a toda la generación."
+  }
 }
 ---
 

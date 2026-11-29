@@ -8,18 +8,36 @@
   "description": "Makarov, Task Force 141 o los Observers: cómo ordenar las tres facciones del evento de aniversario para no dejarte recompensas.",
   "answer": "El evento Operation: Verdansk Convergence tiene tres facciones: Makarov, Task Force 141 y los Observers. Según la información publicada, al completar una puedes cambiarte a otra para seguir ganando recompensas. Empieza por la facción cuyas recompensas más te interesen y deja para el final la que menos te importe, por si se acaba el tiempo.",
   "scope": "Funcionamiento del evento según la publicación oficial y medios especializados. El orden propuesto es un criterio editorial de Vélix.",
-  "related": ["52-codm-temporada-10", "54-codm-gulag-estrategia", "56-codm-canjear-codigos"],
+  "related": [
+    "52-codm-temporada-10",
+    "54-codm-gulag-estrategia",
+    "56-codm-canjear-codigos"
+  ],
   "status": "published",
   "publishedAt": "2026-11-28",
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-11-29",
   "byline": "Redacción Vélix",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "featured": true,
   "sources": [
-    {"label": "Gaming on Phone: séptimo aniversario de Call of Duty: Mobile", "url": "https://gamingonphone.com/news/call-of-duty-mobile-celebrates-7th-anniversary-with-verdansk-gulag-massive-battle-royale-changes-and-more/", "supports": "Operation: Verdansk Convergence con tres facciones (Makarov, Task Force 141 y los Observers) y opción de cambiar de facción tras completar una para conseguir todas las recompensas. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."},
-    {"label": "Call of Duty: Introducing Call of Duty: Mobile Season 10 — 7th Anniversary", "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary", "supports": "Anuncio oficial de la temporada de aniversario y sus eventos. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."}
-  ]
+    {
+      "label": "Gaming on Phone: séptimo aniversario de Call of Duty: Mobile",
+      "url": "https://gamingonphone.com/news/call-of-duty-mobile-celebrates-7th-anniversary-with-verdansk-gulag-massive-battle-royale-changes-and-more/",
+      "supports": "Operation: Verdansk Convergence con tres facciones (Makarov, Task Force 141 y los Observers) y opción de cambiar de facción tras completar una para conseguir todas las recompensas. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
+    },
+    {
+      "label": "Call of Duty: Introducing Call of Duty: Mobile Season 10 — 7th Anniversary",
+      "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary",
+      "supports": "Anuncio oficial de la temporada de aniversario y sus eventos. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
+    }
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Nombres de las tres facciones y cambio entre ellas coincidentes en varias fuentes especializadas que recogen el anuncio oficial."
+  }
 }
 ---
 

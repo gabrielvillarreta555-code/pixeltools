@@ -107,10 +107,17 @@ export function parseArticle(source, name = 'article', { today = new Date().toIS
   return { ...data, body, html: labelTables(markdown.render(body)), path: data.game ? `/juegos/${data.game}/${data.slug}` : `/${data.section}/${data.slug}` };
 }
 
-// Un artículo con fuentes de consulta asistida (p. ej., mediante ChatGPT) necesita revisión humana
-// antes de llegar a producción. Se marca como revisado con "humanReview": "done".
+// Política de verificación (VX-VERIFY-002, aprobada por el CEO el 29/11/2026).
+// Las fuentes de «Consulta asistida» se aceptan cuando una verificación asistida documentada
+// ("assistedReview": {"status": "done", "date", "method", "evidence"}) confirma que la evidencia es
+// suficiente y trazable. La revisión humana ("humanReview": "done") es opcional y se registra aparte.
+// Sin ninguna de las dos, el artículo queda retenido en producción.
 export const ASSISTED = /Consulta asistida/i;
-export const needsHumanReview = a => a.humanReview !== 'done' && a.sources.some(s => ASSISTED.test(s.supports));
+const assistedDone = a => a.assistedReview?.status === 'done';
+export const needsHumanReview = a => a.humanReview !== 'done' && !assistedDone(a) && a.sources.some(s => ASSISTED.test(s.supports));
+export const isHeld = needsHumanReview;
+// Tipo de revisión que se muestra al lector: humana, asistida o lectura directa de fuentes.
+export const reviewType = a => a.humanReview === 'done' ? 'humana' : assistedDone(a) ? 'asistida' : a.sources.some(s => ASSISTED.test(s.supports)) ? 'pendiente' : 'directa';
 const stripLinks = (html, paths) => html.replace(/<a href="([^"]+)">([\s\S]*?)<\/a>/g, (link, href, text) => paths.has(href) ? text : link);
 
 // includeDrafts solo se usa en vistas previas no indexables para revisar borradores.
@@ -120,6 +127,7 @@ export async function loadArticles(directory = new URL('../../content/juegos/', 
   const all = await Promise.all(names.map(async name => parseArticle(await readFile(new URL(name, directory), 'utf8'), name)));
   for (const key of ['id', 'path', 'title', 'description']) if (new Set(all.map(a => a[key])).size !== all.length) throw new Error(`Contenido duplicado: ${key}`);
   for (const a of all) if (a.humanReview !== undefined && !['done', 'pending'].includes(a.humanReview)) throw new Error(`${a.id}: humanReview inválido`);
+  for (const a of all) if (a.assistedReview !== undefined) { const r = a.assistedReview; if (!['done', 'pending'].includes(r?.status) || !isoDate(r.date) || !text(r.method) || !text(r.evidence)) throw new Error(`${a.id}: assistedReview requiere status, date, method y evidence`); }
   if (production && includeDrafts) throw new Error('Los borradores no pueden entrar en un build de producción');
   let articles = all.filter(a => a.status === 'published' || (includeDrafts && a.status === 'draft')).sort((a,b) => b.publishedAt.localeCompare(a.publishedAt) || a.id.localeCompare(b.id));
   for (const a of articles) for (const id of a.related) if (!articles.some(other => other.id === id)) throw new Error(`${a.id}: relacionado no publicado ${id}`);

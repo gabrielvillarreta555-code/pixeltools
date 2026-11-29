@@ -15,7 +15,7 @@
   ],
   "status": "published",
   "publishedAt": "2026-11-28",
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-11-29",
   "byline": "Redacción Vélix",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
@@ -24,9 +24,15 @@
     {
       "label": "Supercell: The Clash of Titans Update Is Rolling Out",
       "url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
-      "supports": "La Torre Espinosa no ataca y refleja daño proporcional a la vida máxima de la tropa atacante; la Torre Petardo alcanza a las unidades situadas detrás de su objetivo, terrestres y aéreas. Consulta asistida (búsqueda web del 28/11/2026). Afirmaciones contrastadas por dirección con la fuente oficial en VX-VERIFY-001 (29/11/2026); pendiente de la confirmación humana de la cita."
+      "supports": "La Torre Espinosa no ataca y refleja daño proporcional a la vida máxima de la tropa atacante; la Torre Petardo alcanza a las unidades situadas detrás de su objetivo, terrestres y aéreas. Consulta asistida (búsqueda web del 28/11/2026). Afirmaciones contrastadas por dirección con la fuente oficial en VX-VERIFY-001 (29/11/2026). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Notas oficiales de Supercell (contrastadas por dirección en VX-VERIFY-001)."
+  }
 }
 ---
 

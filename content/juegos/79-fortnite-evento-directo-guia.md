@@ -24,14 +24,20 @@
     {
       "label": "Loot Rundown: calendario de eventos de Fortnite",
       "url": "https://lootrundown.com/fortnite/event-calendar",
-      "supports": "La actualización 43.11 se publicó el 24/11/2026 tras una parada de 4:00 a 5:30 (hora del Este), según la cuenta oficial @FortniteStatus. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "La actualización 43.11 se publicó el 24/11/2026 tras una parada de 4:00 a 5:30 (hora del Este), según la cuenta oficial @FortniteStatus. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Beebom: evento «Out of Time»",
       "url": "https://beebom.com/fortnite-chapter-7-finale-out-of-time-live-event-announced/",
-      "supports": "Epic hizo una prueba de servidores previa al evento el 25/11/2026. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Epic hizo una prueba de servidores previa al evento el 25/11/2026. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Datos de la actualización y de la prueba de servidores coincidentes en varias fuentes; el resto son recomendaciones propias."
+  }
 }
 ---
 

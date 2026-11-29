@@ -15,7 +15,7 @@
   ],
   "status": "published",
   "publishedAt": "2026-11-28",
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-11-29",
   "byline": "Redacción Vélix",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
@@ -24,9 +24,15 @@
     {
       "label": "Call of Duty: Introducing Call of Duty: Mobile Season 10 — 7th Anniversary",
       "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary",
-      "supports": "Tras la primera eliminación en Verdansk, el jugador va al Gulag; si gana, vuelve a la partida; si no, solo regresa si un compañero paga su reaparición en una estación de compra. Consulta asistida (búsqueda web del 28/11/2026). Afirmaciones contrastadas por dirección con la fuente oficial en VX-VERIFY-001 (29/11/2026); pendiente de la confirmación humana de la cita."
+      "supports": "Tras la primera eliminación en Verdansk, el jugador va al Gulag; si gana, vuelve a la partida; si no, solo regresa si un compañero paga su reaparición en una estación de compra. Consulta asistida (búsqueda web del 28/11/2026). Afirmaciones contrastadas por dirección con la fuente oficial en VX-VERIFY-001 (29/11/2026). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Comunicado oficial de Activision (contrastado por dirección en VX-VERIFY-001)."
+  }
 }
 ---
 

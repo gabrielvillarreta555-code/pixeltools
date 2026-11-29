@@ -20,7 +20,8 @@ No fusionar PR ni desplegar producción sin aprobación del CEO (incluido el PR 
 - Precios: siempre con producto, importe, moneda ISO, mercado ISO, tienda, enlace y fecha de observación (`prices`). El build rechaza precios de más de 90 días.
 - Comparativas, guías de compra y artículos de tecnología declaran `handsOn`. No afirmar que se ha probado un dispositivo si no es cierto; una prueba propia requiere `methodology`.
 - El verificador de requisitos solo usa datos leídos directamente en las fuentes oficiales, con cita, URL y fecha.
-- Cada fuente declara cómo se consultó: «Leído directamente el …» o «Consulta asistida (…)». Las consultas asistidas (p. ej., mediante ChatGPT) no equivalen a revisión humana: el artículo queda retenido en producción hasta marcar `"humanReview": "done"` tras confirmar las citas.
+- Cada fuente declara cómo se consultó: «Leído directamente el …» o «Consulta asistida (…)». No inventar citas ni afirmar que se abrió una página inaccesible.
+- Verificación (VX-VERIFY-002, aprobada por el CEO el 29/11/2026): un artículo con consultas asistidas se publica cuando una verificación asistida documentada (`"assistedReview": {"status": "done", "date", "method", "evidence"}`) confirma evidencia suficiente y trazable. La revisión humana (`"humanReview": "done"`) es opcional y se registra aparte; nunca se marca sin que una persona la haya hecho. El artículo muestra al lector qué tipo de revisión tuvo. Se retienen solo los artículos con afirmaciones sin respaldo, contradicciones o información dudosa.
 - Mantener separación entre noticia e interpretación, fechas reales y fuentes en cada artículo.
 
 ## Política de imágenes

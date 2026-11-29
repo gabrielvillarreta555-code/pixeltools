@@ -2,58 +2,74 @@
 {
   "id": "40-elegir-telefono-jugar",
   "section": "tecnologia",
-  "games": ["Free Fire", "Fortnite", "Roblox", "Minecraft", "Clash Royale"],
+  "games": [
+    "Free Fire",
+    "Fortnite",
+    "Roblox",
+    "Minecraft",
+    "Clash Royale"
+  ],
   "slug": "como-elegir-telefono-para-jugar",
   "title": "Cómo elegir un teléfono para jugar antes de comprarlo",
   "description": "Diez comprobaciones antes de pagar: requisitos oficiales, RAM física, Vulkan, rendimiento sostenido, almacenamiento libre y años de actualizaciones.",
   "answer": "Empieza por los juegos, no por el teléfono: anota a qué quieres jugar y comprueba sus requisitos oficiales. Después compara la RAM física, la compatibilidad con Vulkan, las pruebas independientes de rendimiento sostenido, el almacenamiento libre que te quedará y cuántos años de actualizaciones promete el fabricante. Una puntuación alta en un benchmark o «el mismo procesador que el modelo caro» no bastan para decidir.",
-  "reviewedAt": "2026-11-27",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-27",
   "status": "published",
   "kind": "guia",
   "handsOn": false,
-  "scope": "Guía de criterios, sin modelos ni precios: todavía no hemos observado precios por mercado y fecha. No hemos probado dispositivos. La documentación de Android se leyó directamente el 27/11/2026; las páginas de Garena y Supercell se revisaron mediante consulta asistida (ChatGPT), pendiente de revisión humana.",
+  "scope": "Guía de criterios, sin modelos ni precios: todavía no hemos observado precios por mercado y fecha. No hemos probado dispositivos. La documentación de Android se leyó directamente el 27/11/2026; las páginas de Garena y Supercell se revisaron mediante consulta asistida (ChatGPT), con verificación asistida aceptada en VX-VERIFY-002 (sin revisión humana).",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "sources": [
     {
       "label": "Android Developers: gestión de memoria",
       "url": "https://developer.android.com/topic/performance/memory-management",
-      "supports": "RAM, zRAM y almacenamiento son memorias distintas; la RAM física es la más rápida. Leído directamente el 27/11/2026."
+      "supports": "RAM, zRAM y almacenamiento son memorias distintas; la RAM física es la más rápida. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: Vulkan para juegos",
       "url": "https://developer.android.com/games/develop/vulkan/overview",
-      "supports": "Vulkan es la API gráfica principal de Android y la que usan por defecto Unity y Unreal en dispositivos compatibles. Leído directamente el 27/11/2026."
+      "supports": "Vulkan es la API gráfica principal de Android y la que usan por defecto Unity y Unreal en dispositivos compatibles. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: paneles de distribución",
       "url": "https://developer.android.com/about/dashboards",
-      "supports": "No todos los dispositivos Android activos admiten Vulkan ni las mismas versiones. Leído directamente el 27/11/2026."
+      "supports": "No todos los dispositivos Android activos admiten Vulkan ni las mismas versiones. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: Game Mode API",
       "url": "https://developer.android.com/games/gamemode/gamemode-api",
-      "supports": "Para alargar la batería, Android sugiere a los juegos elegir una tasa de refresco menor (por ejemplo, 30 o 60 Hz). Leído directamente el 27/11/2026."
+      "supports": "Para alargar la batería, Android sugiere a los juegos elegir una tasa de refresco menor (por ejemplo, 30 o 60 Hz). Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Android Developers: Thermal API",
       "url": "https://developer.android.com/games/optimize/adpf/thermal",
-      "supports": "El rendimiento máximo solo se mantiene durante un tiempo limitado; depende del diseño térmico. Leído directamente el 27/11/2026."
+      "supports": "El rendimiento máximo solo se mantiene durante un tiempo limitado; depende del diseño térmico. Leído directamente el 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Garena Free Fire (Singapur): cómo evitar el sobrecalentamiento",
       "url": "https://ffsupportsg.garena.com/hc/en-us/articles/4411731947674-How-to-Avoid-Device-Overheating",
-      "supports": "Artículo del 23/11/2021: evitar jugar mientras el dispositivo se carga. Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "Artículo del 23/11/2021: evitar jugar mientras el dispositivo se carga. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Supercell: fin del soporte de Clash Royale para versiones antiguas de Android",
       "url": "https://supercell.com/en/games/clashroyale/blog/news/end-of-support-ios-12-ios-13-android-5-and-android-6/",
-      "supports": "Publicado el 01/10/2024: confirma la retirada del soporte para Android 5 y 6. El comunicado es inconsistente respecto a iOS 13, por lo que no se usa para requisitos de iOS. Consulta asistida (ChatGPT) del 27/11/2026, pendiente de revisión humana."
+      "supports": "Publicado el 01/10/2024: confirma la retirada del soporte para Android 5 y 6. El comunicado es inconsistente respecto a iOS 13, por lo que no se usa para requisitos de iOS. Consulta asistida (ChatGPT) del 27/11/2026. Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
   ],
-  "related": ["37-mismo-procesador", "35-ram-virtual-juegos", "04-free-fire-requisitos"],
-  "featured": false
+  "related": [
+    "37-mismo-procesador",
+    "35-ram-virtual-juegos",
+    "04-free-fire-requisitos"
+  ],
+  "featured": false,
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Guía de Garena y comunicado de Supercell coherentes; el artículo remite a los requisitos oficiales vigentes de cada juego."
+  }
 }
 ---
 

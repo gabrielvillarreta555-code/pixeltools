@@ -24,14 +24,20 @@
     {
       "label": "jeu.video: ajustes de Free Fire para una puntería más constante",
       "url": "https://jeu.video/en/guide/free-fire-settings-sensitivity-hud-fps",
-      "supports": "Garena no publica una configuración universal; la sensibilidad depende de los FPS, el tamaño de pantalla, la respuesta táctil y el estilo de juego. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Garena no publica una configuración universal; la sensibilidad depende de los FPS, el tamaño de pantalla, la respuesta táctil y el estilo de juego. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Free Fire Mania: sensibilidad de Free Fire",
       "url": "https://www.freefiremania.com.br/free-fire-sensitivity.html",
-      "supports": "Las guías coinciden en que la sensibilidad de las miras debe ser menor que la general y la del punto rojo para la precisión a distancia. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Las guías coinciden en que la sensibilidad de las miras debe ser menor que la general y la del punto rojo para la precisión a distancia. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Varias guías coinciden en que Garena no publica una sensibilidad oficial; el artículo no da cifras y presenta el método como propio."
+  }
 }
 ---
 

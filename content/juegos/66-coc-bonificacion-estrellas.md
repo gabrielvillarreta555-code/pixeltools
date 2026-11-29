@@ -15,7 +15,7 @@
   ],
   "status": "published",
   "publishedAt": "2026-11-28",
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-11-29",
   "byline": "Redacción Vélix",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
@@ -24,14 +24,20 @@
     {
       "label": "Supercell: Stars, Snacks and Showing Off",
       "url": "https://supercell.com/en/games/clashofclans/blog/news/stars-snacks-and-showing-off/",
-      "supports": "Las recompensas de la bonificación de estrellas pasan a depender del nivel de Ayuntamiento y no de la liga; la bonificación de liga no cambia; la mayoría recibirá lo mismo o más; dos estrellas dan un paquete con un Battle Bake y cinco, recursos y mineral con un Magic Snack aleatorio; cuentan las batallas casuales, clasificatorias y venganzas, y no las guerras, desafíos amistosos ni prácticas; al primer inicio tras la actualización se reinicia la bonificación. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Las recompensas de la bonificación de estrellas pasan a depender del nivel de Ayuntamiento y no de la liga; la bonificación de liga no cambia; la mayoría recibirá lo mismo o más; dos estrellas dan un paquete con un Battle Bake y cinco, recursos y mineral con un Magic Snack aleatorio; cuentan las batallas casuales, clasificatorias y venganzas, y no las guerras, desafíos amistosos ni prácticas; al primer inicio tras la actualización se reinicia la bonificación. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Outlook India Respawn: anuncio de la actualización y de las finales mundiales",
       "url": "https://respawn.outlookindia.com/gaming/gaming-news/clash-of-clans-announces-major-update-and-700k-world-finals",
-      "supports": "Anuncio del 10/11/2026 con la reforma de la bonificación de estrellas y los nuevos Magic Snacks. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Anuncio del 10/11/2026 con la reforma de la bonificación de estrellas y los nuevos Magic Snacks. Consulta asistida (búsqueda web del 28/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Anuncio oficial de Supercell «Stars, Snacks and Showing Off»; el contenido de los paquetes se describe de forma general."
+  }
 }
 ---
 

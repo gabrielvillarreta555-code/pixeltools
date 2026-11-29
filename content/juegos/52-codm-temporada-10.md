@@ -15,7 +15,7 @@
   ],
   "status": "published",
   "publishedAt": "2026-11-28",
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-11-29",
   "eventDate": "2026-11-11",
   "byline": "Redacción Vélix",
   "cover": "sin-portada",
@@ -25,9 +25,15 @@
     {
       "label": "Call of Duty: Introducing Call of Duty: Mobile Season 10 — 7th Anniversary",
       "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary",
-      "supports": "Comunicado oficial de Activision del 04/11/2026: lanzamiento el 11/11/2026 a las 4 PM PT, séptimo aniversario, Verdansk como mapa de Battle Royale con más de 15 puntos de interés y Gulag tras la primera eliminación. Consulta asistida (búsqueda web del 28/11/2026). Afirmaciones contrastadas por dirección con la fuente oficial en VX-VERIFY-001 (29/11/2026); pendiente de la confirmación humana de la cita."
+      "supports": "Comunicado oficial de Activision del 04/11/2026: lanzamiento el 11/11/2026 a las 4 PM PT, séptimo aniversario, Verdansk como mapa de Battle Royale con más de 15 puntos de interés y Gulag tras la primera eliminación. Consulta asistida (búsqueda web del 28/11/2026). Afirmaciones contrastadas por dirección con la fuente oficial en VX-VERIFY-001 (29/11/2026). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Comunicado oficial de Activision del 04/11/2026 (contrastado por dirección en VX-VERIFY-001)."
+  }
 }
 ---
 

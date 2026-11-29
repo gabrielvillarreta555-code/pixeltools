@@ -30,19 +30,25 @@
     {
       "label": "RedMagic: REDMAGIC 11 Pro (página oficial global)",
       "url": "https://global.redmagic.gg/pages/redmagic-11-pro",
-      "supports": "Ventilador turbo de 24.000 RPM, refrigeración líquida y batería de 7.500 mAh; algunas reseñas citan otra cifra de batería según la región. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Ventilador turbo de 24.000 RPM, refrigeración líquida y batería de 7.500 mAh; algunas reseñas citan otra cifra de batería según la región. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "RedMagic: anuncio del REDMAGIC 12 Pro",
       "url": "https://global.redmagic.gg/blogs/news/redmagic-12-pro-announcement",
-      "supports": "Snapdragon 8 Elite Extreme Gen 6, refrigeración líquida de doble circuito y batería de 8.400 mAh; aún en fase previa al lanzamiento. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Snapdragon 8 Elite Extreme Gen 6, refrigeración líquida de doble circuito y batería de 8.400 mAh; aún en fase previa al lanzamiento. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     },
     {
       "label": "Revibyte: RedMagic frente a ROG Phone",
       "url": "https://www.revibyte.blog/posts/redmagic-vs-rog-phone/",
-      "supports": "En los ROG Phone, la refrigeración activa es un accesorio que se acopla por fuera, mientras que RedMagic integra el ventilador. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "En los ROG Phone, la refrigeración activa es un accesorio que se acopla por fuera, mientras que RedMagic integra el ventilador. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Páginas oficiales de RedMagic; el 12 Pro se presenta en fase previa al lanzamiento."
+  }
 }
 ---
 

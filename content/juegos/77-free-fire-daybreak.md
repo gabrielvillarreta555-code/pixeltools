@@ -25,9 +25,15 @@
     {
       "label": "Anime News Network: la CCXP de Brasil proyecta el estreno mundial de Free Fire Daybreak",
       "url": "https://www.animenewsnetwork.com/news/2026-10-30/brazil-ccxp-screens-world-premiere-of-garena-free-fire-game-free-fire-daybreak-anime/.243371",
-      "supports": "Publicado el 30/10/2026: la CCXP de São Paulo proyecta el estreno mundial del anime Free Fire Daybreak el 5 de diciembre. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno), pendiente de revisión humana."
+      "supports": "Publicado el 30/10/2026: la CCXP de São Paulo proyecta el estreno mundial del anime Free Fire Daybreak el 5 de diciembre. Consulta asistida (búsqueda web del 29/11/2026: resumen del buscador; la página no pudo abrirse desde nuestro entorno). Verificación asistida aceptada en VX-VERIFY-002 (29/11/2026); sin revisión humana."
     }
-  ]
+  ],
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-11-29",
+    "method": "Contraste de las fuentes declaradas mediante investigación asistida (búsqueda web y consultas asistidas previas), sin abrir las páginas bloqueadas desde el entorno",
+    "evidence": "Anime News Network (30/10/2026); el artículo separa la proyección en la CCXP de la distribución comercial."
+  }
 }
 ---
 
