@@ -1,3 +1,4 @@
+import { siteConfig } from './themes.mjs';
 // Arte oficial de terceros usado bajo su política de contenido de fans.
 // Los archivos solo se reescalan y se convierten a WebP: sin recortes ni retoques.
 const SUPERCELL_POLICY = 'https://supercell.com/en/fan-content-policy/';
@@ -7,7 +8,7 @@ export const SUPERCELL_NOTICE = 'This material is unofficial and is not endorsed
 // Se identifican siempre como tales: no son fotografías de pruebas, capturas reales ni material oficial.
 export const AI_CAPTION = 'Imagen ilustrativa generada con IA para Vélix. No muestra un producto, una prueba ni una captura reales.';
 
-export const officialMedia = {
+const registry = {
   'clash-royale': {
     alt: 'Arte oficial de Clash Royale: el Bandido Jefe y su banda avanzan entre polvo y hojas',
     caption: 'Arte oficial de Clash Royale («Key_Art_Boss_Bandit_Evo_Executioner») del Supercell Fan Kit. © Supercell.',
@@ -95,13 +96,20 @@ export const officialMedia = {
   'call-of-duty-mobile': {
     alt: 'Imagen de Call of Duty: Mobile: operadores en traje de planeo descienden sobre un pueblo junto a un lago y montañas, con estelas de humo rojo',
     caption: 'Imagen de Call of Duty: Mobile aportada por dirección. © Activision.',
-    kind: 'official', owner: 'Activision',
+    kind: 'official', owner: 'Activision', rights: 'pendiente',
     provenance: { receivedAt: '2026-11-28', lot: 'VX-MEDIA-005', original: 'dc377246-image.jpg', sha256: '2c879a88adfd93d55516ecef0ed62de24e68dc0d795cb1f7c66e2b784fb4afbe', size: '1918x1080' },
   },
   'clash-of-clans': {
     alt: 'Arte de Clash of Clans: héroes y tropas de aspecto oscuro alrededor de una torre bajo una luna roja gigante',
     caption: 'Arte de Clash of Clans aportado por dirección. © Supercell.',
-    kind: 'official', owner: 'Supercell', policy: SUPERCELL_POLICY, notice: SUPERCELL_NOTICE,
+    kind: 'official', owner: 'Supercell', policy: SUPERCELL_POLICY, notice: SUPERCELL_NOTICE, rights: 'pendiente',
     provenance: { receivedAt: '2026-11-28', lot: 'VX-MEDIA-005', original: '97abddfe-image.jpg', sha256: 'ff4d27c155c0368f822016896be9597fdc8b46bc27a3424b1f443a02e6043368', size: '5128x2950' },
   },
 };
+
+// Vélix 3.0: las imágenes con permiso de uso sin documentar (rights: 'pendiente') solo existen en las vistas previas.
+// En el build indexable no se registran ni se sirven; entran en producción al documentar el permiso y quitar la marca.
+export const pendingRights = Object.keys(registry).filter(id => registry[id].rights === 'pendiente');
+export const officialMedia = siteConfig().indexable
+  ? Object.fromEntries(Object.entries(registry).filter(([id]) => !pendingRights.includes(id)))
+  : registry;

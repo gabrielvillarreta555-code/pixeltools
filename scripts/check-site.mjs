@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile,access,readdir,stat } from 'node:fs/promises';
 import { gzipSync } from 'node:zlib';
 import { loadArticles,escapeHtml,needsHumanReview } from './editorial/content.mjs';
-import { officialMedia } from './editorial/official-media.mjs';
+import { officialMedia as registeredMedia, pendingRights } from './editorial/official-media.mjs';
 import { themes,retired } from './editorial/themes.mjs';
 const routes=JSON.parse(await readFile('dist/editorial/routes.json','utf8'));
 const drafts=process.env.INCLUDE_DRAFTS==='1';const robots=await readFile('dist/robots.txt','utf8'),prod=robots.includes('Allow: /');
@@ -20,6 +20,8 @@ for(const n of Array.from({length:30},(_,i)=>String(i+1).padStart(2,'0')))assert
 if(prod){const held=(await loadArticles()).filter(needsHumanReview);for(const a of held){assert.ok(!routes.some(r=>r.path===a.path),`pendiente de revisión humana en producción: ${a.path}`);for(const r of routes)assert.ok(!(await readFile(file(r.path),'utf8')).includes(`href="${a.path}"`),`enlace a artículo retenido en ${r.path}`);}}
 if(prod)assert.ok(!drafts&&!articles.some(a=>a.status!=='published'),'borradores en producción');
 assert.equal(new Set(articles.map(a=>a.body)).size,articles.length);
+// En producción no se sirven las imágenes con permiso de uso pendiente.
+const officialMedia = prod ? Object.fromEntries(Object.entries(registeredMedia).filter(([id]) => !pendingRights.includes(id))) : registeredMedia;
 const allowedMedia = Object.keys(officialMedia).flatMap(cover => [480,960,1600].map(size => `${cover}-${size}.webp`));
 for(const route of routes){
  const html=await readFile(file(route.path),'utf8');

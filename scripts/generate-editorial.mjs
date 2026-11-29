@@ -2,7 +2,8 @@ import { mkdir, readFile, readdir, writeFile, access } from 'node:fs/promises';
 import { loadArticles, escapeHtml as e, hubs } from './editorial/content.mjs';
 import { themes, sections, retired, siteConfig } from './editorial/themes.mjs';
 import { layout, image, date, card, gameTile, newsRow, sectionHeader, articleBody, place } from './editorial/template.mjs';
-import { officialMedia } from './editorial/official-media.mjs';
+import { officialMedia, pendingRights } from './editorial/official-media.mjs';
+import { rm } from 'node:fs/promises';
 const config=siteConfig(),dist=new URL('../dist/',import.meta.url);
 const assets=await readdir(new URL('assets/',dist));
 const css='/assets/'+assets.find(n=>n.endsWith('.css'));
@@ -16,6 +17,8 @@ if(includeDrafts&&config.indexable)throw new Error('INCLUDE_DRAFTS no se permite
 const articles=await loadArticles(undefined,{includeDrafts,production:config.indexable}),news=articles.filter(a=>a.featured);
 if(config.indexable){const all=await loadArticles();const held=all.length-articles.length;if(held)console.log(`Producción: ${held} artículos retenidos hasta su revisión humana.`);}
 for(const cover of Object.keys(officialMedia)) for(const size of [480,960,1600])await access(new URL(`media/${cover}-${size}.webp`,dist));
+// Producción: las imágenes con permiso pendiente no se publican (Vite copia todo public/, así que se retiran de dist).
+if(config.indexable)for(const id of pendingRights)for(const size of [480,960,1600])await rm(new URL(`media/${id}-${size}.webp`,dist),{force:true});
 const routes=[];
 // Secciones transversales: solo se publican (y aparecen en el menú) si tienen artículos.
 const hubCopy={
