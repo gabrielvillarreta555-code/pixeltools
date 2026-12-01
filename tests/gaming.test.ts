@@ -16,7 +16,7 @@ describe('publicación editorial',()=>{
    const old=JSON.parse(execFileSync('git',['show',`fa39de5:${file}`],{encoding:'utf8'}).split('---')[1]);
    expect(all.some(a=>a.path===`/juegos/${old.game}/${old.slug}`)).toBe(true);
   }
-  for(const [game, count] of Object.entries({'gta-vi': 6, 'free-fire': 5, 'clash-royale': 8, minecraft: 3, fortnite: 4, roblox: 2, 'call-of-duty-mobile': 4, 'ea-sports-fc-mobile': 4, 'clash-of-clans': 4})) {
+  for(const [game, count] of Object.entries({'gta-vi': 6, 'free-fire': 7, 'clash-royale': 8, minecraft: 3, fortnite: 4, roblox: 2, 'call-of-duty-mobile': 4, 'ea-sports-fc-mobile': 4, 'clash-of-clans': 4})) {
    expect(all.filter(a=>a.featured&&a.game===game)).toHaveLength(count);
   }
  });
