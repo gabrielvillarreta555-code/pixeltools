@@ -11,12 +11,12 @@ import { onRequest } from '../functions/_middleware';
 const source=readFileSync('content/juegos/01-roblox-280.md','utf8');
 describe('publicación editorial',()=>{
  it('conserva las diez URLs originales y distribuye las lecturas destacadas entre los nueve juegos',async()=>{
-  const all=await loadArticles(); expect(all).toHaveLength(87);
+  const all=await loadArticles(); expect(all).toHaveLength(89);
   for(const file of execFileSync('git',['ls-tree','-r','--name-only','fa39de5','content/juegos'],{encoding:'utf8'}).trim().split('\n')){
    const old=JSON.parse(execFileSync('git',['show',`fa39de5:${file}`],{encoding:'utf8'}).split('---')[1]);
    expect(all.some(a=>a.path===`/juegos/${old.game}/${old.slug}`)).toBe(true);
   }
-  for(const [game, count] of Object.entries({'gta-vi': 6, 'free-fire': 7, 'clash-royale': 8, minecraft: 3, fortnite: 4, roblox: 2, 'call-of-duty-mobile': 4, 'ea-sports-fc-mobile': 4, 'clash-of-clans': 4})) {
+  for(const [game, count] of Object.entries({'gta-vi': 6, 'free-fire': 7, 'clash-royale': 8, minecraft: 3, fortnite: 6, roblox: 2, 'call-of-duty-mobile': 4, 'ea-sports-fc-mobile': 4, 'clash-of-clans': 4})) {
    expect(all.filter(a=>a.featured&&a.game===game)).toHaveLength(count);
   }
  });
