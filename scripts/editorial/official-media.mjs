@@ -3,6 +3,10 @@ import { siteConfig } from './themes.mjs';
 // Los archivos solo se reescalan y se convierten a WebP: sin recortes ni retoques.
 const SUPERCELL_POLICY = 'https://supercell.com/en/fan-content-policy/';
 export const SUPERCELL_NOTICE = 'This material is unofficial and is not endorsed by Supercell. For more information see Supercell\'s Fan Content Policy: www.supercell.com/fan-content-policy.';
+// Riot Games (VX-EXP-001): página oficial de medios de VALORANT, «if you see it here it's yours to use»,
+// sujeta a la política «Legal Jibber Jabber», que exige este aviso y prohíbe usar sus logotipos en sitios web.
+const RIOT_POLICY = 'https://www.riotgames.com/en/legal';
+export const RIOT_NOTICE = 'Vélix Gaming was created under Riot Games\' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.';
 
 // Ilustraciones generadas con IA (autorizadas por dirección en VX-MEDIA-001, 28/11/2026).
 // Se identifican siempre como tales: no son fotografías de pruebas, capturas reales ni material oficial.
@@ -92,6 +96,12 @@ const registry = {
     caption: AI_CAPTION,
     kind: 'ia', owner: 'Vélix (imagen generada con IA, aportada por dirección)',
     provenance: { receivedAt: '2026-11-28', lot: 'VX-MEDIA-005', original: 'e12734c3-image.png', sha256: 'ed46d05c331f7fcd8f7d5ad1f377de62587bd0720a9f57880b7cbb80de8179e1', size: '1672x941' },
+  },
+  valorant: {
+    alt: 'Arte oficial de Valorant: tres agentes de espaldas ante una ciudad nocturna iluminada desde la compuerta de una nave',
+    caption: 'Arte oficial de Valorant («Valorant_EP-8-Teaser_The-arrival», fondos del Episodio 8, Acto I) de la página de medios de Riot Games. © Riot Games.',
+    kind: 'official', owner: 'Riot Games', policy: RIOT_POLICY, policyLabel: 'política «Legal Jibber Jabber»', notice: RIOT_NOTICE,
+    provenance: { retrievedAt: '2026-12-02', source: 'https://playvalorant.com/en-us/media/', file: 'https://cmsassets.rgpub.io/sanity/files/dsfx7636/news/1371084d631d25722a1e4b8d5df41d2ac6a70443.zip', original: 'Valorant_EP-8-Teaser_The-arrival.jpg', sha256: '4d74c3acbaff318f3ef96ff8677c2b0bc2c8a157322df60771cf696c0f89c4ef', size: '5000x2813' },
   },
   'call-of-duty-mobile': {
     alt: 'Imagen de Call of Duty: Mobile: operadores en traje de planeo descienden sobre un pueblo junto a un lago y montañas, con estelas de humo rojo',

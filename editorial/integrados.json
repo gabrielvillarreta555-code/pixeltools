@@ -1,0 +1,4 @@
+{
+  "descripcion": "Lotes de editorial/pendientes ya integrados en content/juegos (BLS-ED-002). Lo gestiona npm run editorial:import.",
+  "lotes": []
+}

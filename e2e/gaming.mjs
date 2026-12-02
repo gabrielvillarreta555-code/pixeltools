@@ -27,7 +27,7 @@ try{
  await p.locator('.search summary').click();await p.getByLabel('Buscar noticias y guías').fill('compresor');await p.getByText('Sin resultados.',{exact:false}).waitFor();
  await p.getByRole('button',{name:'Limpiar',exact:true}).click();assert.equal(await p.locator('#search').inputValue(),'');
  await p.goto(base+'/');await p.keyboard.press('Tab');assert.equal(await p.locator('.skip').evaluate(e=>e===document.activeElement),true);await p.keyboard.press('Enter');assert.ok(p.url().endsWith('#contenido'));
- const captures=['/','/juegos/',...Object.keys(themes).map(id=>`/juegos/${id}/`),'/noticias/','/actualizaciones/','/estrategias/','/guias/','/rendimiento/',articles.find(a=>a.id==='11-gta-lanzamiento').path,articles.find(a=>a.id==='04-free-fire-requisitos').path];
+ const captures=['/','/juegos/',...Object.keys(themes).filter(id=>articles.some(a=>a.game===id)).map(id=>`/juegos/${id}/`),'/noticias/','/actualizaciones/','/estrategias/','/guias/','/rendimiento/',articles.find(a=>a.id==='11-gta-lanzamiento').path,articles.find(a=>a.id==='04-free-fire-requisitos').path];
  for(const width of [390,1440]){
   await p.setViewportSize({width,height:900});
   for(const path of captures){
