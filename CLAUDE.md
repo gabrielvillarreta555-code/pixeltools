@@ -10,6 +10,8 @@ No fusionar PR ni desplegar producción sin aprobación del CEO (incluido el PR 
 
 - Diseño vigente: VX-DESIGN-003, identidad aprobada por el CEO el 28/11/2026 (`docs/vx-design-003/INFORME.md`): tarjetas panorámicas oscuras, artículo de lectura limpia con una sola barra de color y colores extraídos de cada portada (`npm run palettes` al añadir imágenes). Conservar todas las URLs publicadas. Las herramientas de imagen siguen retiradas (410); la versión previa es recuperable con `vx-003-before-gaming` (`fa39de5`).
 - No reutilizar `/herramientas` ni sus rutas retiradas.
+- Universos (VX-EXP-001, 02/12/2026): 19 temas en `scripts/editorial/themes.mjs`. Un universo se publica con su primer artículo; `INCLUDE_EMPTY_UNIVERSES=1` solo para vistas previas. `call-of-duty`/`call-of-duty-mobile` y `ea-sports-fc`/`ea-sports-fc-mobile` son universos distintos enlazados con `sibling`. Detalle en `docs/vx-exp-001/INFORME.md`.
+- Bandeja editorial (BLS-ED-002): ChatGPT deposita lotes en `editorial/pendientes/AAAA-MM-DD/`; validar con `npm run editorial:check` e integrar con `npm run editorial:import -- AAAA-MM-DD` (registro en `editorial/integrados.json`).
 - Secciones transversales: `/rendimiento/` y `/tecnologia/` (`section` en el frontmatter). Una sección sin artículos no se publica ni aparece en el menú.
 - Comparadores interactivos y recomendadores automatizados: pospuestos. Sí se permiten artículos editoriales de comparación y de compra.
 
@@ -35,6 +37,7 @@ Se admiten fotografías reales, recursos oficiales con permiso e ilustraciones g
 - **Criterios de aceptación:** calidad visual, coherencia con el artículo, precisión técnica, relevancia editorial y cumplimiento de los derechos aplicables.
 - **Identificación:** las imágenes IA llevan `kind: 'ia'`, su procedencia (lote, archivo original, SHA-256 y fecha) y el pie visible `AI_CAPTION`. Nunca se presentan como capturas oficiales, filtraciones, pruebas de rendimiento ni fotografías auténticas.
 - No crear restricciones editoriales adicionales sin justificación ni autorización del CEO.
+- **VX-EXP-001:** los diez universos nuevos no usan imágenes generadas con IA (orden del CEO del 02/12/2026); solo recursos oficiales con permiso comprobado (hoy, Valorant) o portada de texto.
 
 ## Desarrollo
 

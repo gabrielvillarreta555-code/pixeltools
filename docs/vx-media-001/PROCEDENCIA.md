@@ -69,3 +69,11 @@ Tres portadas de universo aportadas por dirección para la página principal (VX
 | `97abddfe-image.jpg` | Universo Clash of Clans | Arte de Clash of Clans, © Supercell. Se usa con el aviso de la Fan Content Policy de Supercell; el origen exacto lo conserva dirección |
 
 La portada de texto del artículo 11 se mantiene: la imagen del universo GTA VI no se reutiliza en artículos.
+
+## VX-EXP-001 · Arte oficial de Valorant (02/12/2026)
+
+Obtenido por Vélix (no aportado por dirección) de la página oficial de medios de VALORANT. Solo reescalado a 16:9 y convertido a WebP; sin recortes, retoques ni IA. Se eligió una obra sin logotipos, porque la política de Riot prohíbe usarlos en sitios web.
+
+| Archivo | Destino | Tipo |
+|---|---|---|
+| `Valorant_EP-8-Teaser_The-arrival.jpg` (5000 × 2813, SHA-256 `4d74c3ac…89c4ef`), del paquete de fondos del Episodio 8, Acto I (`cmsassets.rgpub.io/…/1371084d…a70443.zip`) | Universo Valorant (`valorant`) | Arte oficial, © Riot Games. Permiso: la página de medios lo ofrece a prensa y creadores («if you see it here it's yours to use»), con la política «Legal Jibber Jabber», cuyo aviso se muestra en las páginas que lo usan |

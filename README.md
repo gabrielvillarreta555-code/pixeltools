@@ -73,6 +73,10 @@ Campos de VX-STR-001:
 
 `status: published` significa incluido en el build de la rama; **no implica publicación en producción**. `draft` queda fuera del sitio, índice y sitemap. La aprobación del CEO debe preceder a cualquier merge/despliegue. No actualizar fechas de revisión sin volver a contrastar fuentes. En particular, revisar las noticias de noviembre antes de una publicación posterior.
 
+Para revisar en una vista previa los universos que aún no tienen artículos: `INCLUDE_EMPTY_UNIVERSES=1 npm run build` (prohibido en el build indexable).
+
+Bandeja editorial (BLS-ED-002): `npm run editorial:check` valida los lotes de `editorial/pendientes/` y `npm run editorial:import -- AAAA-MM-DD` los integra en `content/juegos/`. Procedimiento en `editorial/pendientes/README.md`.
+
 Para revisar borradores en una vista previa: `INCLUDE_DRAFTS=1 npm run build` (y `INCLUDE_DRAFTS=1 npm run test:seo`). Muestran un aviso de borrador; el build falla si se combina con un sitio indexable.
 
 Diagramas de pasos sin imágenes ni JavaScript: un bloque de código con la etiqueta `flujo`, la primera línea `# Título` y después una línea `Paso | explicación` por paso (mínimo dos).

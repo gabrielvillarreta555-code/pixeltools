@@ -20,9 +20,17 @@ describe('publicación editorial',()=>{
    expect(all.filter(a=>a.featured&&a.game===game)).toHaveLength(count);
   }
  });
- it('valida seis temas completos con portada y ambientación distintas',()=>{
-  expect(Object.keys(themes)).toHaveLength(9);
-  for(const key of ['hero','texture','card','heading','background'])expect(new Set(Object.values(themes).map(t=>t[key])).size).toBe(9);
+ it('valida diecinueve temas completos con portada y ambientación distintas',()=>{
+  expect(Object.keys(themes)).toHaveLength(19);
+  for(const key of ['hero','texture','card','heading','background','decoration','short'])expect(new Set(Object.values(themes).map(t=>t[key])).size).toBe(19);
+  for(const t of Object.values(themes))for(const key of ['name','eyebrow','tagline','description','accent','secondary'])expect(typeof t[key]).toBe('string');
+ });
+ it('separa las versiones móviles de las de PC y consolas (VX-EXP-001)',()=>{
+  for(const [pc,mobile] of [['call-of-duty','call-of-duty-mobile'],['ea-sports-fc','ea-sports-fc-mobile']]){
+   expect(themes[pc].sibling).toBe(mobile);expect(themes[mobile].sibling).toBe(pc);
+   expect(themes[pc].name).not.toBe(themes[mobile].name);
+  }
+  for(const [id,t] of Object.entries(themes))if(t.sibling)expect(themes[t.sibling].sibling).toBe(id);
  });
  it.each([['"roblox"','"../private"'],['"published"','"scheduled"'],['"2026-11-16"','"2099-11-16"'],['"2026-11-16"','"2026-02-30"'],['"guia"','"fake"'],['https://en.help.roblox.com','javascript:alert(1)//']])('rechaza metadatos inválidos %s',(a,b)=>expect(()=>parseArticle(source.replace(a,b))).toThrow());
  it('impide H1 duplicado y ejecutables en cuerpo o JSON-LD',()=>{

@@ -192,3 +192,25 @@
 .heading-medieval .game-hero h1{font-family:Georgia,serif;font-weight:700;letter-spacing:-.03em;text-shadow:4px 4px 0 #00000080}
 .texture-stone{background-image:radial-gradient(ellipse at 15% 0%,#ffb21a12,transparent 55%),linear-gradient(#ffffff04 1px,transparent 1px);background-size:auto,100% 40px}
 .news-row .cover-art span,.news-row .cover-art::after{display:none}
+/* VX-EXP-001 · identidad de los diez universos nuevos */
+.heading-horror .game-hero h1{font-family:Georgia,serif;font-weight:700;letter-spacing:-.02em;text-shadow:0 0 18px #e3262d66,3px 3px 0 #000}
+.texture-flicker{background-image:radial-gradient(ellipse at 85% 15%,#e3262d1c,transparent 55%),repeating-linear-gradient(0deg,#ffffff03 0 2px,transparent 2px 4px)}
+.heading-codex .game-hero h1{font-family:Georgia,serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em}
+.texture-parchment{background-image:radial-gradient(ellipse at 10% 0%,#e0b86a14,transparent 55%),radial-gradient(ellipse at 90% 100%,#d0213a10,transparent 50%)}
+.heading-western .game-hero h1{font-family:Georgia,serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;text-shadow:4px 4px 0 #5a1f0e}
+.texture-dust{background-image:radial-gradient(ellipse at 80% 10%,#f0c88a16,transparent 60%),linear-gradient(180deg,#e0482b08,transparent 40%)}
+.heading-frontline .game-hero h1{font-weight:800;text-transform:uppercase;letter-spacing:-.04em;transform:skew(-3deg)}
+.texture-smoke .context-nav{border-top:4px solid var(--accent);background:linear-gradient(90deg,#ffffff08,transparent 70%)}
+.heading-terminal .game-hero h1{font-family:monospace;text-transform:uppercase;letter-spacing:-.04em;text-shadow:0 0 12px #f6a82355}
+.texture-blueprint{background-image:linear-gradient(#5b8def07 1px,transparent 1px),linear-gradient(90deg,#5b8def07 1px,transparent 1px);background-size:56px 56px}
+.heading-angular .game-hero h1{font-weight:800;text-transform:uppercase;letter-spacing:-.05em;border-left:10px solid var(--accent);padding-left:.25em}
+.texture-shard{background-image:linear-gradient(135deg,#ff465512 0 18%,transparent 18% 100%),linear-gradient(315deg,#22e3c40c 0 14%,transparent 14% 100%)}
+.heading-broadcast .game-hero h1{font-weight:800;letter-spacing:-.06em;text-transform:uppercase;text-shadow:0 4px 0 #1ee3cf55}
+.texture-floodlight{background-image:radial-gradient(ellipse at 20% -10%,#c6ff1a14,transparent 45%),radial-gradient(ellipse at 80% -10%,#1ee3cf12,transparent 45%)}
+.heading-runic .game-hero h1{font-family:Georgia,serif;font-weight:400;letter-spacing:.03em;text-shadow:0 0 22px #86b2d655}
+.texture-mist{background-image:radial-gradient(ellipse at 50% 0%,#86b2d614,transparent 60%),radial-gradient(ellipse at 0% 100%,#d2b06c0c,transparent 50%)}
+.heading-carved .game-hero h1{font-family:Georgia,serif;font-weight:700;text-transform:uppercase;letter-spacing:-.02em;text-shadow:3px 3px 0 #000,0 0 20px #e0571c44}
+.texture-frost .context-nav{border-block:2px solid var(--secondary);background:linear-gradient(90deg,#a8d4f00d,transparent 60%)}
+.heading-stencil .game-hero h1{font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.texture-camo{background-image:radial-gradient(circle at 15% 30%,#b8ea1d08 0 60px,transparent 61px),radial-gradient(circle at 75% 60%,#ffffff05 0 90px,transparent 91px)}
+.sibling-link{color:var(--accent)!important}

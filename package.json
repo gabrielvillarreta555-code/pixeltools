@@ -11,7 +11,9 @@
     "test:seo": "node scripts/check-site.mjs",
     "test:e2e": "node e2e/gaming.mjs",
     "test:analytics": "node e2e/analytics.mjs",
-    "palettes": "node scripts/editorial/extract-palettes.mjs"
+    "palettes": "node scripts/editorial/extract-palettes.mjs",
+    "editorial:check": "node scripts/editorial-inbox.mjs check",
+    "editorial:import": "node scripts/editorial-inbox.mjs import"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "5.3.0"

@@ -9,6 +9,10 @@ Actualizado: 2026-11-27. Dirección vigente: **VX-STR-001 · Gaming & Tecnologí
 - Autorizado: preparar entregas pequeñas en ramas independientes, con pruebas y revisión. **No autorizado:** fusionar ni desplegar sin aprobación del CEO (incluido el PR #17), instalar CMS, añadir cuentas ni contratar servicios de pago.
 - **VX-RD-001:** no se ha recibido; no está en el repositorio. Se archivará sin cambios en `docs/vx-rd-001/` cuando se proporcione el original.
 
+## VX-EXP-001 · Diez universos nuevos (02/12/2026)
+
+Autorizado por el CEO con integración en `main` y publicación. Resident Evil, Assassin's Creed, Red Dead Redemption, Battlefield, Counter-Strike 2, Valorant, EA Sports FC, The Elder Scrolls, God of War y Call of Duty (PC y consolas): temas completos y bandeja editorial `editorial/pendientes/` con `npm run editorial:check` e `editorial:import`. Se publicarán con su primer artículo (sin relleno). Imágenes: solo Valorant tiene arte oficial con permiso comprobado; los demás, portada de texto. Detalle en `docs/vx-exp-001/INFORME.md`.
+
 ## Sitio en `main` (último merge verificado: `3aee488`, PR #20)
 
 - 30 artículos sobre 6 juegos (GTA VI, Free Fire, Clash Royale, Minecraft, Fortnite, Roblox); secciones Noticias, Videojuegos, Actualizaciones, Estrategias y Guías.
