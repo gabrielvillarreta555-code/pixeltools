@@ -8,7 +8,7 @@
 //
 // La validación usa el mismo parseArticle que el build: lo que pasa aquí compila.
 import { readdir, readFile, writeFile, rm, access } from 'node:fs/promises';
-import { parseArticle } from './editorial/content.mjs';
+import { parseArticle, editorialToday } from './editorial/content.mjs';
 import { themes } from './editorial/themes.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -79,7 +79,7 @@ if (command === 'import') {
     if (await access(target).then(() => true, () => false)) throw new Error(`Ya existe content/juegos/${a.id}.md`);
     await writeFile(target, await readFile(new URL(`${a.batch}/${a.file}`, inbox)));
   }
-  registry.lotes.push({ lote: only, integrado: new Date().toISOString().slice(0, 10), ids: incoming.map(a => a.id) });
+  registry.lotes.push({ lote: only, integrado: editorialToday(), ids: incoming.map(a => a.id) });
   await writeFile(registryUrl, JSON.stringify(registry, null, 2) + '\n');
   await rm(new URL(`${only}/`, inbox), { recursive: true });
   console.log(`Lote ${only} integrado en content/juegos/ y registrado. Siguiente paso: npm test, npm run build y npm run test:seo.`);

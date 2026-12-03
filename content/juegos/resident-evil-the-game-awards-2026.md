@@ -9,8 +9,8 @@
   "scope": "Revisión documental de las nominaciones, las reglas de votación y las fichas oficiales de Resident Evil Veronica.",
   "kind": "noticia",
   "status": "published",
-  "publishedAt": "2026-12-03",
-  "reviewedAt": "2026-12-03",
+  "publishedAt": "2026-12-02",
+  "reviewedAt": "2026-12-02",
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "sources": [
