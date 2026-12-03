@@ -1,4 +1,12 @@
 {
   "descripcion": "Lotes de editorial/pendientes ya integrados en content/juegos (BLS-ED-002). Lo gestiona npm run editorial:import.",
-  "lotes": []
+  "lotes": [
+    {
+      "lote": "2026-12-02",
+      "integrado": "2026-12-02",
+      "ids": [
+        "resident-evil-the-game-awards-2026"
+      ]
+    }
+  ]
 }

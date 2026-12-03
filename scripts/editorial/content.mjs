@@ -63,7 +63,9 @@ export const labelTables = html => html.replace(/<table>([\s\S]*?)<\/table>/g, (
   return `<table class="stack">${body}</table>`;
 });
 
-export function parseArticle(source, name = 'article', { today = new Date().toISOString().slice(0, 10) } = {}) {
+// Fechas editoriales en hora de Panamá (orden del CEO del 02/12/2026): «hoy» es la fecha local de America/Panama.
+export const editorialToday = (now = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Panama', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+export function parseArticle(source, name = 'article', { today = editorialToday() } = {}) {
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]+)$/);
   if (!match) throw new Error(`${name}: requiere frontmatter JSON y Markdown`);
   const data = JSON.parse(match[1]);
@@ -79,7 +81,7 @@ export function parseArticle(source, name = 'article', { today = new Date().toIS
   if (data.section === 'tecnologia' && (!Array.isArray(data.games) || !data.games.length || data.games.some(g => !text(g)))) throw new Error(`${name}: games debe nombrar al menos un videojuego`);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(data.slug) || !/^[a-z0-9-]+$/.test(data.id)) throw new Error(`${name}: ruta inválida`);
   if (!['published', 'draft'].includes(data.status)) throw new Error(`${name}: estado inválido`);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(data.reviewedAt) || new Date(data.reviewedAt).toISOString().slice(0, 10) !== data.reviewedAt || data.reviewedAt > new Date().toISOString().slice(0, 10)) throw new Error(`${name}: fecha inválida`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(data.reviewedAt) || new Date(data.reviewedAt).toISOString().slice(0, 10) !== data.reviewedAt || data.reviewedAt > today) throw new Error(`${name}: fecha inválida`);
   if (!Array.isArray(data.sources) || !data.sources.length || data.sources.some(s => typeof s.label !== 'string' || !s.label.trim() || typeof s.supports !== 'string' || !s.supports.trim() || !/^https:\/\//.test(s.url) || new URL(s.url).username || new URL(s.url).password)) throw new Error(`${name}: fuentes inválidas`);
   if (!Array.isArray(data.related) || data.related.length < 1 || data.related.some(id => typeof id !== 'string' || id === data.id)) throw new Error(`${name}: relacionados inválidos`);
   if (!['noticia','actualizacion','estrategia','guia','analisis',...deviceKinds].includes(data.kind)) throw new Error(`${name}: tipo inválido`);
