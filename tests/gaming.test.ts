@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { parseArticle, loadArticles, markdown, labelTables, needsHumanReview } from '../scripts/editorial/content.mjs';
 import { themes, retired, siteConfig } from '../scripts/editorial/themes.mjs';
-import { jsonLd, articleBody, card, colorsFor, palettes } from '../scripts/editorial/template.mjs';
+import { jsonLd, articleBody, card, colorsFor, palettes, layout, ADSENSE_ACCOUNT } from '../scripts/editorial/template.mjs';
 import { officialMedia, AI_CAPTION } from '../scripts/editorial/official-media.mjs';
 import { existsSync } from 'node:fs';
 import { searchItems } from '../public/editorial/search.js';
@@ -192,5 +192,22 @@ describe('identidad editorial VX-DESIGN-003',()=>{
   const all=await loadArticles();
   for(const a of all){const c=colorsFor(a);expect(c,a.id).toHaveLength(3);for(const hex of c)expect(vivid(hex),`${a.id} ${hex}`).toBe(true);
    expect(card(a)).toContain(`--c1:${c[0]}`);const html=articleBody(a,all);expect(html).toContain('class="article-bar"');expect(html.match(/class="article-bar"/g)).toHaveLength(1);}
+ });
+});
+describe('VEL-ADS-001 · verificación de AdSense',()=>{
+ it('el layout incluye una sola metaetiqueta de AdSense en el head y ningún script publicitario',()=>{
+  const html=layout({title:'T',description:'D',path:'/',body:'<p>x</p>',siteUrl:'https://velixblue.com',indexable:true,css:'/a.css',js:'/a.js',font:'/f.woff2'});
+  expect(ADSENSE_ACCOUNT).toBe('ca-pub-2150093744862116');
+  expect(html.match(/name="google-adsense-account"/g)).toHaveLength(1);
+  expect(html).toContain('<meta name="google-adsense-account" content="ca-pub-2150093744862116">');
+  expect(html.indexOf('google-adsense-account')).toBeLessThan(html.indexOf('</head>'));
+  expect(html).not.toMatch(/adsbygoogle|googlesyndication/);
+ });
+ it('el rastreador de AdSense accede al dominio de producción sin bloqueos del middleware',async()=>{
+  const page=new Response('<html><head><meta name="google-adsense-account" content="ca-pub-2150093744862116"></head></html>',{status:200,headers:{'Content-Type':'text/html'}});
+  const ctx=(u:string)=>({request:new Request(u,{headers:{'User-Agent':'Mediapartners-Google'}}),next:async()=>page.clone(),env:{ASSETS:{fetch:async()=>page.clone()}}});
+  const home=await onRequest(ctx('https://velixblue.com/'));
+  expect(home.status).toBe(200);expect(home.headers.get('X-Robots-Tag')).toBeNull();expect(await home.text()).toContain('ca-pub-2150093744862116');
+  const robots=await onRequest(ctx('https://velixblue.com/robots.txt'));expect(await robots.text()).not.toContain('Disallow: /');
  });
 });

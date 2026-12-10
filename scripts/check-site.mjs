@@ -26,6 +26,10 @@ const allowedMedia = Object.keys(officialMedia).flatMap(cover => [480,960,1600].
 for(const route of routes){
  const html=await readFile(file(route.path),'utf8');
  assert.equal((html.match(/<h1[ >]/g)||[]).length,1,route.path);
+ // VEL-ADS-001: una sola metaetiqueta de AdSense en el <head> y ningún script ni bloque publicitario.
+ assert.equal((html.match(/<meta name="google-adsense-account" content="ca-pub-2150093744862116">/g)||[]).length,1,`adsense meta ${route.path}`);
+ assert.ok(html.indexOf('google-adsense-account')<html.indexOf('</head>'),`adsense meta fuera del head ${route.path}`);
+ assert.doesNotMatch(html,/adsbygoogle|pagead2\.googlesyndication|googlesyndication\.com/,`script publicitario ${route.path}`);
  const title=html.match(/<title>(.*?)<\/title>/)?.[1],desc=html.match(/name="description" content="([^"]+)"/)?.[1];
  assert.ok(title&&desc&&!titles.has(title)&&!descriptions.has(desc),route.path);titles.add(title);descriptions.add(desc);
  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];assert.ok(new URL(canonical));
