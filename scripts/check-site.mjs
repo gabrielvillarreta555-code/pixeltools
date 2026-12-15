@@ -58,6 +58,8 @@ for(const route of routes){
   assert.doesNotMatch(html, /property="og:image"/);
  }}
 }
+// SEO-2026-12-15: ads.txt autoriza solo la cuenta de la metaetiqueta; no activa anuncios.
+assert.equal(await readFile('dist/ads.txt','utf8'),'google.com, pub-2150093744862116, DIRECT, f08c47fec0942fa0\n','ads.txt');
 let sitemapLocs=[];if(prod){const xml=await readFile('dist/sitemap.xml','utf8');sitemapLocs=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);assert.deepEqual([...sitemapLocs].sort(),routes.map(r=>'https://velixblue.com'+r.path).sort());assert.ok(!(await readFile('dist/_headers','utf8')).includes('X-Robots-Tag'));}else{await assert.rejects(access('dist/sitemap.xml'));assert.match(await readFile('dist/_headers','utf8'),/X-Robots-Tag: noindex/);}
 for(const path of retired)assert.match(await readFile(file(path),'utf8'),/name="robots" content="noindex/);
 for(const dir of ['models','ort','ocr'])await assert.rejects(access('dist/'+dir));
