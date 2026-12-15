@@ -254,3 +254,16 @@
 .tool-chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:22px 0 0}.tool-chips li{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#ffffff0f;border:1px solid #ffffff1a;font-size:.85rem;font-weight:600}.tool-chips svg{width:18px;height:18px}
 .tool-group h2{display:flex;align-items:center;gap:12px}.group-icon{width:26px;height:26px;flex:0 0 auto}
 @media(max-width:700px){.tool-hero{grid-template-columns:1fr;padding-top:26px;gap:8px}.tool-hero-art{max-width:320px;justify-self:center;margin-top:4px}.tool-chips{gap:7px;margin-top:18px}.tool-chips li{padding:7px 10px;gap:6px;font-size:.78rem}.tool-chips svg{width:15px;height:15px}.tool-card{min-height:84px;padding:14px 12px 14px 14px;gap:14px}.tool-icon{width:46px;height:46px}}
+
+/* VLX móvil (15/12/2026, CEO): menú horizontal desplazable en una fila y índice de herramientas compacto. */
+@media(max-width:700px){.main-nav,.main-nav:has(a[href="/tecnologia/"]){display:flex;gap:22px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding-inline:18px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}.main-nav::-webkit-scrollbar{display:none}.main-nav a,.main-nav:has(a[href="/tecnologia/"]) a{flex:0 0 auto;grid-column:auto;text-align:left;padding-block:13px}.main-nav a:last-child{margin-right:28px}}
+@media(max-width:560px){
+.tool-hero{display:grid;grid-template-columns:minmax(0,1fr) 184px;grid-template-areas:"kicker kicker" "title title" "desc desc" "chips art";align-items:center;gap:0 10px;padding-top:18px;padding-bottom:6px}.tool-hero-text{display:contents}.tool-hero-text>.kicker{grid-area:kicker}.tool-hero-text>h1{grid-area:title}.tool-hero-text>p{grid-area:desc}.tool-hero .kicker{margin-bottom:6px}.tool-hero h1{font-size:2.15rem;margin:0 0 10px}.tool-hero p{font-size:.9rem;line-height:1.45}
+.tool-chips{grid-area:chips;flex-direction:column;align-items:flex-start;gap:6px;margin:12px 0 0}.tool-chips li{padding:6px 10px;font-size:.76rem}
+.tool-hero-art{grid-area:art;max-width:192px;width:100%;margin:8px 0 0;justify-self:end}
+.tool-hub .tool-group{margin-bottom:22px}.tool-group h2{font-size:1.25rem;padding-top:14px;margin-bottom:12px;gap:9px}.group-icon{width:21px;height:21px}
+.tool-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tool-card{position:relative;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:9px;padding:12px 12px 13px;min-height:0;border-radius:14px}
+.tool-icon{width:38px;height:38px}.tool-card strong{font-size:.9rem;line-height:1.2}.tool-card-text{flex:0 0 auto;gap:4px;align-content:start}.tool-grid>.tool-card:only-child{grid-column:1/-1;flex-direction:row;align-items:center}.tool-grid>.tool-card:only-child .tool-chevron{top:50%;margin-top:-7px}.tool-card-text>span{font-size:.75rem;line-height:1.35}
+.tool-chevron{position:absolute;top:14px;right:10px;width:15px;height:15px}
+}
