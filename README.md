@@ -45,6 +45,7 @@ npm run test:e2e:herramientas   # VLX-TOOLS-002: los 8 motores con archivos real
 E2E_BROWSER=firefox npm run test:e2e
 npm run check:compat               # tabla de compatibilidad MDN de las API de las herramientas
 NODE_USE_ENV_PROXY=1 npm run verify:live   # tras el despliegue: comprueba velixblue.com (solo lectura)
+E2E_ALLOW_CF_ANALYTICS=1 E2E_PROXY=$HTTPS_PROXY E2E_BASE_URL=https://velixblue.com E2E_CAPTURE_DIR=/tmp/vivo npm run test:e2e:herramientas   # herramientas en producción
 ```
 
 Las pruebas de navegador usan `http://localhost:4333` por defecto; `E2E_BASE_URL` permite comprobar un preview. Guardan las capturas de Chromium en `docs/vx-003/` salvo que `E2E_CAPTURE_DIR` indique otra carpeta (por ejemplo `E2E_CAPTURE_DIR=docs/vx-str-001`), para no sobrescribir la evidencia de entregas anteriores. Los 410 de un hosting que ignore Functions no están garantizados: no aprobar un despliegue limitado a copiar archivos estáticos.

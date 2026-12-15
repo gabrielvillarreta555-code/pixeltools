@@ -10,7 +10,7 @@ const base = process.env.E2E_BASE_URL || 'http://localhost:4333';
 const out = process.env.E2E_CAPTURE_DIR || 'docs/vlx-tools-002';
 const fixture = name => new URL(`./fixtures/${name}`, import.meta.url).pathname;
 const engine = process.env.E2E_BROWSER === 'firefox' ? firefox : chromium;
-const browser = await engine.launch();
+const browser = await engine.launch(process.env.E2E_PROXY ? { proxy: { server: process.env.E2E_PROXY } } : {});
 const origin = new URL(base).origin;
 const results = {};
 await mkdir(`${out}/capturas`, { recursive: true });
@@ -27,11 +27,22 @@ const has = (bytes, text) => bytes.includes(Buffer.from(text, 'latin1')) || byte
 try {
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, acceptDownloads: true });
   const page = await context.newPage();
-  const errors = [], external = [], uploads = [];
+  // El beacon se bloquea: el entorno de prueba no alcanza static.cloudflareinsights.com y aquí solo se prueba el código de Vélix.
+  if (process.env.E2E_ALLOW_CF_ANALYTICS === '1') await page.route('https://static.cloudflareinsights.com/**', r => r.abort());
+  const errors = [], external = [], uploads = [], analytics = [];
   page.on('pageerror', e => errors.push(e.message));
-  page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
+  page.on('console', m => { if (m.type() === 'error' && !(process.env.E2E_ALLOW_CF_ANALYTICS === '1' && (m.text().includes('static.cloudflareinsights.com') || (m.location().url || '').includes('static.cloudflareinsights.com')))) errors.push(m.text()); });
   // Privacidad: ninguna petición sale del sitio y ninguna envía datos (POST/PUT).
-  page.on('request', r => { if (!r.url().startsWith(origin) && !r.url().startsWith('blob:') && !r.url().startsWith('data:')) external.push(r.url()); if (!['GET', 'HEAD'].includes(r.method())) uploads.push(`${r.method()} ${r.url()}`); });
+  // E2E_ALLOW_CF_ANALYTICS=1 (solo al probar velixblue.com): Cloudflare inyecta su beacon de Web Analytics.
+  // Se permite y se registra aparte; su envío debe ser pequeño y no contener los archivos de prueba.
+  const allowCf = process.env.E2E_ALLOW_CF_ANALYTICS === '1';
+  const isCf = (u, m) => allowCf && (u.startsWith('https://static.cloudflareinsights.com/beacon.min.js') || (m === 'POST' && u === origin + '/cdn-cgi/rum'));
+  page.on('request', r => {
+    const u = r.url(), m = r.method();
+    if (isCf(u, m)) { const body = r.postDataBuffer(); analytics.push({ method: m, url: u.replace(/\?.*$/, ''), bytes: body ? body.length : 0, keys: body ? Object.keys(JSON.parse(body.toString() || '{}')).sort() : [] }); return; }
+    if (!u.startsWith(origin) && !u.startsWith('blob:') && !u.startsWith('data:')) external.push(u);
+    if (!['GET', 'HEAD'].includes(m)) uploads.push(`${m} ${u}`);
+  });
 
   // 1. Quitar metadatos: detecta GPS y autor y descarga una copia limpia.
   await page.goto(base + '/quitar-metadatos');
@@ -106,6 +117,8 @@ try {
   assert.match(text, /Hola/i); results.ocr = text;
 
   assert.deepEqual(external, [], 'peticiones a otros orígenes'); assert.deepEqual(uploads, [], 'envíos de datos');
+  for (const a of analytics) assert.ok(a.bytes < 20000, `beacon de analítica demasiado grande: ${a.bytes}`);
+  if (analytics.length) results.cloudflareAnalytics = { requests: analytics.length, posts: analytics.filter(a => a.method === 'POST').length, maxPostBytes: Math.max(0, ...analytics.map(a => a.bytes)), keys: [...new Set(analytics.flatMap(a => a.keys))].sort() };
   assert.deepEqual(errors, []);
   await context.close();
 

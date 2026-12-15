@@ -2,8 +2,10 @@
 
 Este registro se rellena **después** del despliegue autorizado por el CEO. No contiene previsiones: cada celda se completa con lo observado en su fecha y con la fuente indicada. Si un dato no está disponible, se escribe «sin dato» y el motivo. Nunca se estima.
 
-- Fecha de publicación (día 0): _pendiente de despliegue_
-- Commit desplegado: _pendiente_
+- Aprobación del CEO: 15/12/2026 (dirección estratégica, fusión del PR #31 y despliegue).
+- Fusión del PR #31: 15/12/2026 11:03:37 UTC, commit `cbaa911`.
+- Despliegue en producción (Cloudflare Pages, check «Cloudflare Pages» del commit `cbaa911`): empezó a las 11:03:39 UTC y terminó con éxito a las 11:04:32 UTC. **Día 0 = 15/12/2026.**
+- Commit desplegado: `cbaa911`.
 - Línea base anterior al despliegue: `seguimiento/linea-base-antes-del-despliegue.json`, del 15/12/2026. Ese día las 8 URL recuperadas devolvían 410 con `X-Robots-Tag: noindex`, las 10 URL nuevas devolvían 404, el sitemap tenía 110 URL y la etiqueta de AdSense estaba presente en la portada.
 
 ## Fuentes y método
@@ -24,10 +26,14 @@ URL objeto del seguimiento: `/herramientas`, las 7 URL originales recuperadas, l
 
 | Comprobación | Resultado | Evidencia |
 |---|---|---|
-| `verify:live` sin fallos | | `seguimiento/dia-0.json` |
-| Sitemap enviado o releído en Search Console | | |
-| Inspección y «Solicitar indexación» de `/herramientas` y de las 7 URL recuperadas | | |
-| Páginas de videojuegos: muestra de portada, un universo y un artículo con 200 | | |
+| `verify:live` sin fallos | **OK** a las 11:04:57 UTC: 24 URL de herramientas y guías con 200, indexables, canonical correcto, en el sitemap, etiqueta de AdSense una vez, sin scripts ni bloques de anuncios; `/eliminar-fondo` con 410. A las 11:04:37 la guía de YouTube dio un 404 pasajero mientras se propagaba el despliegue; a los pocos segundos respondía 200. | `seguimiento/dia-0.json` |
+| Sitemap | **134 URL**, todas con 200, sin `noindex` ni `X-Robots-Tag`, con la etiqueta de AdSense una vez por página y sin scripts ni bloques de anuncios | `seguimiento/dia-0-sitemap.json` |
+| Herramientas funcionando en velixblue.com | **OK** (Playwright con Chromium, 11:08 UTC): los 8 motores con archivos reales (metadatos, compresión a 100 KB, 4 conversiones + ZIP, YouTube y Twitch, recorte, PDF y OCR «Hola desde Velix Herramientas»), sin envíos de datos y 18 páginas a 390 y 1440 px sin desbordamiento | `seguimiento/dia-0-e2e.json` |
+| Videojuegos sin cambios | Las 110 URL del sitemap anterior (build de `main` antes de la fusión, `7bb9d1f`) siguen en el sitemap en vivo y responden 200; las 24 URL nuevas son todas de herramientas | comparación de sitemaps |
+| Cloudflare Web Analytics | Cloudflare inyecta en producción su beacon (`static.cloudflareinsights.com`) en la portada y en las herramientas. No lo añade este despliegue: es el pendiente que ya se observó en noviembre y que la página de privacidad mantiene visible. La prueba lo permite de forma explícita (`E2E_ALLOW_CF_ANALYTICS=1`). | — |
+| Sitemap enviado o releído en Search Console | _Lo hace una persona con acceso_ | |
+| Inspección y «Solicitar indexación» de `/herramientas` y de las 7 URL recuperadas | _Lo hace una persona con acceso_ | |
+| Prueba en el teléfono del CEO | _Pendiente_ | |
 
 ## Día 7 (fecha: ____)
 

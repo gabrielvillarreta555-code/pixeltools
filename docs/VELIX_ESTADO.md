@@ -18,7 +18,7 @@ PR desde `claude/velix-herramientas` con la Enmienda 01 a VX-STR-001 (`docs/vx-s
 - Los archivos se procesan en el navegador, sin subirlos.
 - Anuncios desactivados; etiqueta de AdSense intacta.
 
-El CEO autorizó la fusión del PR #31 y el despliegue el 15/12/2026. Tras el despliegue: `verify:live` y seguimiento SEO a los 7, 14 y 30 días (`docs/vlx-tools-002/SEGUIMIENTO-SEO.md`). Registro para Dark: `projects/vlx-tools-002/REGISTRO.md`.
+El CEO autorizó la fusión del PR #31 y el despliegue el 15/12/2026. **Lanzado:** fusión `cbaa911` a las 11:03:37 UTC; despliegue de Cloudflare Pages terminado a las 11:04:32 UTC; verificado en velixblue.com (134 URL con 200, las 8 herramientas funcionando y anuncios desactivados). No empezar herramientas nuevas hasta que el CEO confirme esta versión. Seguimiento: `verify:live` y seguimiento SEO a los 7, 14 y 30 días (`docs/vlx-tools-002/SEGUIMIENTO-SEO.md`). Registro para Dark: `projects/vlx-tools-002/REGISTRO.md`.
 
 ## VX-EXP-001 · Diez universos nuevos (02/12/2026)
 
