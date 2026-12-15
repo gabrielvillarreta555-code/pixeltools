@@ -4,6 +4,7 @@ import { escapeHtml as e } from './content.mjs';
 import { jsonLd } from './template.mjs';
 import { tools, platforms, platformSources, sourceBasis, toolHub, upcoming } from './tools.mjs';
 import { adSlot } from './ads.mjs';
+import { toolIcon, groupIcons, chipIcons, heroArt } from './tool-icons.mjs';
 
 const byPath = Object.fromEntries(tools.map(t => [t.path, t]));
 export const toolTitle = t => t.title.length > 60 ? t.title.replace(/ \| Vélix$/, '') : t.title;
@@ -51,7 +52,8 @@ export function toolBody(t, { guides = [], ads = {} } = {}) {
  return `<div class="wrap tool-page"><nav class="breadcrumb" aria-label="Ruta"><a href="/herramientas">Herramientas</a> <span aria-hidden="true">/</span> <span>${e(t.name)}</span></nav><header class="tool-head"><div class="kicker">VÉLIX HERRAMIENTAS</div><h1>${e(t.h1)}</h1><p>${e(t.intro)}</p><p class="tool-privacy"><strong>Privado:</strong> ${e(t.privacy)}</p></header>${toolApp(t)}<div class="tool-content prose">${t.platform ? presetTable(t.platform) : ''}<section><h2>Cómo usarla</h2><ol>${t.how.map(s => `<li>${e(s)}</li>`).join('')}</ol></section>${adSlot('herramienta-contenido', ads)}${t.sections.map(([h, html]) => `<section><h2>${e(h)}</h2>${html}</section>`).join('')}<section class="tool-faq"><h2>Preguntas frecuentes</h2>${t.faq.map(([q, a]) => `<details><summary>${e(q)}</summary><p>${e(a)}</p></details>`).join('')}</section></div>${guides.length ? `<section class="tool-related"><h2>Guías relacionadas</h2><ul>${guides.map(g => `<li><a href="${e(g.path)}">${e(g.title)}</a></li>`).join('')}</ul></section>` : ''}<section class="tool-related"><h2>Otras herramientas</h2><div class="tool-grid">${related.map(toolCard).join('')}</div><p><a class="tool-all" href="/herramientas">Ver todas las herramientas →</a></p></section>${adSlot('herramienta-final', ads)}</div>`;
 }
 
-export const toolCard = t => `<a class="tool-card" href="${e(t.path)}"><strong>${e(t.name)}</strong><span>${e(t.short)}</span></a>`;
+export const toolCard = t => `<a class="tool-card" href="${e(t.path)}">${toolIcon(t.path)}<span class="tool-card-text"><strong>${e(t.name)}</strong><span>${e(t.short.charAt(0).toUpperCase() + t.short.slice(1))}</span></span><svg class="tool-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`;
+const groupTitle = name => `<h2>${groupIcons[name] || ''}<span>${e(name)}</span></h2>`;
 
 const hubGroups = [
  ['Privacidad', ['/quitar-metadatos']],
@@ -64,7 +66,7 @@ const hubGroups = [
 export function toolHubBody({ guides = [], ads = {} } = {}) {
  const listed = hubGroups.flatMap(([, paths]) => paths);
  if (listed.length !== tools.length || tools.some(t => !listed.includes(t.path))) throw new Error('El índice de herramientas no incluye todas las herramientas');
- return `<div class="wrap page-intro"><div class="kicker">VÉLIX HERRAMIENTAS</div><h1>Edita tus imágenes<br>sin subirlas.</h1><p>Herramientas gratuitas que funcionan en tu navegador. Tus fotos no salen de tu dispositivo: no las subimos, no las vemos y no las guardamos.</p></div><div class="wrap tool-hub">${hubGroups.map(([name, paths]) => `<section class="tool-group"><h2>${e(name)}</h2><div class="tool-grid">${paths.map(p => toolCard(byPath[p])).join('')}</div></section>`).join('')}${guides.length ? `<section class="tool-group"><h2>Guías</h2><ul class="trend-list">${guides.map(g => `<li><a href="${e(g.path)}"><span class="number">→</span><span>${e(g.title)}</span></a></li>`).join('')}</ul></section>` : ''}${adSlot('herramientas-indice', ads)}<section class="tool-group"><h2>Próximamente</h2><ul class="tool-upcoming">${upcoming.map(u => `<li><strong>${e(u.name)}</strong> ${e(u.note)}</li>`).join('')}</ul></section><p class="tool-hint">¿Buscas noticias y guías de videojuegos? <a href="/juegos/">Explora Vélix Gaming</a>.</p></div>`;
+ return `<div class="wrap tool-hero"><div class="tool-hero-text"><div class="kicker">VÉLIX HERRAMIENTAS</div><h1>Edita tus imágenes<br><span class="tool-hero-accent">sin subirlas.</span></h1><p>Herramientas gratuitas que funcionan en tu navegador. Tus fotos no salen de tu dispositivo: no las subimos, no las vemos y no las guardamos.</p><ul class="tool-chips"><li>${chipIcons.gratis}Gratis</li><li>${chipIcons.privadas}Privadas</li><li>${chipIcons.registro}Sin registro</li></ul></div>${heroArt}</div><div class="wrap tool-hub">${hubGroups.map(([name, paths]) => `<section class="tool-group">${groupTitle(name)}<div class="tool-grid">${paths.map(p => toolCard(byPath[p])).join('')}</div></section>`).join('')}${guides.length ? `<section class="tool-group">${groupTitle('Guías')}<ul class="trend-list">${guides.map(g => `<li><a href="${e(g.path)}"><span class="number">→</span><span>${e(g.title)}</span></a></li>`).join('')}</ul></section>` : ''}${adSlot('herramientas-indice', ads)}<section class="tool-group">${groupTitle('Próximamente')}<ul class="tool-upcoming">${upcoming.map(u => `<li><strong>${e(u.name)}</strong> ${e(u.note)}</li>`).join('')}</ul></section><p class="tool-hint">¿Buscas noticias y guías de videojuegos? <a href="/juegos/">Explora Vélix Gaming</a>.</p></div>`;
 }
 
 export const toolStructured = (t, siteUrl) => [

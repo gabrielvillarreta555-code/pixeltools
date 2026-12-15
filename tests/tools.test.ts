@@ -100,3 +100,17 @@ describe('anuncios desactivados', () => {
     }
   });
 });
+
+describe('figuras de Vélix Herramientas', () => {
+  it('cada herramienta tiene su icono propio en SVG, sin imágenes externas', async () => {
+    const { iconPaths, toolIcon, heroArt } = await import('../scripts/editorial/tool-icons.mjs');
+    const { toolPaths } = await import('../scripts/editorial/tools.mjs');
+    expect([...iconPaths].sort()).toEqual([...toolPaths].sort());
+    for (const p of toolPaths) {
+      const svg = toolIcon(p);
+      expect(svg).toMatch(/^<svg class="tool-icon"[^>]*aria-hidden="true"/);
+      expect(svg).not.toMatch(/href=|<image|https?:/);
+    }
+    expect(heroArt).not.toMatch(/href=|<image|https?:\/\/(?!www\.w3)/);
+  });
+});
