@@ -30,3 +30,22 @@ Petición del CEO: «Agrégale figuras así como la imagen de referencia». La r
 Capturas: `indice-movil.jpg` e `indice-escritorio.jpg`.
 
 **No ejecutado:** Safari, iOS, Firefox ni dispositivos reales.
+
+## Ajuste móvil (15/12/2026, segunda petición del CEO)
+
+Petición: un menú horizontal desplazable, una ilustración un 40 % más pequeña, menos espacio vertical y tarjetas compactas en dos columnas. El escritorio, las funciones y las URL no cambian.
+
+- **Menú en móvil (≤ 700 px):** las cuatro filas pasan a una sola fila desplazable con desvanecido a la derecha. Se aplica a todo el sitio, porque el menú es común. Un script en línea de 170 bytes desplaza el menú hasta la sección actual al cargar, sin JS extra en el presupuesto. Las páginas de videojuegos solo cambian en el menú.
+- **Índice en teléfono (≤ 560 px):**
+  - La ilustración pasa de unos 320 px a 184 px de ancho (−42 %) y queda junto a las etiquetas, que van apiladas.
+  - Menos márgenes en la cabecera y en las secciones.
+  - Tarjetas en dos columnas con el icono arriba (38 px), título de 14,4 px y descripción de 12 px. Si una sección tiene una sola herramienta, su tarjeta ocupa todo el ancho.
+- **Resultado a 390 px:**
+  - La primera tarjeta empieza a 538 px del inicio (antes, a unos 995 px).
+  - La página mide 3235 px de alto (antes, 4327; −25 %).
+  - Sin desbordamiento horizontal a 360 ni a 390 px.
+- **Pruebas:**
+  - Vitest 160/160; `test:seo`, `test:e2e:herramientas` y `test:e2e` OK, todo en Chromium.
+  - Lighthouse móvil de laboratorio en `/herramientas`: 100/100/100, LCP 1,2 s, CLS 0.
+
+Capturas: `indice-movil.jpg`, `menu-movil-videojuegos.jpg` e `indice-escritorio-sin-cambios.jpg`.
