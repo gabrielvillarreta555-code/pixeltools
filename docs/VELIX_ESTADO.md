@@ -1,6 +1,6 @@
 # Vélix — estado permanente
 
-Actualizado: 2026-11-27. Dirección vigente: **VX-STR-001 · Gaming & Tecnología** (aprobada con modificaciones por el CEO el 27/11/2026).
+Actualizado: 2026-12-15. Dirección vigente: **VX-STR-001 · Gaming & Tecnología** (aprobada con modificaciones por el CEO el 27/11/2026), con la **Enmienda 01** (videojuegos, tecnología y herramientas digitales gratuitas; aprobada el 15/12/2026).
 
 ## Dirección y autorización
 
@@ -9,7 +9,7 @@ Actualizado: 2026-11-27. Dirección vigente: **VX-STR-001 · Gaming & Tecnologí
 - Autorizado: preparar entregas pequeñas en ramas independientes, con pruebas y revisión. **No autorizado:** fusionar ni desplegar sin aprobación del CEO (incluido el PR #17), instalar CMS, añadir cuentas ni contratar servicios de pago.
 - **VX-RD-001:** no se ha recibido; no está en el repositorio. Se archivará sin cambios en `docs/vx-rd-001/` cuando se proporcione el original.
 
-## VLX-TOOLS-002 · Vélix Herramientas (propuesta del 15/12/2026, pendiente del CEO)
+## VLX-TOOLS-002 · Vélix Herramientas (aprobada por el CEO el 15/12/2026)
 
 PR desde `claude/velix-herramientas` con la Enmienda 01 a VX-STR-001 (`docs/vx-str-001/ENMIENDA-01.md`): videojuegos, tecnología y herramientas digitales gratuitas. Contenido:
 
@@ -18,7 +18,7 @@ PR desde `claude/velix-herramientas` con la Enmienda 01 a VX-STR-001 (`docs/vx-s
 - Los archivos se procesan en el navegador, sin subirlos.
 - Anuncios desactivados; etiqueta de AdSense intacta.
 
-**No está fusionado ni desplegado.** Tras el despliegue autorizado: `verify:live` y seguimiento SEO a los 7, 14 y 30 días (`docs/vlx-tools-002/SEGUIMIENTO-SEO.md`). Registro para Dark: `projects/vlx-tools-002/REGISTRO.md`.
+El CEO autorizó la fusión del PR #31 y el despliegue el 15/12/2026. Tras el despliegue: `verify:live` y seguimiento SEO a los 7, 14 y 30 días (`docs/vlx-tools-002/SEGUIMIENTO-SEO.md`). Registro para Dark: `projects/vlx-tools-002/REGISTRO.md`.
 
 ## VX-EXP-001 · Diez universos nuevos (02/12/2026)
 

@@ -4,7 +4,7 @@ Leer primero `docs/VELIX_ESTADO.md`, `docs/vx-ed-005/INFORME.md` y `docs/vx-str-
 
 Dirección vigente (VX-STR-001, aprobada el 27/11/2026): plataforma de videojuegos y tecnología que ayuda a jugar mejor y a elegir qué comprar. La tecnología siempre se relaciona con videojuegos; no convertir Vélix en un medio de tecnología generalista.
 
-Enmienda 01 (`docs/vx-str-001/ENMIENDA-01.md`, vigente cuando el CEO apruebe y fusione el PR de VLX-TOOLS-002): se añade un tercer área, herramientas digitales gratuitas (Vélix Herramientas), para aumentar el tráfico orgánico y los ingresos publicitarios. Los bloques de anuncios siguen desactivados hasta otra aprobación del CEO.
+Enmienda 01 (`docs/vx-str-001/ENMIENDA-01.md`, aprobada por el CEO el 15/12/2026): se añade un tercer área, herramientas digitales gratuitas (Vélix Herramientas), para aumentar el tráfico orgánico y los ingresos publicitarios. Los bloques de anuncios siguen desactivados hasta otra aprobación del CEO.
 
 No fusionar PR ni desplegar producción sin aprobación del CEO (incluido el PR #17). Trabajar en entregas pequeñas, en rama, con pruebas y revisión. No instalar CMS, añadir cuentas ni servicios de pago. No ocultar el pendiente de Cloudflare Web Analytics.
 

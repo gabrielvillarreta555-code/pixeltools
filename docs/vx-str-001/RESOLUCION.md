@@ -9,7 +9,7 @@ Resolución del CEO recibida el 27 de noviembre de 2026. Aprueba el [informe](IN
 | 1 | Crear `/rendimiento/` conservando diseño y URLs | **Entrega 1**: sección publicada en la rama con 3 artículos existentes |
 | 2 | Incorporar `/tecnologia/` (teléfonos gaming, procesadores, hardware, consolas, accesorios) | **Entrega 1**: estructura y reglas listas; la sección aparece al publicar su primer artículo verificado |
 | 3 | Verificador de requisitos como primera herramienta, condicionado a verificar directamente las fuentes oficiales; no confundir requisitos con rendimiento | Entrega 2 |
-| 4 | No reutilizar `/herramientas/` | Sigue en 410; `test:seo` falla si aparece una ruta `/herramientas*`. **Revisada por [ENMIENDA-01](ENMIENDA-01.md)** (propuesta del 15/12/2026; entra en vigor con la aprobación del CEO y la fusión del PR de VLX-TOOLS-002). |
+| 4 | No reutilizar `/herramientas/` | Sigue en 410; `test:seo` falla si aparece una ruta `/herramientas*`. **Revisada por [ENMIENDA-01](ENMIENDA-01.md)** (aprobada por el CEO el 15/12/2026; PR #31). |
 | 5 | Posponer comparadores interactivos y recomendadores automatizados; permitir artículos de comparación y de compra | Tipos `comparativa` y `compra` añadidos al modelo |
 | 6 | Ampliar la propuesta editorial (10 temas de compra y hardware) | §3 de este documento |
 | 7 | Actualizar `CLAUDE.md`, README y `VELIX_ESTADO.md`; política de imágenes | **Entrega 1** |

@@ -1,6 +1,6 @@
 # VLX-TOOLS-002 — Vélix Herramientas: recuperación de las herramientas, páginas nuevas y preparación publicitaria
 
-**Estado:** en la rama `claude/velix-herramientas`, en un PR **sin fusionar ni desplegar**, pendiente de la aprobación formal del CEO. El PR incluye la Enmienda 01 a VX-STR-001 (`docs/vx-str-001/ENMIENDA-01.md`) y los cambios en `CLAUDE.md` y `docs/VELIX_ESTADO.md`. Esos cambios solo entran en vigor si el CEO aprueba y fusiona el PR.
+**Estado:** aprobado por el CEO el 15/12/2026 (fusión del PR #31 y despliegue autorizados). El PR incluye la Enmienda 01 a VX-STR-001 (`docs/vx-str-001/ENMIENDA-01.md`) y los cambios en `CLAUDE.md` y `docs/VELIX_ESTADO.md`. Esos cambios solo entran en vigor si el CEO aprueba y fusiona el PR.
 
 **Actualización del 15/12/2026 (preparación del PR):** las seis guías tienen ya una verificación independiente (`VERIFICACION-GUIAS.md`). Se añaden la comprobación de sitemap e indexabilidad, Lighthouse móvil en laboratorio y la tabla de compatibilidad (`COMPATIBILIDAD.md`), `verify:live` con su línea base y el registro de seguimiento SEO (`SEGUIMIENTO-SEO.md`).
 **Fecha:** 15/12/2026 · **Base:** `main` en `7bb9d1f` · **Antecedente:** VLX-TOOLS-001 (`docs/vlx-tools-001/INVESTIGACION.md`, commit `899837c`).

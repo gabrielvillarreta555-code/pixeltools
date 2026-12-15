@@ -1,6 +1,6 @@
 # VX-STR-001 · Enmienda 01 — Videojuegos, tecnología y herramientas digitales gratuitas
 
-Estado: **PROPUESTA, pendiente de aprobación formal del CEO.** Entra en vigor cuando el CEO apruebe y fusione el pull request de Vélix Herramientas (VLX-TOOLS-002). Hasta entonces sigue vigente la resolución del 27/11/2026.
+Estado: **APROBADA por el CEO el 15/12/2026** («Autorizo formalmente la nueva dirección estratégica de Vélix Blue: videojuegos, tecnología y herramientas digitales gratuitas. Procede con la fusión del PR #31 y el despliegue en producción.»). Vigente desde la fusión del PR #31.
 
 Fecha de la propuesta: 15/12/2026. Origen: encargo «BLUE LAB STUDIOS — Vélix Herramientas» y la orden de preparar el PR y la actualización de VX-STR-001.
 
@@ -36,6 +36,6 @@ El resto de decisiones no cambia: política de contenido, VX-VERIFY-002, imágen
 
 | Campo | Valor |
 |---|---|
-| Aprobado por | _CEO — pendiente_ |
-| Fecha | _pendiente_ |
-| PR fusionado | _pendiente_ |
+| Aprobado por | CEO de Blue Lab Studios |
+| Fecha | 15/12/2026 |
+| PR fusionado | pixeltools#31 (commit de fusión en `docs/VELIX_ESTADO.md` y en el registro de Dark) |
