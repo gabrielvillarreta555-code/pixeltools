@@ -15,16 +15,15 @@ try{
   const response=await page.goto(base+r.path);assert.equal(response.status(),200,r.path);
   assert.equal(await page.locator('h1').count(),1,r.path);
   const a=articles.find(a=>a.path===r.path);if(a){assert.equal(await page.locator('.direct-answer p').innerText(),a.answer);assert.ok(await page.locator('.sources a').count());assert.equal((await page.locator('.prose').innerText()).includes('Fuentes y revisión'),true);}
-  assert.equal(await page.locator('a[href="/herramientas"]').count(),0);
  }
  await nojs.close();
  const context=await browser.newContext({viewport:{width:390,height:844}});const p=await context.newPage();
  p.on('pageerror',err=>errors.push(err.message));p.on('console',msg=>{if(msg.type()==='error')errors.push(msg.text());});
  const network=[];p.on('request',r=>network.push(r.url()));
  await p.goto(base+'/');
- await p.locator('.search summary').click();await p.getByLabel('Buscar noticias y guías').fill('coordenadas');await p.locator('#search-results a').first().waitFor();assert.equal(await p.locator('#search-results a').count(),1);
- await p.locator('#search-results a').first().click();await p.locator('.direct-answer').waitFor();
- await p.locator('.search summary').click();await p.getByLabel('Buscar noticias y guías').fill('compresor');await p.getByText('Sin resultados.',{exact:false}).waitFor();
+ await p.locator('.search summary').click();await p.getByLabel('Buscar noticias y guías').fill('coordenadas');await p.locator('#search-results a').first().waitFor();assert.ok(await p.locator('#search-results a[href^="/juegos/minecraft/"]').count()>=1);
+ await p.locator('#search-results a[href^="/juegos/minecraft/"]').first().click();await p.locator('.direct-answer').waitFor();
+ await p.locator('.search summary').click();await p.getByLabel('Buscar noticias y guías').fill('zxqv');await p.getByText('Sin resultados.',{exact:false}).waitFor();
  await p.getByRole('button',{name:'Limpiar',exact:true}).click();assert.equal(await p.locator('#search').inputValue(),'');
  await p.goto(base+'/');await p.keyboard.press('Tab');assert.equal(await p.locator('.skip').evaluate(e=>e===document.activeElement),true);await p.keyboard.press('Enter');assert.ok(p.url().endsWith('#contenido'));
  const captures=['/','/juegos/',...Object.keys(themes).filter(id=>articles.some(a=>a.game===id)).map(id=>`/juegos/${id}/`),'/noticias/','/actualizaciones/','/estrategias/','/guias/','/rendimiento/',articles.find(a=>a.id==='11-gta-lanzamiento').path,articles.find(a=>a.id==='04-free-fire-requisitos').path];
@@ -46,7 +45,7 @@ try{
  for(const width of [320,768]){await p.setViewportSize({width,height:850});for(const path of ['/','/juegos/clash-royale/',articles[0].path]){await p.goto(base+path);assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`${path} ${width}`);}}
  await p.goto(base+'/');
  metrics.navigation=await p.evaluate(()=>{const n=performance.getEntriesByType('navigation')[0];return{domContentLoadedMs:Math.round(n.domContentLoadedEventEnd),transferBytes:n.transferSize,resources:performance.getEntriesByType('resource').length};});
- assert.ok(!network.some(url=>/\/(models|ort|ocr)\//.test(url)),'legacy runtime requested');
+ assert.ok(!network.some(url=>/^\/(models|ort|ocr|motor)\//.test(new URL(url).pathname)),'runtime requested outside its tool');
  assert.deepEqual(errors,[]);
  await context.close();
  const status=await browser.newContext();

@@ -22,9 +22,12 @@ export const themes = {
  'call-of-duty': { name: 'Call of Duty', short: 'COD', eyebrow: 'PC Y CONSOLAS · SHOOTER', tagline: 'Del frente a la próxima temporada.', description: 'Call of Duty en PC y consolas: entregas, temporadas, Warzone y estrategias. Call of Duty: Mobile tiene su propio espacio.', accent: '#b8ea1d', secondary: '#ff4a3d', vivid: ['#8fc400','#b8ea1d','#ff4a3d'], background: '#0e0f0c', surface: '#1b1d18', font: 'Jakarta', heading: 'stencil', texture: 'camo', card: 'intel', decoration: 'chevron', hero: 'call-of-duty', sibling: 'call-of-duty-mobile', context: ['Temporadas', 'Warzone', 'Estrategias'] },
 };
 // VX-DESIGN-003: colores intensos de las secciones transversales sin juego propio.
-export const hubVivid = { rendimiento: ['#00ff88','#00e5ff','#2f6bff'], tecnologia: ['#00e5ff','#2f6bff','#a43cff'] };
+export const hubVivid = { rendimiento: ['#00ff88','#00e5ff','#2f6bff'], tecnologia: ['#00e5ff','#2f6bff','#a43cff'], herramientas: ['#d4ff00','#00e5ff','#2f6bff'] };
 export const sections = { noticias: 'Noticias', videojuegos: 'Videojuegos', actualizaciones: 'Actualizaciones', estrategias: 'Estrategias', guias: 'Guías' };
-export const retired = ['/herramientas','/comprimir-imagen','/eliminar-fondo','/convertir-imagen','/redimensionar-imagen','/recortar-imagen','/quitar-metadatos','/extraer-texto','/imagenes-a-pdf'];
+// VLX-TOOLS-002: las herramientas originales vuelven a sus URL con 200 (decisión en docs/vlx-tools-001/INVESTIGACION.md §3).
+// /eliminar-fondo sigue retirada hasta completar su evaluación (docs/vlx-tools-002/EVALUACION.md).
+export const retired = ['/eliminar-fondo'];
+export const restoredTools = ['/herramientas','/comprimir-imagen','/convertir-imagen','/redimensionar-imagen','/recortar-imagen','/quitar-metadatos','/extraer-texto','/imagenes-a-pdf'];
 export function siteConfig(env = process.env) {
  const configured = (env.SITE_URL || env.VITE_SITE_URL || '').replace(/\/$/, '');
  const indexable = env.CF_PAGES === '1' ? env.CF_PAGES_BRANCH === 'main' && (!configured || configured === 'https://velixblue.com') : configured === 'https://velixblue.com';

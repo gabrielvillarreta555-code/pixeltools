@@ -41,7 +41,10 @@ npx wrangler@4.156.0 pages dev dist --port 4333
 # En otra terminal:
 npx playwright install --with-deps chromium firefox
 npm run test:e2e
+npm run test:e2e:herramientas   # VLX-TOOLS-002: los 8 motores con archivos reales (requiere wrangler pages dev)
 E2E_BROWSER=firefox npm run test:e2e
+npm run check:compat               # tabla de compatibilidad MDN de las API de las herramientas
+NODE_USE_ENV_PROXY=1 npm run verify:live   # tras el despliegue: comprueba velixblue.com (solo lectura)
 ```
 
 Las pruebas de navegador usan `http://localhost:4333` por defecto; `E2E_BASE_URL` permite comprobar un preview. Guardan las capturas de Chromium en `docs/vx-003/` salvo que `E2E_CAPTURE_DIR` indique otra carpeta (por ejemplo `E2E_CAPTURE_DIR=docs/vx-str-001`), para no sobrescribir la evidencia de entregas anteriores. Los 410 de un hosting que ignore Functions no están garantizados: no aprobar un despliegue limitado a copiar archivos estáticos.
@@ -85,7 +88,7 @@ El cuerpo usa H2, no H1. No acepta HTML arbitrario ni imágenes externas incrust
 
 ## Retirada, recuperación y despliegue
 
-Las ocho herramientas y `/herramientas` devuelven 410 + noindex; no aparecen en navegación ni sitemap. Los modelos y runtimes retirados también devuelven 410. `public/sw.js` reemplaza al worker anterior, limpia únicamente cachés `velix-*`/`pixeltools-*`, toma control y se desregistra. No se cachean noticias ni se borran datos de otros productos.
+Con VLX-TOOLS-002 (Enmienda 01 de VX-STR-001), `/herramientas` y las 7 herramientas originales vuelven a publicarse, son indexables y están en el sitemap; solo `/eliminar-fondo` devuelve 410 + noindex. Los modelos y runtimes retirados también devuelven 410. `public/sw.js` reemplaza al worker anterior, limpia únicamente cachés `velix-*`/`pixeltools-*`, toma control y se desregistra. No se cachean noticias ni se borran datos de otros productos.
 
 Recuperación: etiqueta Git `vx-003-before-gaming`, commit `fa39de52395eea82adf9c8b98999123ef9d4714c`. Usar `git worktree add ../velix-anterior vx-003-before-gaming` para recuperar íntegramente la versión previa, sin modificar esta rama. No reescribir main.
 
