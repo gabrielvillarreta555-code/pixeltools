@@ -1,0 +1,46 @@
+{
+ "format": "webp",
+ "entries": [
+  {
+   "label": "Ubicación GPS",
+   "value": "8.98320, -79.51940",
+   "sensitive": true
+  },
+  {
+   "label": "Dispositivo",
+   "value": "Google Pixel 9 Pro",
+   "sensitive": true
+  },
+  {
+   "label": "Número de serie de la cámara",
+   "value": "SN-123456",
+   "sensitive": true
+  },
+  {
+   "label": "Fecha y hora",
+   "value": "01/12/2026 10:20",
+   "sensitive": true
+  },
+  {
+   "label": "Autor",
+   "value": "Ana P?rez",
+   "sensitive": true
+  },
+  {
+   "label": "Derechos de autor",
+   "value": "? 2026 Blue Lab Studios",
+   "sensitive": false
+  },
+  {
+   "label": "Software",
+   "value": "Prueba 1.0",
+   "sensitive": false
+  }
+ ],
+ "gps": {
+  "latitude": 8.9832,
+  "longitude": -79.5194
+ },
+ "orientation": 3,
+ "removableBytes": 378
+}
