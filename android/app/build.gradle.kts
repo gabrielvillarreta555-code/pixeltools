@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
@@ -15,7 +17,20 @@ android {
         minSdk = 29
         targetSdk = 36
         versionCode = 1
-        versionName = "0.1.0"
+        versionName = "0.1.0-beta.1"
+    }
+
+    // Clave de firma fuera del repositorio: keystore.properties (ignorado por git) con
+    // storeFile, storePassword, keyAlias y keyPassword. Sin ese archivo se usa la clave de depuración.
+    val keystoreFile = rootProject.file("keystore.properties")
+    if (keystoreFile.exists()) {
+        val props = Properties().apply { keystoreFile.inputStream().use { load(it) } }
+        signingConfigs.create("distribucion") {
+            storeFile = file(props.getProperty("storeFile"))
+            storePassword = props.getProperty("storePassword")
+            keyAlias = props.getProperty("keyAlias")
+            keyPassword = props.getProperty("keyPassword")
+        }
     }
 
     buildTypes {
@@ -23,8 +38,8 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            // Firma de depuración solo para poder instalar la versión de prueba; la de tienda requiere la clave de Blue Lab Studios.
-            signingConfig = signingConfigs.getByName("debug")
+            // Con keystore.properties, clave de distribución de Blue Lab Studios; si no, depuración (solo pruebas locales).
+            signingConfig = signingConfigs.findByName("distribucion") ?: signingConfigs.getByName("debug")
         }
     }
 
@@ -33,7 +48,7 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    buildFeatures { compose = true }
+    buildFeatures { compose = true; buildConfig = true }
 
     testOptions {
         // Robolectric con gráficos nativos: pruebas del procesador y capturas sin emulador.

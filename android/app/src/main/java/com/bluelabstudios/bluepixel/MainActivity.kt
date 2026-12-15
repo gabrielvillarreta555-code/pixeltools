@@ -79,7 +79,7 @@ import com.bluelabstudios.bluepixel.ui.theme.BluePixelTheme
 import com.bluelabstudios.bluepixel.ui.theme.Palette
 import kotlinx.coroutines.launch
 
-object BuildConfigInfo { const val VERSION = "0.1.0" }
+object BuildConfigInfo { const val VERSION = BuildConfig.VERSION_NAME }
 
 class MainActivity : ComponentActivity() {
     private val vm: AppViewModel by viewModels()

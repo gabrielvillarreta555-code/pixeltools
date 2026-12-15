@@ -232,7 +232,7 @@ fun AboutScreen(onBack: () -> Unit) {
                     ToolIcon(com.bluelabstudios.bluepixel.ui.icons.ToolArt.SHIELD, size = 72.dp)
                     Spacer(Modifier.height(10.dp))
                     Text("Blue Pixel Studio", style = MaterialTheme.typography.headlineSmall)
-                    Text("Blue Lab Studios · versión ${BuildConfigInfo.VERSION}", style = MaterialTheme.typography.bodySmall)
+                    Text("Blue Lab Studios · versión ${BuildConfigInfo.VERSION}${if (BuildConfigInfo.VERSION.contains("beta")) " · beta de pruebas" else ""}", style = MaterialTheme.typography.bodySmall)
                 }
                 GlassCard(Modifier.fillMaxWidth()) {
                     Text("Privacidad", style = MaterialTheme.typography.titleMedium)

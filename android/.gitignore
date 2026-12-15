@@ -5,3 +5,6 @@ local.properties
 *.apk
 !docs/**/*.apk
 captures/
+keystore.properties
+*.jks
+*.keystore
