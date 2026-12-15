@@ -1,0 +1,15 @@
+{
+  "entorno": "Playwright con Chromium, wrangler pages dev local; no son métricas de campo",
+  "metadatos": {
+    "original": 249585,
+    "limpio": 249385
+  },
+  "comprimir": {
+    "objetivoKB": 100,
+    "resultado": 101001
+  },
+  "pdf": {
+    "bytes": 221547
+  },
+  "ocr": "Hola desde Velix Herramientas"
+}

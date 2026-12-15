@@ -1,4 +1,5 @@
-const retired = new Set(['/herramientas','/comprimir-imagen','/eliminar-fondo','/convertir-imagen','/redimensionar-imagen','/recortar-imagen','/quitar-metadatos','/extraer-texto','/imagenes-a-pdf']);
+// VLX-TOOLS-002: solo /eliminar-fondo sigue retirada; las demás herramientas vuelven a servirse con 200.
+const retired = new Set(['/eliminar-fondo']);
 export async function onRequest(context: { request: Request; next: () => Promise<Response>; env: { ASSETS: { fetch: (request: Request) => Promise<Response> } } }): Promise<Response> {
  const url = new URL(context.request.url);
  const path = url.pathname.replace(/\.html$/, '').replace(/\/$/, '');

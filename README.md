@@ -41,6 +41,7 @@ npx wrangler@4.156.0 pages dev dist --port 4333
 # En otra terminal:
 npx playwright install --with-deps chromium firefox
 npm run test:e2e
+npm run test:e2e:herramientas   # VLX-TOOLS-002: los 8 motores con archivos reales (requiere wrangler pages dev)
 E2E_BROWSER=firefox npm run test:e2e
 ```
 

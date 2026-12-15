@@ -2,6 +2,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import MarkdownIt from 'markdown-it';
 
 import { themes } from './themes.mjs';
+import { toolPaths } from './tools.mjs';
 export const games = Object.fromEntries(Object.entries(themes).map(([id, theme]) => [id, theme.name]));
 export const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 export const markdown = new MarkdownIt({ html: false, linkify: false, typographer: false });
@@ -35,6 +36,10 @@ markdown.renderer.rules.fence = (tokens, index, options, env, renderer) => {
 // Secciones transversales (VX-STR-001). Un artículo puede pertenecer a un juego
 // (/juegos/{juego}/{slug}) o, si no tiene juego propio, vivir en /{sección}/{slug}.
 export const hubs = { rendimiento: 'Rendimiento', tecnologia: 'Tecnología' };
+// VLX-TOOLS-002: guías de Vélix Herramientas en /herramientas/{slug}. No es un hub editorial: su índice es
+// la portada de herramientas (/herramientas) y cada guía enlaza a las herramientas que explica.
+export const TOOL_SECTION = 'herramientas';
+export const sectionNames = { ...hubs, [TOOL_SECTION]: 'Herramientas' };
 // Tipos que hablan de dispositivos: exigen declarar si hubo prueba propia.
 export const deviceKinds = ['comparativa', 'compra'];
 const isoDate = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && new Date(value).toISOString().slice(0, 10) === value;
@@ -71,8 +76,12 @@ export function parseArticle(source, name = 'article', { today = editorialToday(
   const data = JSON.parse(match[1]);
   const required = ['id', 'slug', 'title', 'description', 'answer', 'reviewedAt', 'status', 'scope', 'kind', 'publishedAt', 'cover', 'coverAlt'];
   for (const key of required) if (typeof data[key] !== 'string' || !data[key].trim()) throw new Error(`${name}: ${key} inválido`);
-  if (data.section !== undefined && !Object.hasOwn(hubs, data.section)) throw new Error(`${name}: sección inválida`);
-  if (data.game === undefined) {
+  if (data.section !== undefined && !Object.hasOwn(sectionNames, data.section)) throw new Error(`${name}: sección inválida`);
+  if (data.section === TOOL_SECTION) {
+    // Una guía de herramientas no trata de un videojuego: nombra las herramientas que explica.
+    if (data.game !== undefined) throw new Error(`${name}: una guía de herramientas no lleva game`);
+    if (!Array.isArray(data.tools) || !data.tools.length || data.tools.some(t => typeof t !== 'string' || !toolPaths.includes(t))) throw new Error(`${name}: tools debe nombrar herramientas existentes`);
+  } else if (data.game === undefined) {
     // Sin juego propio solo se admite en una sección transversal, y la pieza
     // debe nombrar los videojuegos con los que se relaciona (no tecnología generalista).
     if (!data.section) throw new Error(`${name}: requiere game o section`);
