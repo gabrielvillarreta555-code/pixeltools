@@ -168,3 +168,11 @@ class RealFilesTest {
         }
     }
 }
+
+class TextEncodingTest {
+    @Test fun `texto EXIF en Latin-1 o UTF-8`() {
+        org.junit.Assert.assertEquals("Ana Pérez", "Ana Pérez".toByteArray(Charsets.ISO_8859_1).utf8Trimmed())
+        org.junit.Assert.assertEquals("Ana Pérez", "Ana Pérez\u0000".toByteArray(Charsets.UTF_8).utf8Trimmed())
+        org.junit.Assert.assertEquals("© 2026", "© 2026".toByteArray(Charsets.ISO_8859_1).utf8Trimmed())
+    }
+}

@@ -36,7 +36,18 @@ internal fun ByteArray.ascii(offset: Int, length: Int): String {
     return String(chars)
 }
 
-internal fun ByteArray.utf8Trimmed(): String = String(this, Charsets.UTF_8).trimEnd('\u0000').trim()
+/**
+ * Texto de metadatos: UTF-8 si los bytes son UTF-8 válido y, si no, Latin-1. El campo ASCII de
+ * EXIF y el bloque tEXt de PNG se escriben a menudo en Latin-1 (cámaras, Pillow) y otras veces en
+ * UTF-8 (iOS, Android); el motor web solo probaba UTF-8 y convertía «é» en «?».
+ */
+internal fun ByteArray.utf8Trimmed(): String {
+    val decoder = Charsets.UTF_8.newDecoder()
+        .onMalformedInput(java.nio.charset.CodingErrorAction.REPORT)
+        .onUnmappableCharacter(java.nio.charset.CodingErrorAction.REPORT)
+    val text = try { decoder.decode(java.nio.ByteBuffer.wrap(this)).toString() } catch (_: java.nio.charset.CharacterCodingException) { String(this, Charsets.ISO_8859_1) }
+    return text.trimEnd('\u0000').trim()
+}
 
 internal fun ByteArray.startsWith(prefix: ByteArray, at: Int = 0): Boolean {
     if (size - at < prefix.size) return false
