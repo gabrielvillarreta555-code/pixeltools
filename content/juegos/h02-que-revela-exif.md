@@ -38,7 +38,13 @@
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "featured": false,
-  "byline": "Blue Lab Studios"
+  "byline": "Blue Lab Studios",
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-12-15",
+    "method": "Verificación independiente por un agente separado, sin el contexto de redacción ni los documentos de trabajo: contraste de cada afirmación con búsqueda web asistida (fragmentos del buscador). Las páginas no pudieron abrirse directamente porque sus dominios no están permitidos en la red del entorno.",
+    "evidence": "CIPA DC-008 (puntero GPS 0x8825, DateTimeOriginal 0x9003), tablas de ExifTool e IPTC (trainedAlgorithmicMedia en XMP). Sin correcciones."
+  }
 }
 ---
 ## Tres tipos de metadatos

@@ -21,7 +21,7 @@
     {
       "label": "Google Developers: estudio de compresión de WebP",
       "url": "https://developers.google.com/speed/webp/docs/webp_study",
-      "supports": "Metodología de la comparación con JPEG a igual SSIM. Otros análisis señalan que la referencia JPEG usada no es un codificador moderno. Consulta asistida (búsqueda web de Claude, 15/12/2026): se leyeron fragmentos devueltos por el buscador, no la página completa."
+      "supports": "Metodología de la comparación con JPEG a igual SSIM. Consulta asistida (búsqueda web de Claude, 15/12/2026): se leyeron fragmentos devueltos por el buscador, no la página completa."
     }
   ],
   "related": [
@@ -34,7 +34,13 @@
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "featured": false,
-  "byline": "Blue Lab Studios"
+  "byline": "Blue Lab Studios",
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-12-15",
+    "method": "Verificación independiente por un agente separado, sin el contexto de redacción ni los documentos de trabajo: contraste de cada afirmación con búsqueda web asistida (fragmentos del buscador). Las páginas no pudieron abrirse directamente porque sus dominios no están permitidos en la red del entorno.",
+    "evidence": "Estudio de WebP de Google (25-34 % menor que JPEG a igual SSIM; 26 % menor que PNG sin pérdida). Retirada una frase sin fuente."
+  }
 }
 ---
 ## Qué es WebP

@@ -24,7 +24,7 @@ if(includeDrafts&&config.indexable)throw new Error('INCLUDE_DRAFTS no se permite
 // Las guías de Vélix Herramientas viven en /herramientas/{slug} y no entran en los listados de videojuegos.
 const everything=await loadArticles(undefined,{includeDrafts,production:config.indexable});
 const toolGuides=everything.filter(a=>a.section==='herramientas'),articles=everything.filter(a=>a.section!=='herramientas'),news=articles.filter(a=>a.featured);
-if(config.indexable){const all=await loadArticles();const held=all.length-articles.length;if(held)console.log(`Producción: ${held} artículos retenidos hasta su verificación (asistida o humana).`);}
+if(config.indexable){const all=await loadArticles();const held=all.length-everything.length;if(held)console.log(`Producción: ${held} artículos retenidos hasta su verificación (asistida o humana).`);}
 for(const cover of Object.keys(officialMedia)) for(const size of [480,960,1600])await access(new URL(`media/${cover}-${size}.webp`,dist));
 // Producción: las imágenes con permiso pendiente no se publican (Vite copia todo public/, así que se retiran de dist).
 if(config.indexable)for(const id of pendingRights)for(const size of [480,960,1600])await rm(new URL(`media/${id}-${size}.webp`,dist),{force:true});

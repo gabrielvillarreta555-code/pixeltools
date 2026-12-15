@@ -58,10 +58,15 @@ for(const route of routes){
   assert.doesNotMatch(html, /property="og:image"/);
  }}
 }
-if(prod){const xml=await readFile('dist/sitemap.xml','utf8');assert.deepEqual([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]).sort(),routes.map(r=>'https://velixblue.com'+r.path).sort());assert.ok(!(await readFile('dist/_headers','utf8')).includes('X-Robots-Tag'));}else{await assert.rejects(access('dist/sitemap.xml'));assert.match(await readFile('dist/_headers','utf8'),/X-Robots-Tag: noindex/);}
+let sitemapLocs=[];if(prod){const xml=await readFile('dist/sitemap.xml','utf8');sitemapLocs=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);assert.deepEqual([...sitemapLocs].sort(),routes.map(r=>'https://velixblue.com'+r.path).sort());assert.ok(!(await readFile('dist/_headers','utf8')).includes('X-Robots-Tag'));}else{await assert.rejects(access('dist/sitemap.xml'));assert.match(await readFile('dist/_headers','utf8'),/X-Robots-Tag: noindex/);}
 for(const path of retired)assert.match(await readFile(file(path),'utf8'),/name="robots" content="noindex/);
 for(const dir of ['models','ort','ocr'])await assert.rejects(access('dist/'+dir));
-for(const path of restoredTools)assert.doesNotMatch(await readFile(file(path),'utf8'),/name="robots" content="noindex/.source&&prod?/name="robots" content="noindex/:/(?!)/,`herramienta restaurada con noindex ${path}`);
+const middleware=await readFile('functions/_middleware.ts','utf8');
+for(const path of restoredTools){
+ const html=await readFile(file(path),'utf8');
+ assert.ok(!retired.includes(path)&&!middleware.includes(`'${path}'`),`herramienta restaurada aún retirada: ${path}`);
+ if(prod){assert.doesNotMatch(html,/name="robots" content="noindex/,`herramienta restaurada con noindex ${path}`);assert.ok(sitemapLocs.includes('https://velixblue.com'+path),`herramienta restaurada fuera del sitemap ${path}`);}
+}
 // VX-STR-001: una sección solo existe si tiene artículos; nunca se reabre /herramientas.
 const hubRoutes=routes.filter(r=>['/rendimiento/','/tecnologia/'].includes(r.path)).map(r=>r.path);
 // VLX-TOOLS-002: cada herramienta tiene su módulo, su formulario, sus instrucciones y datos estructurados.

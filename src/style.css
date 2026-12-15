@@ -248,3 +248,4 @@
 .retired a+a{margin-left:10px}
 @media (max-width:700px){.tool-files li{grid-template-columns:1fr}.tool-files li>a,.tool-files li>.tool-buttons{grid-column:1;grid-row:auto;justify-self:start;margin-top:6px}.tool-content table.stack thead{display:none}.tool-content table.stack td{display:block;border:0;padding:4px 0}.tool-content table.stack td:before{content:attr(data-label) ': ';font-weight:700}.tool-content table.stack tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}}
 @media(min-width:701px) and (max-width:1000px){.main-nav{overflow-x:auto;gap:20px;scrollbar-width:thin}}
+.tool-page .breadcrumb a{text-decoration:underline;text-underline-offset:3px}

@@ -1,6 +1,8 @@
 # VLX-TOOLS-002 — Vélix Herramientas: recuperación de las herramientas, páginas nuevas y preparación publicitaria
 
-**Estado:** en la rama `claude/velix-herramientas`, **sin fusionar ni desplegar**. Pendiente de la autorización formal del CEO. VX-STR-001, `CLAUDE.md` y `docs/VELIX_ESTADO.md` **no se han modificado**: se actualizarán cuando el CEO autorice el cambio de dirección (videojuegos + herramientas digitales gratuitas).
+**Estado:** en la rama `claude/velix-herramientas`, en un PR **sin fusionar ni desplegar**, pendiente de la aprobación formal del CEO. El PR incluye la Enmienda 01 a VX-STR-001 (`docs/vx-str-001/ENMIENDA-01.md`) y los cambios en `CLAUDE.md` y `docs/VELIX_ESTADO.md`. Esos cambios solo entran en vigor si el CEO aprueba y fusiona el PR.
+
+**Actualización del 15/12/2026 (preparación del PR):** las seis guías tienen ya una verificación independiente (`VERIFICACION-GUIAS.md`). Se añaden la comprobación de sitemap e indexabilidad, Lighthouse móvil en laboratorio y la tabla de compatibilidad (`COMPATIBILIDAD.md`), `verify:live` con su línea base y el registro de seguimiento SEO (`SEGUIMIENTO-SEO.md`).
 **Fecha:** 15/12/2026 · **Base:** `main` en `7bb9d1f` · **Antecedente:** VLX-TOOLS-001 (`docs/vlx-tools-001/INVESTIGACION.md`, commit `899837c`).
 
 ## 1. Qué pidió el CEO y qué se ha hecho
@@ -12,7 +14,7 @@
 | Variantes de palabras clave en español | `PALABRAS-CLAVE.md`, sin volúmenes ni previsiones. |
 | Páginas de conversión con utilidad diferenciada | `/convertir-png-a-jpg` (color de fondo para la transparencia), `/convertir-jpg-a-png` (explica que no gana calidad), `/convertir-webp-a-jpg` (compatibilidad), `/convertir-webp-a-png` (conserva la transparencia). Cada una tiene un ajuste, unas instrucciones y unas advertencias distintas. |
 | Redimensionar para YouTube, TikTok, Twitch, Discord, Instagram y Facebook | Seis páginas `/redimensionar-imagen-{plataforma}` con sus medidas, una tabla con la fuente de cada medida (oficial, guías de terceros o prensa) y consejos de zona segura. |
-| Artículos complementarios | En `fa39de5` no había artículos de herramientas que recuperar. Se han escrito seis guías nuevas en `/herramientas/{slug}`. Quedan **retenidas en producción** hasta una verificación independiente (ver §4). |
+| Artículos complementarios | En `fa39de5` no había artículos de herramientas que recuperar. Se han escrito seis guías nuevas en `/herramientas/{slug}`. Han pasado una verificación independiente con correcciones (`VERIFICACION-GUIAS.md`) y se publican en producción. |
 | Revisar sitemap, indexación, canonical, enlaces internos y rendimiento móvil | Ver §3. |
 | Evaluar la eliminación de fondo; investigar HEIC a JPG y marca de agua | `EVALUACION.md`. |
 | Consentimiento gratuito de AdSense y espacios publicitarios desactivados | `CONSENTIMIENTO-Y-ANUNCIOS.md` y `scripts/editorial/ads.mjs` (`ADS_ENABLED = false`). |
@@ -71,7 +73,7 @@ Se han escrito seis guías:
 - medidas de Twitch y Discord;
 - WebP a JPG/PNG.
 
-Cada fuente declara «Consulta asistida (búsqueda web de Claude, 15/12/2026)», porque los dominios de ayuda oficiales no se pudieron abrir desde el entorno de trabajo. Las redacté yo mismo, así que **no me he asignado una verificación asistida independiente**. Sin `assistedReview: done` ni `humanReview: done`, la build de producción las retiene automáticamente: se publicarán cuando otra verificación las confirme. Las fuentes y los fragmentos usados están en `FUENTES.md`.
+Cada fuente declara «Consulta asistida (búsqueda web de Claude, 15/12/2026)», porque los dominios de ayuda oficiales no se pudieron abrir desde el entorno de trabajo. Las redacté yo mismo, así que la verificación la hizo después un agente separado, sin el contexto de redacción. Su resultado y las correcciones están en `VERIFICACION-GUIAS.md`. Las fuentes y los fragmentos usados están en `FUENTES.md`.
 
 ## 5. Pruebas ejecutadas (15/12/2026)
 
@@ -115,7 +117,7 @@ Defectos encontrados y corregidos durante las pruebas:
 
 ## 6. Pendiente de decisión del CEO
 
-1. Autorizar formalmente la nueva dirección (videojuegos + herramientas) y, con ello, la actualización de VX-STR-001, `CLAUDE.md` y `VELIX_ESTADO`.
-2. Aprobar la fusión del PR y el despliegue. No se ha creado PR: se creará cuando se pida.
+1. Autorizar formalmente la nueva dirección (videojuegos, tecnología y herramientas digitales gratuitas): Enmienda 01 de VX-STR-001.
+2. Aprobar la fusión del PR y el despliegue. Después: `NODE_USE_ENV_PROXY=1 npm run verify:live` y el registro de seguimiento SEO de los días 0, 7, 14 y 30.
 3. Activar los anuncios: aprobación de AdSense, mensaje de consentimiento publicado, revisión jurídica de la privacidad y cambio de cabeceras (ver los documentos citados).
 4. Pendiente que no se oculta: **Cloudflare Web Analytics** sigue sin verificarse (se observó en noviembre); la política de privacidad lo mantiene a la vista.

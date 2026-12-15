@@ -1,0 +1,233 @@
+{
+  "base": "https://velixblue.com",
+  "checkedAt": "2026-12-15T10:57:54.934Z",
+  "sitemapStatus": 200,
+  "sitemapUrls": 110,
+  "robotsAllows": true,
+  "pages": [
+    {
+      "path": "/herramientas",
+      "status": 410,
+      "xRobotsTag": "noindex, follow",
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/comprimir-imagen",
+      "status": 410,
+      "xRobotsTag": "noindex, follow",
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/convertir-imagen",
+      "status": 410,
+      "xRobotsTag": "noindex, follow",
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/redimensionar-imagen",
+      "status": 410,
+      "xRobotsTag": "noindex, follow",
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/recortar-imagen",
+      "status": 410,
+      "xRobotsTag": "noindex, follow",
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/quitar-metadatos",
+      "status": 410,
+      "xRobotsTag": "noindex, follow",
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/extraer-texto",
+      "status": 410,
+      "xRobotsTag": "noindex, follow",
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/imagenes-a-pdf",
+      "status": 410,
+      "xRobotsTag": "noindex, follow",
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/convertir-webp-a-jpg",
+      "status": 404,
+      "xRobotsTag": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/convertir-webp-a-png",
+      "status": 404,
+      "xRobotsTag": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/convertir-png-a-jpg",
+      "status": 404,
+      "xRobotsTag": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/convertir-jpg-a-png",
+      "status": 404,
+      "xRobotsTag": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/redimensionar-imagen-youtube",
+      "status": 404,
+      "xRobotsTag": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/redimensionar-imagen-twitch",
+      "status": 404,
+      "xRobotsTag": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/redimensionar-imagen-discord",
+      "status": 404,
+      "xRobotsTag": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/redimensionar-imagen-instagram",
+      "status": 404,
+      "xRobotsTag": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/redimensionar-imagen-facebook",
+      "status": 404,
+      "xRobotsTag": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    },
+    {
+      "path": "/redimensionar-imagen-tiktok",
+      "status": 404,
+      "xRobotsTag": null,
+      "robotsMeta": null,
+      "canonical": null,
+      "inSitemap": false,
+      "adsenseMeta": 0,
+      "adScripts": false,
+      "adSlots": false,
+      "ok": false
+    }
+  ],
+  "retired": [
+    {
+      "path": "/eliminar-fondo",
+      "status": 410,
+      "ok": true
+    }
+  ],
+  "ok": false
+}

@@ -62,7 +62,7 @@ describe('rutas y middleware', () => {
 });
 
 describe('guías de herramientas', () => {
-  it('viven en /herramientas/{slug}, enlazan a herramientas existentes y quedan retenidas hasta su verificación', async () => {
+  it('viven en /herramientas/{slug}, enlazan a herramientas existentes y solo se publican con verificación documentada', async () => {
     const all = await loadArticles();
     const guides = all.filter((a) => a.section === 'herramientas');
     expect(guides.length).toBeGreaterThanOrEqual(6);
@@ -70,8 +70,11 @@ describe('guías de herramientas', () => {
       expect(g.path).toMatch(/^\/herramientas\/[a-z0-9-]+$/);
       for (const t of g.tools) expect(g.html, g.id).toContain(`href="${t}"`);
     }
+    // Verificación asistida independiente del 15/12/2026 (docs/vlx-tools-002/VERIFICACION-GUIAS.md).
     const production = await loadArticles(undefined, { production: true });
-    expect(production.some((a) => a.section === 'herramientas')).toBe(false);
+    const live = production.filter((a) => a.section === 'herramientas');
+    expect(live.length).toBe(guides.length);
+    for (const g of live) expect(g.assistedReview?.status ?? g.humanReview, g.id).toBe('done');
   });
   it('rechaza una guía de herramientas sin herramientas válidas', () => {
     const fm = { id: 'x', slug: 'x', title: 't', description: 'd', answer: 'a', reviewedAt: '2026-12-15', status: 'published', scope: 's', kind: 'guia', publishedAt: '2026-12-15', cover: 'c', coverAlt: 'c', section: 'herramientas', tools: ['/no-existe'], sources: [{ label: 'l', url: 'https://example.org', supports: 's' }], related: ['y'] };

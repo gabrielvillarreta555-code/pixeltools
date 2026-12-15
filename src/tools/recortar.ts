@@ -11,7 +11,7 @@ const canvas = $<HTMLCanvasElement>('#crop-canvas')!;
 const box = $('#crop-box')!;
 const sizeNote = $('#crop-size')!;
 let file: File | undefined;
-let source: { bitmap: ImageBitmap | HTMLImageElement; width: number; height: number } | undefined;
+let source: { bitmap: HTMLCanvasElement; width: number; height: number } | undefined;
 let transform: Transform = { quarterTurns: 0, flipHorizontal: false };
 let rect: Rect = { x: 0, y: 0, width: 1, height: 1 };
 let scale = 1; // píxeles de pantalla por píxel de imagen
@@ -54,8 +54,12 @@ onFiles(async ([chosen]) => {
   setStatus('Abriendo la imagen…');
   try {
     const decoded = await decodeImage(chosen);
-    // Se guarda una copia reducida para la vista previa; la original se vuelve a leer al exportar.
-    const preview = await createImageBitmap(decoded.source as ImageBitmapSource, { resizeWidth: Math.min(decoded.width, 2000), resizeQuality: 'high' });
+    // Copia reducida para la vista previa (lienzo, compatible con todos los navegadores); la original se vuelve a leer al exportar.
+    const factor = Math.min(1, 2000 / Math.max(decoded.width, decoded.height));
+    const preview = document.createElement('canvas');
+    preview.width = Math.max(1, Math.round(decoded.width * factor));
+    preview.height = Math.max(1, Math.round(decoded.height * factor));
+    preview.getContext('2d')!.drawImage(decoded.source, 0, 0, preview.width, preview.height);
     source = { bitmap: preview, width: decoded.width, height: decoded.height };
     decoded.release();
     file = chosen;
@@ -134,7 +138,7 @@ ui.run().addEventListener('click', async () => {
 ui.reset().addEventListener('click', () => {
   releaseLinks();
   file = undefined;
-  if (source?.bitmap instanceof ImageBitmap) source.bitmap.close();
+  if (source) { source.bitmap.width = 0; source.bitmap.height = 0; }
   source = undefined;
   stage.hidden = true;
   ui.files().replaceChildren();

@@ -4,12 +4,14 @@ Leer primero `docs/VELIX_ESTADO.md`, `docs/vx-ed-005/INFORME.md` y `docs/vx-str-
 
 Dirección vigente (VX-STR-001, aprobada el 27/11/2026): plataforma de videojuegos y tecnología que ayuda a jugar mejor y a elegir qué comprar. La tecnología siempre se relaciona con videojuegos; no convertir Vélix en un medio de tecnología generalista.
 
+Enmienda 01 (`docs/vx-str-001/ENMIENDA-01.md`, vigente cuando el CEO apruebe y fusione el PR de VLX-TOOLS-002): se añade un tercer área, herramientas digitales gratuitas (Vélix Herramientas), para aumentar el tráfico orgánico y los ingresos publicitarios. Los bloques de anuncios siguen desactivados hasta otra aprobación del CEO.
+
 No fusionar PR ni desplegar producción sin aprobación del CEO (incluido el PR #17). Trabajar en entregas pequeñas, en rama, con pruebas y revisión. No instalar CMS, añadir cuentas ni servicios de pago. No ocultar el pendiente de Cloudflare Web Analytics.
 
 ## Estructura y URLs
 
-- Diseño vigente: VX-DESIGN-003, identidad aprobada por el CEO el 28/11/2026 (`docs/vx-design-003/INFORME.md`): tarjetas panorámicas oscuras, artículo de lectura limpia con una sola barra de color y colores extraídos de cada portada (`npm run palettes` al añadir imágenes). Conservar todas las URLs publicadas. Las herramientas de imagen siguen retiradas (410); la versión previa es recuperable con `vx-003-before-gaming` (`fa39de5`).
-- No reutilizar `/herramientas` ni sus rutas retiradas.
+- Diseño vigente: VX-DESIGN-003, identidad aprobada por el CEO el 28/11/2026 (`docs/vx-design-003/INFORME.md`): tarjetas panorámicas oscuras, artículo de lectura limpia con una sola barra de color y colores extraídos de cada portada (`npm run palettes` al añadir imágenes). Conservar todas las URLs publicadas. Con la Enmienda 01, `/herramientas` y las 7 URL originales de herramientas están recuperadas (VLX-TOOLS-002, `docs/vlx-tools-002/`); `/eliminar-fondo` sigue en 410.
+- `/herramientas` es el índice de Vélix Herramientas; sus guías viven en `/herramientas/{slug}` (`section: herramientas`, `tools`) y no entran en los listados de videojuegos. No reutilizar `/eliminar-fondo` ni `/ocr`, `/models` y `/ort`. Anuncios: `ADS_ENABLED=false`; la etiqueta de AdSense se mantiene una vez por página.
 - Universos (VX-EXP-001, 02/12/2026): 19 temas en `scripts/editorial/themes.mjs`. Un universo se publica con su primer artículo; `INCLUDE_EMPTY_UNIVERSES=1` solo para vistas previas. `call-of-duty`/`call-of-duty-mobile` y `ea-sports-fc`/`ea-sports-fc-mobile` son universos distintos enlazados con `sibling`. Detalle en `docs/vx-exp-001/INFORME.md`.
 - Bandeja editorial (BLS-ED-002): ChatGPT deposita lotes en `editorial/pendientes/AAAA-MM-DD/`; validar con `npm run editorial:check` e integrar con `npm run editorial:import -- AAAA-MM-DD` (registro en `editorial/integrados.json`).
 - Secciones transversales: `/rendimiento/` y `/tecnologia/` (`section` en el frontmatter). Una sección sin artículos no se publica ni aparece en el menú.

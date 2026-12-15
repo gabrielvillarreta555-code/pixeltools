@@ -9,6 +9,17 @@ Actualizado: 2026-11-27. Dirección vigente: **VX-STR-001 · Gaming & Tecnologí
 - Autorizado: preparar entregas pequeñas en ramas independientes, con pruebas y revisión. **No autorizado:** fusionar ni desplegar sin aprobación del CEO (incluido el PR #17), instalar CMS, añadir cuentas ni contratar servicios de pago.
 - **VX-RD-001:** no se ha recibido; no está en el repositorio. Se archivará sin cambios en `docs/vx-rd-001/` cuando se proporcione el original.
 
+## VLX-TOOLS-002 · Vélix Herramientas (propuesta del 15/12/2026, pendiente del CEO)
+
+PR desde `claude/velix-herramientas` con la Enmienda 01 a VX-STR-001 (`docs/vx-str-001/ENMIENDA-01.md`): videojuegos, tecnología y herramientas digitales gratuitas. Contenido:
+
+- Recupera `/herramientas` y las 7 URL originales.
+- Añade 10 URL nuevas y 6 guías verificadas de forma asistida e independiente.
+- Los archivos se procesan en el navegador, sin subirlos.
+- Anuncios desactivados; etiqueta de AdSense intacta.
+
+**No está fusionado ni desplegado.** Tras el despliegue autorizado: `verify:live` y seguimiento SEO a los 7, 14 y 30 días (`docs/vlx-tools-002/SEGUIMIENTO-SEO.md`). Registro para Dark: `projects/vlx-tools-002/REGISTRO.md`.
+
 ## VX-EXP-001 · Diez universos nuevos (02/12/2026)
 
 Autorizado por el CEO con integración en `main` y publicación. Resident Evil, Assassin's Creed, Red Dead Redemption, Battlefield, Counter-Strike 2, Valorant, EA Sports FC, The Elder Scrolls, God of War y Call of Duty (PC y consolas): temas completos y bandeja editorial `editorial/pendientes/` con `npm run editorial:check` e `editorial:import`. Se publicarán con su primer artículo (sin relleno). Imágenes: solo Valorant tiene arte oficial con permiso comprobado; los demás, portada de texto. Detalle en `docs/vx-exp-001/INFORME.md`.

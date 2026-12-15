@@ -17,14 +17,14 @@
       "supports": "Recomienda a los generadores escribir el tipo de origen digital «trainedAlgorithmicMedia» en XMP o en un manifiesto C2PA. Consulta asistida (búsqueda web de Claude, 15/12/2026): se leyeron fragmentos devueltos por el buscador, no la página completa."
     },
     {
-      "label": "IPTC: lista de valores de Digital Source Type",
+      "label": "IPTC Metawatch: uso de los valores de Digital Source Type",
       "url": "https://metawatch.iptc.org/dst/",
       "supports": "Vocabulario de tipos de origen digital, incluidos los valores para contenido generado o compuesto con IA. Consulta asistida (búsqueda web de Claude, 15/12/2026): se leyeron fragmentos devueltos por el buscador, no la página completa."
     },
     {
       "label": "C2PA: guía de implementación 2.2",
       "url": "https://c2pa.org/specifications/specifications/2.2/guidance/Guidance.html",
-      "supports": "La adopción debe tener en cuenta que los editores suelen eliminar o separar los metadatos. Consulta asistida (búsqueda web de Claude, 15/12/2026): se leyeron fragmentos devueltos por el buscador, no la página completa."
+      "supports": "La implementación debe evaluarse teniendo en cuenta las prácticas actuales del sector de eliminar o separar los metadatos. Consulta asistida (búsqueda web de Claude, 15/12/2026): se leyeron fragmentos devueltos por el buscador, no la página completa."
     }
   ],
   "related": [
@@ -38,7 +38,13 @@
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "featured": false,
-  "byline": "Blue Lab Studios"
+  "byline": "Blue Lab Studios",
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-12-15",
+    "method": "Verificación independiente por un agente separado, sin el contexto de redacción ni los documentos de trabajo: contraste de cada afirmación con búsqueda web asistida (fragmentos del buscador). Las páginas no pudieron abrirse directamente porque sus dominios no están permitidos en la red del entorno.",
+    "evidence": "IPTC (trainedAlgorithmicMedia y compositeWithTrainedAlgorithmicMedia) y la guía de implementación de C2PA 2.2. Corregidas la paráfrasis de C2PA y la etiqueta de Metawatch."
+  }
 }
 ---
 ## Tres señales que pueden aparecer
@@ -51,7 +57,7 @@
 
 ## Por qué la ausencia no prueba nada
 
-Estos datos viven en los metadatos, y los metadatos se pierden con facilidad: al hacer una captura de pantalla, al convertir el archivo o al subirlo a muchas redes sociales. La guía de C2PA reconoce que los editores suelen eliminarlos. Además, quien quiera engañar puede borrarlos a propósito.
+Estos datos viven en los metadatos, y los metadatos se pierden con facilidad: al hacer una captura de pantalla, al convertir el archivo o al subirlo a muchas redes sociales. La guía de implementación de C2PA pide tener en cuenta que en el sector es habitual eliminar o separar los metadatos. Además, quien quiera engañar puede borrarlos a propósito.
 
 Por eso, una imagen **sin** señales puede ser real o generada. Una imagen **con** señales tiene un indicio útil, pero conviene contrastarlo con su contexto: quién la publica, dónde apareció primero y si hay otras fuentes.
 

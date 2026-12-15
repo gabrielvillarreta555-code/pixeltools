@@ -1,7 +1,7 @@
 {
   "environment": "Playwright, servidor local; no métricas de campo",
   "navigation": {
-    "domContentLoadedMs": 27,
+    "domContentLoadedMs": 38,
     "transferBytes": 300,
     "resources": 11
   }

@@ -1,5 +1,5 @@
 // Motor de lotes de Vélix Herramientas: comprimir, convertir, redimensionar y quitar metadatos (VLX-TOOLS-002).
-import { compressImage, supportsCanvasFormat } from '../lib/imageProcessing';
+import { compressImage, decodeImage, supportsCanvasFormat } from '../lib/imageProcessing';
 import { resizeImage, keepAspect, validateTargetSize, type FitMode } from '../lib/resize';
 import { readMetadata, stripMetadata, MetadataError, type MetadataReport } from '../lib/metadata';
 import { makeOutputName, isSupportedImageType, reductionPercent, type SupportedImageType } from '../lib/files';
@@ -32,7 +32,6 @@ bindConditional(form, () => ({
 // ---- Medidas de plataformas (redimensionar)
 const preset = form.elements.namedItem('preset') as HTMLSelectElement | null;
 const note = $('#preset-note');
-const tips: Record<string, string> = {};
 if (preset) {
   // Los consejos y fuentes viven en la tabla de la página; aquí basta la medida.
   const applyPreset = () => {
@@ -50,7 +49,7 @@ if (preset) {
       if (note) note.textContent = height ? `${option!.textContent}. Las medidas y sus fuentes están en la tabla de esta página.` : 'Ancho fijo: el alto se calcula para conservar la proporción de tu imagen.';
     } else {
       heightInput.disabled = keep.checked;
-      if (note) note.textContent = tips[''] ?? '';
+      if (note) note.textContent = '';
     }
   };
   preset.addEventListener('change', applyPreset);
@@ -133,9 +132,9 @@ async function processOne(file: File, signal: AbortSignal): Promise<{ blob: Blob
     let width = Number(value('width'));
     let height = Number(value('height'));
     if (checked('keep') || !height) {
-      const bitmap = await createImageBitmap(file);
-      ({ width, height } = keepAspect(bitmap.width, bitmap.height, 'width', width));
-      bitmap.close();
+      const decoded = await decodeImage(file, signal);
+      ({ width, height } = keepAspect(decoded.width, decoded.height, 'width', width));
+      decoded.release();
     }
     const problem = validateTargetSize(width, height);
     if (problem) throw new Error(problem);

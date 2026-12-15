@@ -38,7 +38,13 @@
   "cover": "sin-portada",
   "coverAlt": "Sin imagen: portada de texto",
   "featured": false,
-  "byline": "Blue Lab Studios"
+  "byline": "Blue Lab Studios",
+  "assistedReview": {
+    "status": "done",
+    "date": "2026-12-15",
+    "method": "Verificación independiente por un agente separado, sin el contexto de redacción ni los documentos de trabajo: contraste de cada afirmación con búsqueda web asistida (fragmentos del buscador). Las páginas no pudieron abrirse directamente porque sus dominios no están permitidos en la red del entorno.",
+    "evidence": "Apple (guía de seguridad personal: Opciones > Ubicación, Localización > Cámara > Nunca), ExifTool (etiquetas GPS) y Google Fotos (ubicación al compartir y puntos de referencia). Corregidas una atribución a Google y la frase sobre el ajuste permanente."
+  }
 }
 ---
 ## Dónde se guarda la ubicación
@@ -49,7 +55,7 @@ Que una app borre esos datos al publicar depende de la app y de cómo envíes la
 
 ## En iPhone
 
-Apple explica que, al compartir desde Fotos, puedes tocar **Opciones** y desactivar **Ubicación** antes de enviar. Según su guía de seguridad personal, quien recibe una foto con ubicación puede saber dónde se tomó. Ese interruptor actúa en cada envío: no hemos encontrado un ajuste que lo deje desactivado siempre.
+Apple explica que, al compartir desde Fotos, puedes tocar **Opciones** y desactivar **Ubicación** antes de enviar. Según su guía de seguridad personal, quien recibe una foto con ubicación puede saber dónde se tomó. Ese interruptor actúa en cada envío. Si no quieres que la cámara guarde la ubicación, Apple indica en la misma guía que puedes elegir **Nunca** en Ajustes > Privacidad y seguridad > Localización > Cámara.
 
 ## En Google Fotos
 
@@ -65,6 +71,6 @@ La foto no se sube a ningún servidor: se procesa en tu navegador. Los píxeles 
 
 ## Lo que la limpieza no oculta
 
-Quitar las coordenadas no borra lo que se ve en la imagen. Google recuerda en su ayuda que alguien puede adivinar el lugar por un edificio, un cartel o una matrícula. Revisa también el fondo antes de publicar.
+Quitar las coordenadas no borra lo que se ve en la imagen. Google recuerda en su ayuda que alguien puede adivinar el lugar por los puntos de referencia que se ven en la foto. Fíjate también en carteles o matrículas. Revisa también el fondo antes de publicar.
 
 Si quieres saber qué más datos guarda una foto, lee [qué revela el EXIF de una foto](/herramientas/que-revela-el-exif-de-una-foto).
